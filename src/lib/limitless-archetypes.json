@@ -3,444 +3,516 @@
   "id": "dragapult-ex",
   "name": "Dragapult",
   "key": "dragapult",
-  "count": 962
+  "count": 1409
  },
  {
   "id": "mega-rayquaza-ex",
   "name": "Mega Rayquaza",
   "key": "rayquaza-mega",
-  "count": 914
+  "count": 1205
  },
  {
   "id": "basic-box-m",
   "name": "Basic Box",
   "key": "kangaskhan-mega,clefairy",
-  "count": 568
+  "count": 819
  },
  {
   "id": "slowking-scr",
   "name": "Slowking",
   "key": "slowking",
-  "count": 485
- },
- {
-  "id": "ogerpon-meganium-hydrapple",
-  "name": "Ogerpon Meganium Hydrapple",
-  "key": "ogerpon,hydrapple",
-  "count": 399
+  "count": 668
  },
  {
   "id": "n-zoroark",
   "name": "N's Zoroark",
   "key": "zoroark",
-  "count": 361
+  "count": 622
+ },
+ {
+  "id": "ogerpon-meganium-hydrapple",
+  "name": "Ogerpon Meganium Hydrapple",
+  "key": "ogerpon,hydrapple",
+  "count": 605
  },
  {
   "id": "alakazam-dudunsparce",
   "name": "Alakazam Dudunsparce",
   "key": "alakazam,dudunsparce",
-  "count": 352
+  "count": 554
  },
  {
   "id": "talonflame-dusknoir",
   "name": "Talonflame Dusknoir",
   "key": "talonflame,dusknoir",
-  "count": 313
+  "count": 502
  },
  {
   "id": "mega-excadrill-ex",
   "name": "Mega Excadrill",
   "key": "excadrill-mega",
-  "count": 297
+  "count": 458
  },
  {
   "id": "dhelmise-pbl",
   "name": "Dhelmise",
   "key": "dhelmise,banette",
-  "count": 279
+  "count": 401
  },
  {
   "id": "mega-lucario-ex",
   "name": "Mega Lucario",
   "key": "lucario-mega",
-  "count": 239
- },
- {
-  "id": "dragapult-dudunsparce",
-  "name": "Dragapult Dudunsparce",
-  "key": "dragapult,dudunsparce",
-  "count": 235
- },
- {
-  "id": "lopunny-dudunsparce",
-  "name": "Lopunny Dudunsparce",
-  "key": "lopunny-mega,dudunsparce",
-  "count": 233
+  "count": 379
  },
  {
   "id": "crustle-dri",
   "name": "Crustle",
   "key": "crustle",
-  "count": 230
+  "count": 368
  },
  {
-  "id": "rockets-honchkrow",
-  "name": "Rocket's Honchkrow",
-  "key": "honchkrow,porygon2",
-  "count": 201
+  "id": "lopunny-dudunsparce",
+  "name": "Lopunny Dudunsparce",
+  "key": "lopunny-mega,dudunsparce",
+  "count": 313
  },
  {
   "id": "festival-lead",
   "name": "Festival Lead",
   "key": "dipplin,thwackey",
-  "count": 201
+  "count": 304
+ },
+ {
+  "id": "dragapult-dudunsparce",
+  "name": "Dragapult Dudunsparce",
+  "key": "dragapult,dudunsparce",
+  "count": 300
+ },
+ {
+  "id": "rockets-honchkrow",
+  "name": "Rocket's Honchkrow",
+  "key": "honchkrow,porygon2",
+  "count": 291
  },
  {
   "id": "greninja-ex",
   "name": "Greninja",
   "key": "greninja",
-  "count": 185
- },
- {
-  "id": "dragapult-dusknoir",
-  "name": "Dragapult Dusknoir",
-  "key": "dragapult,dusknoir",
-  "count": 167
- },
- {
-  "id": "sharpedo-toxtricity",
-  "name": "Sharpedo Toxtricity",
-  "key": "sharpedo-mega,toxtricity",
-  "count": 164
+  "count": 242
  },
  {
   "id": "dragapult-blaziken",
   "name": "Dragapult Blaziken",
   "key": "dragapult,blaziken",
-  "count": 161
+  "count": 240
+ },
+ {
+  "id": "dragapult-dusknoir",
+  "name": "Dragapult Dusknoir",
+  "key": "dragapult,dusknoir",
+  "count": 226
+ },
+ {
+  "id": "sharpedo-toxtricity",
+  "name": "Sharpedo Toxtricity",
+  "key": "sharpedo-mega,toxtricity",
+  "count": 224
  },
  {
   "id": "cynthia-garchomp-ex",
   "name": "Cynthia's Garchomp",
   "key": "garchomp",
-  "count": 145
+  "count": 218
  },
  {
   "id": "mega-golisopod-ex",
   "name": "Mega Golisopod",
   "key": "golisopod-mega",
-  "count": 127
+  "count": 189
  },
  {
   "id": "lucario-hariyama",
   "name": "Lucario Hariyama",
   "key": "lucario-mega,hariyama",
-  "count": 124
- },
- {
-  "id": "alakazam-dusknoir",
-  "name": "Alakazam Dusknoir",
-  "key": "alakazam,dusknoir",
-  "count": 121
+  "count": 187
  },
  {
   "id": "grimmsnarl-froslass",
   "name": "Grimmsnarl Froslass",
   "key": "grimmsnarl,froslass",
-  "count": 110
+  "count": 141
  },
  {
-  "id": "iron-thorns-ex",
-  "name": "Iron Thorns",
-  "key": "iron-thorns",
-  "count": 108
- },
- {
-  "id": "mega-greninja-ex",
-  "name": "Mega Greninja",
-  "key": "greninja-mega",
-  "count": 90
- },
- {
-  "id": "ogerpon-meganium-arboliva",
-  "name": "Ogerpon Meganium Arboliva",
-  "key": "ogerpon,arboliva",
-  "count": 76
+  "id": "alakazam-dusknoir",
+  "name": "Alakazam Dusknoir",
+  "key": "alakazam,dusknoir",
+  "count": 135
  },
  {
   "id": "ethan-typhlosion",
   "name": "Ethan's Typhlosion",
   "key": "typhlosion",
-  "count": 75
+  "count": 134
  },
  {
-  "id": "rocket-mewtwo-ex",
-  "name": "Rocket's Mewtwo",
-  "key": "mewtwo,spidops",
-  "count": 73
+  "id": "mega-greninja-ex",
+  "name": "Mega Greninja",
+  "key": "greninja-mega",
+  "count": 126
+ },
+ {
+  "id": "iron-thorns-ex",
+  "name": "Iron Thorns",
+  "key": "iron-thorns",
+  "count": 121
  },
  {
   "id": "toucannon-pbl",
   "name": "Toucannon",
   "key": "toucannon",
-  "count": 71
+  "count": 117
  },
  {
-  "id": "mega-starmie-ex",
-  "name": "Mega Starmie",
-  "key": "starmie-mega",
-  "count": 70
+  "id": "rocket-mewtwo-ex",
+  "name": "Rocket's Mewtwo",
+  "key": "mewtwo,spidops",
+  "count": 110
  },
  {
   "id": "igglybuff-30c",
   "name": "Igglybuff",
   "key": "igglybuff",
-  "count": 69
+  "count": 100
  },
  {
-  "id": "seaking-pre",
-  "name": "Seaking Festival Lead",
-  "key": "seaking,thwackey",
-  "count": 55
- },
- {
-  "id": "manectric-eelektrik",
-  "name": "Manectric Eelektrik",
-  "key": "manectric-mega,eelektrik",
-  "count": 54
- },
- {
-  "id": "mega-malamar-ex",
-  "name": "Mega Malamar",
-  "key": "malamar-mega",
-  "count": 53
+  "id": "ogerpon-meganium-arboliva",
+  "name": "Ogerpon Meganium Arboliva",
+  "key": "ogerpon,arboliva",
+  "count": 97
  },
  {
   "id": "beedrill-ex-cri",
   "name": "Beedrill",
   "key": "beedrill",
-  "count": 52
+  "count": 95
  },
  {
-  "id": "mew-ex-30c",
-  "name": "Mew Box",
-  "key": "mew,clefairy",
-  "count": 51
- },
- {
-  "id": "starmie-froslass",
-  "name": "Starmie Froslass",
-  "key": "starmie-mega,froslass",
-  "count": 51
+  "id": "mega-starmie-ex",
+  "name": "Mega Starmie",
+  "key": "starmie-mega",
+  "count": 91
  },
  {
   "id": "lopunny-dusknoir",
   "name": "Lopunny Dusknoir",
   "key": "lopunny-mega,dusknoir",
-  "count": 51
+  "count": 84
  },
  {
-  "id": "mega-absol-mega-audino",
-  "name": "Absol Audino",
-  "key": "absol-mega,audino-mega",
-  "count": 50
+  "id": "manectric-eelektrik",
+  "name": "Manectric Eelektrik",
+  "key": "manectric-mega,eelektrik",
+  "count": 82
  },
  {
-  "id": "okidogi-barbaracle",
-  "name": "Okidogi Barbaracle",
-  "key": "okidogi,barbaracle",
-  "count": 49
+  "id": "mega-malamar-ex",
+  "name": "Mega Malamar",
+  "key": "malamar-mega",
+  "count": 78
  },
  {
-  "id": "mega-charizard-y-ex",
-  "name": "Mega Charizard Y",
-  "key": "charizard-mega-y",
-  "count": 48
- },
- {
-  "id": "raging-bolt-ogerpon",
-  "name": "Raging Bolt Ogerpon",
-  "key": "raging-bolt,ogerpon",
-  "count": 46
- },
- {
-  "id": "kangaskhan-bouffalant",
-  "name": "Kangaskhan Bouffalant",
-  "key": "kangaskhan-mega,bouffalant",
-  "count": 45
- },
- {
-  "id": "hops-trevenant",
-  "name": "Hop's Trevenant",
-  "key": "trevenant",
-  "count": 43
+  "id": "seaking-pre",
+  "name": "Seaking Festival Lead",
+  "key": "seaking,thwackey",
+  "count": 75
  },
  {
   "id": "mega-venusaur-ex",
   "name": "Mega Venusaur",
   "key": "venusaur-mega",
-  "count": 42
+  "count": 73
+ },
+ {
+  "id": "okidogi-barbaracle",
+  "name": "Okidogi Barbaracle",
+  "key": "okidogi,barbaracle",
+  "count": 71
+ },
+ {
+  "id": "mega-charizard-y-ex",
+  "name": "Mega Charizard Y",
+  "key": "charizard-mega-y",
+  "count": 71
+ },
+ {
+  "id": "starmie-froslass",
+  "name": "Starmie Froslass",
+  "key": "starmie-mega,froslass",
+  "count": 70
+ },
+ {
+  "id": "kangaskhan-bouffalant",
+  "name": "Kangaskhan Bouffalant",
+  "key": "kangaskhan-mega,bouffalant",
+  "count": 69
+ },
+ {
+  "id": "mew-ex-30c",
+  "name": "Mew Box",
+  "key": "mew,clefairy",
+  "count": 68
+ },
+ {
+  "id": "mega-absol-mega-audino",
+  "name": "Absol Audino",
+  "key": "absol-mega,audino-mega",
+  "count": 65
+ },
+ {
+  "id": "raging-bolt-ogerpon",
+  "name": "Raging Bolt Ogerpon",
+  "key": "raging-bolt,ogerpon",
+  "count": 62
+ },
+ {
+  "id": "hops-trevenant",
+  "name": "Hop's Trevenant",
+  "key": "trevenant",
+  "count": 58
  },
  {
   "id": "ceruledge-ex",
   "name": "Ceruledge",
   "key": "ceruledge",
-  "count": 39
+  "count": 58
  },
  {
   "id": "mega-charizard-x-ex",
   "name": "Mega Charizard X",
   "key": "charizard-mega-x",
-  "count": 35
+  "count": 47
  },
  {
   "id": "iono-bellibolt",
   "name": "Iono's Bellibolt",
   "key": "bellibolt,voltorb",
-  "count": 33
+  "count": 46
  },
  {
-  "id": "mega-darkrai-ex",
-  "name": "Mega Darkrai",
-  "key": "darkrai-mega",
-  "count": 33
- },
- {
-  "id": "mega-manectric-ex-meg",
-  "name": "Mega Manectric",
-  "key": "manectric-mega",
-  "count": 32
- },
- {
-  "id": "starmie-dusknoir",
-  "name": "Starmie Dusknoir",
-  "key": "starmie-mega,dusknoir",
-  "count": 30
+  "id": "toxtricity-box",
+  "name": "Toxtricity Box",
+  "key": "toxtricity,absol-mega",
+  "count": 45
  },
  {
   "id": "mega-chandelure-ex",
   "name": "Mega Chandelure",
   "key": "chandelure-mega",
-  "count": 30
+  "count": 45
+ },
+ {
+  "id": "starmie-dusknoir",
+  "name": "Starmie Dusknoir",
+  "key": "starmie-mega,dusknoir",
+  "count": 44
+ },
+ {
+  "id": "mega-darkrai-ex",
+  "name": "Mega Darkrai",
+  "key": "darkrai-mega",
+  "count": 43
  },
  {
   "id": "stevens-metagross",
   "name": "Steven's Metagross",
   "key": "stevens-metagross",
+  "count": 41
+ },
+ {
+  "id": "gengar-ex",
+  "name": "Gengar",
+  "key": "gengar",
+  "count": 39
+ },
+ {
+  "id": "cinccino-ex",
+  "name": "Cinccino",
+  "key": "cinccino",
+  "count": 38
+ },
+ {
+  "id": "mega-manectric-ex-meg",
+  "name": "Mega Manectric",
+  "key": "manectric-mega",
+  "count": 34
+ },
+ {
+  "id": "toxtricity-pfl",
+  "name": "Toxtricity",
+  "key": "toxtricity",
+  "count": 33
+ },
+ {
+  "id": "flareon-noctowl",
+  "name": "Flareon Noctowl",
+  "key": "flareon,noctowl",
   "count": 30
  },
  {
   "id": "mega-absol-box",
   "name": "Mega Absol Box",
   "key": "absol-mega,kangaskhan-mega",
-  "count": 28
- },
- {
-  "id": "gengar-ex",
-  "name": "Gengar",
-  "key": "gengar",
-  "count": 28
+  "count": 30
  },
  {
   "id": "hydreigon-ex",
   "name": "Hydreigon",
   "key": "hydreigon",
-  "count": 24
- },
- {
-  "id": "toxtricity-box",
-  "name": "Toxtricity Box",
-  "key": "toxtricity,absol-mega",
-  "count": 23
- },
- {
-  "id": "mega-zygarde-ex",
-  "name": "Mega Zygarde",
-  "key": "zygarde-mega",
-  "count": 23
- },
- {
-  "id": "toxtricity-pfl",
-  "name": "Toxtricity",
-  "key": "toxtricity",
-  "count": 23
- },
- {
-  "id": "froslass-munkidori",
-  "name": "Froslass Munkidori",
-  "key": "froslass,munkidori",
-  "count": 22
+  "count": 30
  },
  {
   "id": "mega-abomasnow-ex",
   "name": "Mega Abomasnow",
   "key": "abomasnow-mega",
-  "count": 22
+  "count": 30
  },
  {
-  "id": "cinccino-ex",
-  "name": "Cinccino",
-  "key": "cinccino",
-  "count": 21
+  "id": "froslass-munkidori",
+  "name": "Froslass Munkidori",
+  "key": "froslass,munkidori",
+  "count": 28
+ },
+ {
+  "id": "mega-zygarde-ex",
+  "name": "Mega Zygarde",
+  "key": "zygarde-mega",
+  "count": 28
+ },
+ {
+  "id": "metagross-cri",
+  "name": "Metagross",
+  "key": "metagross",
+  "count": 25
  },
  {
   "id": "yanmega-ex",
   "name": "Yanmega",
   "key": "yanmega",
-  "count": 21
- },
- {
-  "id": "mega-froslass-ex",
-  "name": "Mega Froslass",
-  "key": "froslass-mega",
-  "count": 21
+  "count": 24
  },
  {
   "id": "archaludon-ex",
   "name": "Archaludon",
   "key": "archaludon",
-  "count": 20
+  "count": 24
  },
  {
   "id": "mega-dragonite-ex",
   "name": "Mega Dragonite",
   "key": "dragonite-mega",
-  "count": 20
+  "count": 24
  },
  {
-  "id": "flareon-noctowl",
-  "name": "Flareon Noctowl",
-  "key": "flareon,noctowl",
-  "count": 19
+  "id": "joltik-box",
+  "name": "Joltik Box",
+  "key": "joltik,pikachu",
+  "count": 22
  },
  {
-  "id": "mega-lopunny-ex",
-  "name": "Mega Lopunny",
-  "key": "lopunny-mega",
-  "count": 16
+  "id": "mega-froslass-ex",
+  "name": "Mega Froslass",
+  "key": "froslass-mega",
+  "count": 22
  },
  {
-  "id": "palafin-ex",
-  "name": "Palafin",
-  "key": "palafin-hero",
-  "count": 15
- },
- {
-  "id": "blaziken-ex-jtg",
-  "name": "Blaziken",
-  "key": "blaziken",
-  "count": 15
+  "id": "ogerpon-meganium",
+  "name": "Ogerpon Meganium",
+  "key": "ogerpon,meganium",
+  "count": 21
  },
  {
   "id": "doublade-por",
   "name": "Doublade",
   "key": "doublade",
-  "count": 15
+  "count": 21
+ },
+ {
+  "id": "blaziken-ex-jtg",
+  "name": "Blaziken",
+  "key": "blaziken",
+  "count": 20
+ },
+ {
+  "id": "mamoswine-ex",
+  "name": "Mamoswine",
+  "key": "mamoswine",
+  "count": 19
  },
  {
   "id": "raging-bolt-ex",
   "name": "Raging Bolt",
   "key": "raging-bolt",
+  "count": 19
+ },
+ {
+  "id": "mega-gengar-ex",
+  "name": "Mega Gengar",
+  "key": "gengar-mega",
+  "count": 18
+ },
+ {
+  "id": "mega-lopunny-ex",
+  "name": "Mega Lopunny",
+  "key": "lopunny-mega",
+  "count": 18
+ },
+ {
+  "id": "eelektrik-blk",
+  "name": "Eelektrik",
+  "key": "eelektrik",
+  "count": 18
+ },
+ {
+  "id": "mega-froslass-dudunsparce",
+  "name": "Froslass Dudunsparce",
+  "key": "froslass-mega,dudunsparce",
+  "count": 17
+ },
+ {
+  "id": "hop-zacian",
+  "name": "Hop's Zacian",
+  "key": "zacian-crowned,snorlax",
+  "count": 17
+ },
+ {
+  "id": "palafin-ex",
+  "name": "Palafin",
+  "key": "palafin-hero",
+  "count": 16
+ },
+ {
+  "id": "lillie-clefairy",
+  "name": "Lillie's Clefairy",
+  "key": "clefairy",
+  "count": 16
+ },
+ {
+  "id": "ursaluna-lunatone",
+  "name": "Ursaluna Lunatone",
+  "key": "ursaluna-bloodmoon,lunatone",
+  "count": 16
+ },
+ {
+  "id": "decidueye-ex",
+  "name": "Decidueye",
+  "key": "decidueye",
+  "count": 16
+ },
+ {
+  "id": "rocket-spidops",
+  "name": "Rocket's Spidops",
+  "key": "spidops",
   "count": 15
  },
  {
@@ -450,88 +522,58 @@
   "count": 14
  },
  {
-  "id": "mega-froslass-dudunsparce",
-  "name": "Froslass Dudunsparce",
-  "key": "froslass-mega,dudunsparce",
+  "id": "marnie-grimmsnarl-ex",
+  "name": "Marnie's Grimmsnarl",
+  "key": "grimmsnarl",
   "count": 13
  },
  {
-  "id": "ursaluna-lunatone",
-  "name": "Ursaluna Lunatone",
-  "key": "ursaluna-bloodmoon,lunatone",
+  "id": "sinistcha-ogerpon",
+  "name": "Sinistcha Ogerpon",
+  "key": "sinistcha,ogerpon",
   "count": 13
  },
  {
-  "id": "decidueye-ex",
-  "name": "Decidueye",
-  "key": "decidueye",
-  "count": 13
- },
- {
-  "id": "metagross-cri",
-  "name": "Metagross",
-  "key": "metagross",
-  "count": 12
- },
- {
-  "id": "rocket-spidops",
-  "name": "Rocket's Spidops",
-  "key": "spidops",
-  "count": 12
- },
- {
-  "id": "mega-gengar-ex",
-  "name": "Mega Gengar",
-  "key": "gengar-mega",
+  "id": "mega-camerupt-ex",
+  "name": "Mega Camerupt",
+  "key": "camerupt-mega",
   "count": 12
  },
  {
   "id": "alakazam-meg",
   "name": "Alakazam",
   "key": "alakazam",
+  "count": 12
+ },
+ {
+  "id": "tapu-koko-spread",
+  "name": "Tapu Koko Spread",
+  "key": "tapu-koko",
   "count": 11
  },
  {
-  "id": "sinistcha-ogerpon",
-  "name": "Sinistcha Ogerpon",
-  "key": "sinistcha,ogerpon",
+  "id": "flareon-ex",
+  "name": "Flareon",
+  "key": "flareon",
   "count": 11
  },
  {
-  "id": "joltik-box",
-  "name": "Joltik Box",
-  "key": "joltik,pikachu",
+  "id": "dragapult-iron-thorns",
+  "name": "Dragapult Iron Thorns",
+  "key": "dragapult,iron-thorns",
   "count": 10
  },
  {
-  "id": "ogerpon-meganium",
-  "name": "Ogerpon Meganium",
-  "key": "ogerpon,meganium",
+  "id": "zygarde-barbaracle",
+  "name": "Zygarde Barbaracle",
+  "key": "zygarde-mega,barbaracle",
   "count": 10
  },
  {
-  "id": "hop-zacian",
-  "name": "Hop's Zacian",
-  "key": "zacian-crowned,snorlax",
+  "id": "misty-gyarados",
+  "name": "Misty's Gyarados",
+  "key": "gyarados,psyduck",
   "count": 10
- },
- {
-  "id": "mamoswine-ex",
-  "name": "Mamoswine",
-  "key": "mamoswine",
-  "count": 10
- },
- {
-  "id": "eelektrik-blk",
-  "name": "Eelektrik",
-  "key": "eelektrik",
-  "count": 10
- },
- {
-  "id": "lillie-clefairy",
-  "name": "Lillie's Clefairy",
-  "key": "clefairy",
-  "count": 9
  },
  {
   "id": "slaking-ex",
@@ -540,45 +582,39 @@
   "count": 9
  },
  {
-  "id": "tapu-koko-spread",
-  "name": "Tapu Koko Spread",
-  "key": "tapu-koko",
+  "id": "wailord-ex-pbl",
+  "name": "Wailord",
+  "key": "wailord",
   "count": 9
- },
- {
-  "id": "dragapult-iron-thorns",
-  "name": "Dragapult Iron Thorns",
-  "key": "dragapult,iron-thorns",
-  "count": 8
- },
- {
-  "id": "marnie-grimmsnarl-ex",
-  "name": "Marnie's Grimmsnarl",
-  "key": "grimmsnarl",
-  "count": 7
- },
- {
-  "id": "archaludon-zoroark",
-  "name": "Archaludon Zoroark",
-  "key": "archaludon,zoroark",
-  "count": 7
  },
  {
   "id": "tera-box",
   "name": "Tera Box",
   "key": "noctowl,ogerpon-wellspring",
-  "count": 6
+  "count": 8
  },
  {
-  "id": "mega-camerupt-ex",
-  "name": "Mega Camerupt",
-  "key": "camerupt-mega",
-  "count": 6
+  "id": "archaludon-zoroark",
+  "name": "Archaludon Zoroark",
+  "key": "archaludon,zoroark",
+  "count": 8
  },
  {
   "id": "scovillain-ex",
   "name": "Scovillain",
   "key": "scovillain",
+  "count": 7
+ },
+ {
+  "id": "archaludon-dudunsparce",
+  "name": "Archaludon Dudunsparce",
+  "key": "archaludon,dudunsparce",
+  "count": 6
+ },
+ {
+  "id": "paldean-tauros-pfl",
+  "name": "Paldean Tauros",
+  "key": "tauros-paldea",
   "count": 6
  },
  {
@@ -588,15 +624,21 @@
   "count": 5
  },
  {
-  "id": "wailord-ex-pbl",
-  "name": "Wailord",
-  "key": "wailord",
-  "count": 5
- },
- {
   "id": "toxtricity-brute-bonnet",
   "name": "Toxtricity Brute Bonnet",
   "key": "toxtricity,brute-bonnet",
+  "count": 5
+ },
+ {
+  "id": "terapagos-noctowl",
+  "name": "Terapagos Noctowl",
+  "key": "terapagos,noctowl",
+  "count": 5
+ },
+ {
+  "id": "dragapult-toucannon",
+  "name": "Dragapult Toucannon",
+  "key": "dragapult,toucannon",
   "count": 4
  },
  {
@@ -606,21 +648,15 @@
   "count": 4
  },
  {
-  "id": "terapagos-noctowl",
-  "name": "Terapagos Noctowl",
-  "key": "terapagos,noctowl",
+  "id": "cinderace-ex",
+  "name": "Cinderace",
+  "key": "cinderace",
   "count": 4
  },
  {
-  "id": "misty-gyarados",
-  "name": "Misty's Gyarados",
-  "key": "gyarados,psyduck",
-  "count": 4
- },
- {
-  "id": "flareon-ex",
-  "name": "Flareon",
-  "key": "flareon",
+  "id": "galvantula-ex",
+  "name": "Galvantula",
+  "key": "galvantula",
   "count": 4
  },
  {
@@ -636,15 +672,33 @@
   "count": 4
  },
  {
-  "id": "paldean-tauros-pfl",
-  "name": "Paldean Tauros",
-  "key": "tauros-paldea",
+  "id": "bloodmoon-ursaluna-sfa",
+  "name": "Bloodmoon Ursaluna",
+  "key": "ursaluna-bloodmoon",
   "count": 4
  },
  {
-  "id": "archaludon-dudunsparce",
-  "name": "Archaludon Dudunsparce",
-  "key": "archaludon,dudunsparce",
+  "id": "luxray-ex",
+  "name": "Luxray",
+  "key": "luxray",
+  "count": 3
+ },
+ {
+  "id": "blaziken-zoroark",
+  "name": "Blaziken Zoroark",
+  "key": "blaziken,zoroark",
+  "count": 3
+ },
+ {
+  "id": "hydrapple-ogerpon",
+  "name": "Hydrapple Ogerpon",
+  "key": "hydrapple,ogerpon",
+  "count": 3
+ },
+ {
+  "id": "meowscarada-ex",
+  "name": "Meowscarada",
+  "key": "meowscarada",
   "count": 3
  },
  {
@@ -660,21 +714,15 @@
   "count": 3
  },
  {
+  "id": "clefairy-ogerpon",
+  "name": "Clefairy Ogerpon",
+  "key": "clefairy,ogerpon",
+  "count": 3
+ },
+ {
   "id": "dudunsparce-control",
   "name": "Dudunsparce Control",
   "key": "dudunsparce,elgyem",
-  "count": 3
- },
- {
-  "id": "galvantula-ex",
-  "name": "Galvantula",
-  "key": "galvantula",
-  "count": 3
- },
- {
-  "id": "zygarde-barbaracle",
-  "name": "Zygarde Barbaracle",
-  "key": "zygarde-mega,barbaracle",
   "count": 3
  },
  {
@@ -690,28 +738,34 @@
   "count": 2
  },
  {
-  "id": "cinderace-ex",
-  "name": "Cinderace",
-  "key": "cinderace",
+  "id": "bronzong-tef",
+  "name": "Bronzong",
+  "key": "bronzong",
   "count": 2
  },
  {
-  "id": "blaziken-zoroark",
-  "name": "Blaziken Zoroark",
-  "key": "blaziken,zoroark",
+  "id": "dragonite-eelektrik",
+  "name": "Dragonite Eelektrik",
+  "key": "dragonite-mega,eelektrik",
   "count": 2
  },
  {
-  "id": "clefairy-ogerpon",
-  "name": "Clefairy Ogerpon",
-  "key": "clefairy,ogerpon",
+  "id": "okidogi-twm",
+  "name": "Okidogi",
+  "key": "okidogi",
   "count": 2
  },
  {
-  "id": "luxray-ex",
-  "name": "Luxray",
-  "key": "luxray",
-  "count": 1
+  "id": "future-box",
+  "name": "Future Box",
+  "key": "miraidon,iron-crown",
+  "count": 2
+ },
+ {
+  "id": "diancie-dusknoir",
+  "name": "Diancie Dusknoir",
+  "key": "diancie-mega,dusknoir",
+  "count": 2
  },
  {
   "id": "alolan-exeggutor-ex",
@@ -726,33 +780,15 @@
   "count": 1
  },
  {
-  "id": "meowscarada-ex",
-  "name": "Meowscarada",
-  "key": "meowscarada",
-  "count": 1
- },
- {
   "id": "jellicent-dusknoir",
   "name": "Jellicent Dusknoir",
   "key": "jellicent,dusknoir",
   "count": 1
  },
  {
-  "id": "dragapult-toucannon",
-  "name": "Dragapult Toucannon",
-  "key": "dragapult,toucannon",
-  "count": 1
- },
- {
-  "id": "future-box",
-  "name": "Future Box",
-  "key": "miraidon,iron-crown",
-  "count": 1
- },
- {
-  "id": "bloodmoon-ursaluna-sfa",
-  "name": "Bloodmoon Ursaluna",
-  "key": "ursaluna-bloodmoon",
+  "id": "feraligatr-tef",
+  "name": "Feraligatr",
+  "key": "feraligatr",
   "count": 1
  },
  {
@@ -762,21 +798,15 @@
   "count": 1
  },
  {
-  "id": "bronzong-tef",
-  "name": "Bronzong",
-  "key": "bronzong",
+  "id": "koraidon-ex",
+  "name": "Koraidon",
+  "key": "koraidon",
   "count": 1
  },
  {
   "id": "incineroar-ex",
   "name": "Incineroar",
   "key": "incineroar",
-  "count": 1
- },
- {
-  "id": "koraidon-ex",
-  "name": "Koraidon",
-  "key": "koraidon",
   "count": 1
  },
  {
@@ -792,27 +822,15 @@
   "count": 1
  },
  {
+  "id": "relicanth-pbl",
+  "name": "Relicanth",
+  "key": "relicanth",
+  "count": 1
+ },
+ {
   "id": "ancient-box",
   "name": "Ancient Box",
   "key": "roaring-moon,flutter-mane",
-  "count": 1
- },
- {
-  "id": "milotic-ex",
-  "name": "Milotic",
-  "key": "milotic",
-  "count": 1
- },
- {
-  "id": "mega-sharpedo-ex",
-  "name": "Mega Sharpedo",
-  "key": "sharpedo-mega",
-  "count": 1
- },
- {
-  "id": "reging-bolt-bellibolt",
-  "name": "Raging Bolt Bellibolt",
-  "key": "raging-bolt,bellibolt",
   "count": 1
  },
  {
@@ -822,9 +840,21 @@
   "count": 1
  },
  {
-  "id": "diancie-dusknoir",
-  "name": "Diancie Dusknoir",
-  "key": "diancie-mega,dusknoir",
+  "id": "mega-sharpedo-ex",
+  "name": "Mega Sharpedo",
+  "key": "sharpedo-mega",
+  "count": 1
+ },
+ {
+  "id": "milotic-ex",
+  "name": "Milotic",
+  "key": "milotic",
+  "count": 1
+ },
+ {
+  "id": "reging-bolt-bellibolt",
+  "name": "Raging Bolt Bellibolt",
+  "key": "raging-bolt,bellibolt",
   "count": 1
  },
  {
@@ -870,12 +900,6 @@
   "count": 0
  },
  {
-  "id": "dragonite-eelektrik",
-  "name": "Dragonite Eelektrik",
-  "key": "dragonite-mega,eelektrik",
-  "count": 0
- },
- {
   "id": "hydrapple-ex",
   "name": "Hydrapple",
   "key": "hydrapple",
@@ -885,12 +909,6 @@
   "id": "torterra-ex",
   "name": "Torterra",
   "key": "torterra",
-  "count": 0
- },
- {
-  "id": "hydrapple-ogerpon",
-  "name": "Hydrapple Ogerpon",
-  "key": "hydrapple,ogerpon",
   "count": 0
  },
  {
