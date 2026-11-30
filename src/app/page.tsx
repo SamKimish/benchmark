@@ -1,35 +1,30 @@
 import Link from 'next/link'
 import Icon from '@/components/Icon'
 import { requireUser } from '@/lib/supabase/server'
-import { dayKey, dayParts, pct, prettyArch, timeOnly } from '@/lib/format'
+import { dayKey, dayParts, pct, prettyArch } from '@/lib/format'
 import Sprites from '@/components/Sprites'
 import QuickPaste from '@/components/QuickPaste'
-import { MatchEditor, RowActions } from '@/components/MatchEditor'
+import { MatchEditor } from '@/components/MatchEditor'
 import Reanalyse from '@/components/Reanalyse'
 import Stat from '@/components/Stat'
 import { knownTagsFrom } from '@/lib/tags'
-import { gameSprites } from '@/lib/archetypes'
 import { PARSER_VERSION } from '@/lib/games'
 import type { Deck } from '@/lib/types'
+import MatchRows, { mySprites, ROW_COLUMNS, type Row } from './MatchRows'
+import LazyDay from './LazyDay'
 
-interface Row {
-  id: string
-  played_at: string
-  deck_id: string | null
-  my_sprites: string[]
-  my_archetype: string | null
-  result: 'W' | 'L' | null
-  went_first: boolean | null
-  opp_archetype: string | null
-  opponent: string | null
-  tags: string[]
-  win_tags: string[]
-  end_reason: string | null
-  prizes_taken: number
-  prizes_given: number
-}
-
+/** PostgREST hands back at most this many rows a request. */
 const PAGE = 1000
+/** Days whose games are drawn with the page; the rest are fetched when opened, so the page stays small. */
+const EAGER_GAMES = 40
+
+/** A short fingerprint of what a day's rows show, so an open older day knows to fetch them again after an edit. */
+function signature(xs: Row[]) {
+  let h = 5381
+  const s = xs.map((r) => [r.id, r.result, r.deck_id, r.opp_archetype, r.tags.join(','), r.win_tags.join(','), r.my_sprites.join(',')].join(':')).join('|')
+  for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0
+  return (h >>> 0).toString(36)
+}
 
 /** ' good' / ' bad' for a win rate worth colouring, the same thresholds as the stat tiles. */
 const tone = (w: number, n: number) => (!n ? '' : w / n >= 0.55 ? ' good' : w / n < 0.45 ? ' bad' : '')
@@ -47,35 +42,42 @@ function Share({ n, of, kind }: { n: number; of: number; kind: 'good' | 'bad' })
 export default async function MatchLog({ searchParams }: { searchParams: Promise<{ deck?: string; v?: string }> }) {
   const q = await searchParams
   const { supabase } = await requireUser()
-  const { data: deckData } = await supabase.from('decks').select('*').order('name').order('version_order')
+  // everything the page needs is asked for at once; only a deck-name filter has to wait for the decks
+  const decksQ = supabase.from('decks').select('*').order('name').order('version_order')
+  const lastQ = supabase.from('deck_last_played').select('deck_id, last_played')
+  const outdatedQ = supabase.from('games').select('id', { count: 'exact', head: true }).lt('parser_version', PARSER_VERSION)
+  const deckRes = q.deck && !q.v ? await decksQ : null
+  const versionIds = (d: Deck[]) => d.filter((x) => x.name === q.deck).map((x) => x.id)
+  const ids = q.v ? [q.v] : q.deck ? versionIds((deckRes?.data ?? []) as Deck[]) : null
+  const page = (from: number, count = false) => {
+    let query = supabase.from('games').select(ROW_COLUMNS, count ? { count: 'exact' } : undefined)
+      .order('played_at', { ascending: false }).order('id').range(from, from + PAGE - 1)
+    if (ids) query = query.in('deck_id', ids.length ? ids : ['00000000-0000-0000-0000-000000000000'])
+    return query
+  }
+  // the first two pages together (most logs fit), then any more in parallel once the total is known
+  const [{ data: deckData }, { data: last }, { count: outdated }, p0, p1] = await Promise.all([
+    deckRes ?? decksQ, lastQ, outdatedQ, page(0, true), page(PAGE),
+  ])
+  if (p0.error) throw p0.error
+  if (p1.error) throw p1.error
+  const total = p0.count ?? 0
+  const more = await Promise.all(Array.from({ length: Math.max(0, Math.ceil(total / PAGE) - 2) }, (_, i) => page((i + 2) * PAGE)))
+  for (const m of more) if (m.error) throw m.error
+  const rows = [p0, p1, ...more].flatMap((r) => r.data as unknown as Row[])
+
   const decks = (deckData ?? []) as Deck[]
   const deckById = new Map(decks.map((d) => [d.id, d]))
   // decks listed by when they were last played, newest first; never-played decks last
+  const deckLastPlayed: Record<string, string> = Object.fromEntries((last ?? []).map((r) => [r.deck_id as string, r.last_played as string]))
   const lastPlayed = new Map<string, string>()
-  const deckLastPlayed: Record<string, string> = {}
-  await Promise.all(decks.map(async (d) => {
-    const { data } = await supabase.from('games').select('played_at').eq('deck_id', d.id).order('played_at', { ascending: false }).limit(1)
-    const at = data?.[0]?.played_at as string | undefined
-    if (at) deckLastPlayed[d.id] = at
+  for (const d of decks) {
+    const at = deckLastPlayed[d.id]
     if (at && at > (lastPlayed.get(d.name) ?? '')) lastPlayed.set(d.name, at)
-  }))
+  }
   const names = [...new Set(decks.map((d) => d.name))]
     .sort((a, b) => (lastPlayed.get(b) ?? '').localeCompare(lastPlayed.get(a) ?? '') || a.localeCompare(b))
   const versions = decks.filter((d) => d.name === q.deck)
-
-  const ids = q.v ? [q.v] : q.deck ? versions.map((d) => d.id) : null
-  const rows: Row[] = []
-  for (let from = 0; ; from += PAGE) {
-    let query = supabase.from('games')
-      .select('id, played_at, deck_id, my_sprites, my_archetype, result, went_first, opp_archetype, opponent, tags, win_tags, end_reason, prizes_taken:stats->prizes_taken, prizes_given:stats->prizes_given')
-      .order('played_at', { ascending: false })
-      .range(from, from + PAGE - 1)
-    if (ids) query = query.in('deck_id', ids.length ? ids : ['00000000-0000-0000-0000-000000000000'])
-    const { data, error } = await query
-    if (error) throw error
-    rows.push(...(data as unknown as Row[]))
-    if (data.length < PAGE) break
-  }
 
   const done = rows.filter((r) => r.result)
   const wins = (xs: Row[]) => xs.filter((r) => r.result === 'W').length
@@ -93,9 +95,7 @@ export default async function MatchLog({ searchParams }: { searchParams: Promise
 
   // reasons for the edit pop-up, most used first
   const knownTags = knownTagsFrom(rows)
-  const { count: outdated } = await supabase.from('games').select('id', { count: 'exact', head: true }).lt('parser_version', PARSER_VERSION)
   const deck = (r: Row) => (r.deck_id ? deckById.get(r.deck_id) : undefined)
-  const mySprites = (r: Row) => gameSprites(r, deck(r))
   const days: [string, Row[]][] = []
   for (const r of rows) {
     const d = dayKey(r.played_at)
@@ -144,45 +144,30 @@ export default async function MatchLog({ searchParams }: { searchParams: Promise
           <h2 className="section-head">Matches <span className="section-meta">{days.length} {days.length === 1 ? 'day' : 'days'}</span></h2>
           <Reanalyse outdated={outdated ?? 0} />
           <MatchEditor decks={decks} knownTags={knownTags}>
-          {days.map(([day, xs], i) => {
-            const w = wins(xs), l = xs.filter((r) => r.result === 'L').length
-            const decksPlayed = [...new Map(xs.map((r) => mySprites(r)).filter((x) => x.length).map((x) => [x.join(','), x])).values()].slice(0, 2)
-            const { weekday, date } = dayParts(day)
-            return (
-              <details key={day} className="day" open={i === 0}>
-                <summary>
+          {(() => {
+            let shown = 0
+            return days.map(([day, xs], i) => {
+              const w = wins(xs), l = xs.filter((r) => r.result === 'L').length
+              const decksPlayed = [...new Map(xs.map((r) => mySprites(r, deck(r))).filter((x) => x.length).map((x) => [x.join(','), x])).values()].slice(0, 2)
+              const { weekday, date } = dayParts(day)
+              const summary = (
+                <>
                   <span className="day-date"><span className="day-wd">{weekday}</span><span className="day-dm">{date}</span></span>
                   <span className="day-decks">{decksPlayed.map((k) => <span key={k.join(',')} className="deck-chip"><Sprites slugs={k} /></span>)}</span>
                   <span className={`day-record${tone(w, w + l)}`}><strong>{w}–{l}</strong><span className="day-n">{xs.length} {xs.length === 1 ? 'game' : 'games'}</span></span>
                   <span className="chevron" aria-hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M6 9l6 6 6-6" /></svg></span>
-                </summary>
-                <ul className="matches">
-                  {xs.map((r) => (
-                    <li key={r.id} className="match-row">
-                      <Link href={`/games/${r.id}`} className={`match ${r.result ?? 'none'}`}>
-                        <Sprites slugs={mySprites(r)} />
-                        <span className="match-main">
-                          <strong>{r.result === 'W' ? 'Win' : r.result === 'L' ? 'Loss' : 'Unknown'} vs {prettyArch(r.opp_archetype)}</strong>
-                          <span className="match-meta">
-                            <span className="muted">{timeOnly(r.played_at)}</span>
-                            {deck(r) ? <span className="deck-name">{deck(r)!.name}{deck(r)!.version && <span className="ver">{deck(r)!.version}</span>}</span> : <span className="muted">No deck</span>}
-                            <span className="muted">prizes {r.prizes_taken}–{r.prizes_given}</span>
-                          </span>
-                        </span>
-                        <span className="match-tags">
-                          {r.win_tags.map((t) => <span key={`w-${t}`} className="pill good">{t}</span>)}
-                          {r.tags.map((t) => <span key={`l-${t}`} className="pill bad">{t}</span>)}
-                        </span>
-                        <span className="match-order">{r.went_first === null ? '–' : r.went_first ? '1st' : '2nd'}</span>
-                        <Sprites arch={r.opp_archetype} />
-                      </Link>
-                      <RowActions row={r} />
-                    </li>
-                  ))}
-                </ul>
-              </details>
-            )
-          })}
+                </>
+              )
+              const eager = i === 0 || shown < EAGER_GAMES
+              shown += xs.length
+              return eager ? (
+                <details key={day} className="day" open={i === 0}>
+                  <summary>{summary}</summary>
+                  <MatchRows rows={xs} decks={deckById} />
+                </details>
+              ) : <LazyDay key={day} day={day} deckIds={ids} sig={signature(xs)} summary={summary} />
+            })
+          })()}
           </MatchEditor>
 
           <div className="grid2">

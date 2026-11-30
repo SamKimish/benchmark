@@ -831,3 +831,4 @@ details.deck-archive[open] .archive-grid > .deck-tile { animation: shelf-in .6s 
   details.deck-archive[open] .archive-grid > .deck-tile { animation: none; }
   .archive-stack .deck-chip, .deck-tile.archived .mosaic, details.deck-archive > summary { transition: none; }
 }
+.day-loading { display: flex; justify-content: center; padding: 14px 0; margin: 0; }

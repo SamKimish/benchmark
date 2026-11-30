@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Jost } from 'next/font/google'
-import { supabaseServer } from '@/lib/supabase/server'
+import { currentUser } from '@/lib/supabase/server'
 import SiteNav from '@/components/SiteNav'
 import './globals.css'
 
@@ -13,17 +13,17 @@ export const metadata: Metadata = {
 }
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  const { data } = await (await supabaseServer()).auth.getUser()
+  const { user } = await currentUser()
   return (
     <html lang="en-GB" className={jost.variable}>
       <body>
-        <header className={`site-header${data.user ? '' : ' signed-out'}`}>
+        <header className={`site-header${user ? '' : ' signed-out'}`}>
           <div className="site-bar">
             <Link href="/" className="brand" aria-label="BenchMark home">
               <img src="/header/ball.png" alt="" className="brand-ball" />
               <span className="brand-name">BenchMark</span>
             </Link>
-            {data.user && <SiteNav />}
+            {user && <SiteNav />}
           </div>
         </header>
         <main>{children}</main>
