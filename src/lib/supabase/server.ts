@@ -1,3 +1,4 @@
+import { cache } from 'react'
 import { createServerClient } from '@supabase/ssr'
 import { cookies } from 'next/headers'
 import { redirect } from 'next/navigation'
@@ -18,10 +19,22 @@ export async function supabaseServer() {
   })
 }
 
+/**
+ * The signed-in user, or null. Checked once per request (the layout and the page share it), and from the
+ * session's signed token rather than a trip to Supabase Auth: the project signs with an asymmetric key, so
+ * getClaims verifies the token locally against the cached public key. The proxy has already refreshed the
+ * session and turned away anyone signed out.
+ */
+export const currentUser = cache(async () => {
+  const supabase = await supabaseServer()
+  const { data } = await supabase.auth.getClaims()
+  const c = data?.claims
+  return c?.sub ? { supabase, user: { id: c.sub, email: (c.email as string | undefined) ?? '' } } : { supabase, user: null }
+})
+
 /** The signed-in user and a client acting as them; sends anyone else to /login. */
 export async function requireUser() {
-  const supabase = await supabaseServer()
-  const { data } = await supabase.auth.getUser()
-  if (!data.user) redirect('/login')
-  return { supabase, user: data.user }
+  const { supabase, user } = await currentUser()
+  if (!user) redirect('/login')
+  return { supabase, user }
 }
