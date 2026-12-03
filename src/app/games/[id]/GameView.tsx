@@ -11,6 +11,8 @@ import GameNotes from '@/components/GameNotes'
 import Icon from '@/components/Icon'
 import { MatchEditor, RowActions } from '@/components/MatchEditor'
 import type { KnownTags } from '@/components/GameDialog'
+import TagPill from '@/components/TagPill'
+import { tagInfos, type TagBook } from '@/lib/tags'
 
 /** A headline number for one game. `tone` colours it when it's clearly good or bad for you. */
 function Tile({ label, value, sub, tone }: { label: string; value: string; sub?: string; tone?: 'good' | 'bad' }) {
@@ -24,7 +26,7 @@ function Tile({ label, value, sub, tone }: { label: string; value: string; sub?:
 }
 
 /** The game page itself, given everything it shows. */
-export default function GameView({ game, decks, knownTags }: { game: Game; decks: Deck[]; knownTags: KnownTags }) {
+export default function GameView({ game, decks, knownTags, book }: { game: Game; decks: Deck[]; knownTags: KnownTags; book: TagBook }) {
   const s = game.stats
   const deck = (decks).find((d) => d.id === game.deck_id)
   const myArch = deck?.archetype ?? game.my_archetype
@@ -70,8 +72,8 @@ export default function GameView({ game, decks, knownTags }: { game: Game; decks
 
       {(game.win_tags.length > 0 || game.tags.length > 0) && (
         <div className="hero-tags">
-          {game.win_tags.map((t) => <span key={`w-${t}`} className="pill good">{t}</span>)}
-          {game.tags.map((t) => <span key={`l-${t}`} className="pill bad">{t}</span>)}
+          {tagInfos('win', game.win_tags, book).map((t) => <TagPill key={`w-${t.ref}`} tag={t} kind="win" />)}
+          {tagInfos('loss', game.tags, book).map((t) => <TagPill key={`l-${t.ref}`} tag={t} kind="loss" />)}
         </div>
       )}
 

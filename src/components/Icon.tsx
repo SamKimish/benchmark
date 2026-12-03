@@ -14,6 +14,8 @@ const PATHS = {
   edit: 'M4 20h4L19 9l-4-4L4 16zM14 6l4 4',
   link: 'M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1',
   external: 'M14 4h6v6M20 4l-9 9M18 14v6H4V6h6',
+  merge: 'M6 4v6a4 4 0 0 0 4 4h8M15 11l3 3-3 3M6 20v-6',
+  check: 'M5 12l5 5L20 7',
 } as const
 
 export type IconName = keyof typeof PATHS

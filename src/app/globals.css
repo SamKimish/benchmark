@@ -832,3 +832,37 @@ details.deck-archive[open] .archive-grid > .deck-tile { animation: shelf-in .6s 
   .archive-stack .deck-chip, .deck-tile.archived .mosaic, details.deck-archive > summary { transition: none; }
 }
 .day-loading { display: flex; justify-content: center; padding: 14px 0; margin: 0; }
+
+/* Tags: colour says right (green) or wrong (red); auto tags are outlined with a bolt, your own are solid */
+.pill { align-items: center; gap: 3px; }
+.pill .auto-mark, .tag-toggle .auto-mark { flex: none; opacity: .85; }
+.pill.auto { display: inline-flex; }
+.pill.custom.good, .match-tags .pill.custom.good, .hero-tags .pill.custom.good { background: var(--win); border-color: var(--win); color: var(--panel); }
+.pill.custom.bad, .match-tags .pill.custom.bad, .hero-tags .pill.custom.bad { background: var(--loss); border-color: var(--loss); color: var(--panel); }
+.tag-toggle { display: inline-flex; align-items: center; gap: 4px; }
+.tag-settings { max-width: 1000px; }
+.tag-legend { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; padding: 10px 12px; border-radius: 10px; background: var(--bg); margin: 4px 0 16px; }
+.tag-legend-item { display: inline-flex; align-items: center; gap: 6px; }
+.tag-legend-item .pill { margin: 0; }
+.tag-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.tag-col h3 { margin: 0 0 4px; font-size: 1rem; }
+.tag-sub { margin: 14px 0 6px; font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 600; }
+.tag-sub .small { text-transform: none; letter-spacing: 0; font-weight: 400; margin-left: 4px; }
+.tag-list { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 10px; }
+.tag-row { padding: 6px 6px 6px 10px; }
+.tag-row + .tag-row { border-top: 1px solid var(--line); }
+.tag-row-main { display: flex; align-items: center; gap: 10px; min-height: 34px; }
+.tag-row-main .pill { margin: 0; }
+.tag-row-tools { margin-left: auto; display: inline-flex; }
+.tag-row-edit, .tag-row-merge, .tag-add-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; }
+.tag-row-edit input { flex: 1; min-width: 140px; }
+.tag-row-edit button, .tag-row-merge button, .tag-add-row button { display: inline-flex; align-items: center; gap: 6px; }
+.tag-row-merge { margin-top: 8px; }
+.tag-row-merge label { flex: 1; min-width: 160px; }
+.tag-row-note { flex-basis: 100%; margin: 0; }
+.tag-add-row { margin-top: 10px; }
+.tag-add-row input { flex: 1; min-width: 140px; }
+.auto-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 10px; }
+.auto-list li { display: inline-flex; align-items: center; gap: 4px; }
+.auto-list .pill { margin: 0; }
+.tag-row .error { margin: 6px 0 0; }

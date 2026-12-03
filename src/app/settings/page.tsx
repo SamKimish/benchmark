@@ -2,6 +2,8 @@ import Link from 'next/link'
 import { redirect } from 'next/navigation'
 import { requireUser } from '@/lib/supabase/server'
 import SubmitButton from '@/components/SubmitButton'
+import { loadCustomTags, loadTagUsage } from '@/lib/tag-store'
+import TagSettings from './TagSettings'
 
 async function changePassword(form: FormData) {
   'use server'
@@ -16,10 +18,13 @@ async function changePassword(form: FormData) {
 export default async function Settings({ searchParams }: { searchParams: Promise<{ saved?: string; error?: string }> }) {
   const q = await searchParams
   const { supabase, user } = await requireUser()
-  const [{ count: games }, { count: decks }] = await Promise.all([
+  const [{ count: games }, { count: decks }, custom, usage] = await Promise.all([
     supabase.from('games').select('id', { count: 'exact', head: true }),
     supabase.from('decks').select('id', { count: 'exact', head: true }).eq('active', true),
+    loadCustomTags(supabase), loadTagUsage(supabase),
   ])
+  const uses = { loss: {} as Record<string, number>, win: {} as Record<string, number> }
+  for (const u of usage) uses[u.kind][u.ref] = u.n
   return (
     <>
       <h1>Settings</h1>
@@ -28,6 +33,7 @@ export default async function Settings({ searchParams }: { searchParams: Promise
         <p>Signed in as <strong>{user.email}</strong></p>
         <p className="muted small">{games ?? 0} games and {decks ?? 0} decks saved.</p>
       </div>
+      <div id="tags" style={{ marginTop: 16 }}><TagSettings custom={custom} uses={uses} /></div>
       <div className="panel form" style={{ marginTop: 16 }}>
         <h2 style={{ marginTop: 0 }}>Change password</h2>
         <form action={changePassword} className="form">

@@ -7,33 +7,46 @@ import Pokeball from './Pokeball'
 import Sprites from './Sprites'
 import { spritesOf } from '@/lib/archetypes'
 import DeckPicker from './DeckPicker'
+import { AutoMark } from './TagPill'
+import { cleanTagName, NEW_TAG, type TagInfo, type TagKind } from '@/lib/tags'
 
 export interface GameFields { deckId: string; oppArchetype: string; result: 'W' | 'L' | null; tags: string[]; winTags: string[] }
 /** The reasons offered in the pop-up, most used first. */
-export interface KnownTags { loss: string[]; win: string[] }
+export type KnownTags = Record<TagKind, TagInfo[]>
 
-/** Reasons as toggles (most used first), plus a small "+ New" to add one of your own. */
-function TagPicker({ value, known, onChange, good, label, example }: {
-  value: string[]; known: string[]; onChange: (tags: string[]) => void; good?: boolean; label: string; example: string
+/**
+ * Reasons as toggles (most used first), plus a small "+ New" to add one of your own. The value is what
+ * the game stores: auto tags by name, custom tags by id, and a just-typed tag as `new:Name` until saved.
+ */
+function TagPicker({ value, known, onChange, kind, label, example }: {
+  value: string[]; known: TagInfo[]; onChange: (tags: string[]) => void; kind: TagKind; label: string; example: string
 }) {
   const [adding, setAdding] = useState(false)
   const [more, setMore] = useState(false)
   const [text, setText] = useState('')
+  // the known tags plus any chosen ones they don't cover (just typed, or a name from before tags had ids)
+  const all = [...known, ...value.filter((r) => !known.some((t) => t.ref === r))
+    .map((r) => ({ ref: r, name: r.startsWith(NEW_TAG) ? r.slice(NEW_TAG.length) : r, auto: false }))]
   // the chosen tags plus the most used ones; the rest wait behind "More"
-  const all = [...new Set([...known, ...value])]
-  const shown = more ? all : all.filter((t, i) => i < 6 || value.includes(t))
+  const shown = more ? all : all.filter((t, i) => i < 6 || value.includes(t.ref))
   const hidden = all.length - shown.length
-  const toggle = (t: string) => onChange(value.includes(t) ? value.filter((x) => x !== t) : [...value, t])
+  const toggle = (r: string) => onChange(value.includes(r) ? value.filter((x) => x !== r) : [...value, r])
   function add() {
-    const t = text.trim().replace(/\s+/g, ' ')
-    if (t && !value.includes(t)) onChange([...value, t[0].toUpperCase() + t.slice(1)])
+    const name = cleanTagName(text)
+    // a name that's already a tag picks that tag
+    const same = all.find((t) => t.name.toLowerCase() === name.toLowerCase())
+    const ref = same ? same.ref : `${NEW_TAG}${name}`
+    if (name && !value.includes(ref)) onChange([...value, ref])
     setText('')
     setAdding(false)
   }
   return (
-    <div className={`tag-picker${good ? ' good' : ''}`} role="group" aria-label={label}>
+    <div className={`tag-picker${kind === 'win' ? ' good' : ''}`} role="group" aria-label={label}>
       {shown.map((t) => (
-        <button key={t} type="button" className={`tag-toggle${value.includes(t) ? ' on' : ''}`} aria-pressed={value.includes(t)} onClick={() => toggle(t)}>{t}</button>
+        <button key={t.ref} type="button" className={`tag-toggle${value.includes(t.ref) ? ' on' : ''}${t.auto ? ' auto' : ''}`}
+          aria-pressed={value.includes(t.ref)} onClick={() => toggle(t.ref)} title={t.auto ? 'Auto tag, found in the game log' : 'Your own tag'}>
+          {t.auto && <AutoMark />}{t.name}
+        </button>
       ))}
       {hidden > 0 && <button type="button" className="tag-toggle tag-add" onClick={() => setMore(true)}>More ({hidden})</button>}
       {adding ? (
@@ -114,11 +127,11 @@ export default function GameDialog({ title, info, initial, myArch, decks, knownT
           </div>
           <div>
             <span className="reason-label good">What went right</span>
-            <TagPicker good label="Win reasons" example="e.g. Good prizing" value={f.winTags} known={knownTags.win} onChange={(winTags) => setF({ ...f, winTags })} />
+            <TagPicker kind="win" label="Win reasons" example="e.g. Good prizing" value={f.winTags} known={knownTags.win} onChange={(winTags) => setF({ ...f, winTags })} />
           </div>
           <div>
             <span className="reason-label">What went wrong</span>
-            <TagPicker label="Loss reasons" example="e.g. Bad prizing" value={f.tags} known={knownTags.loss} onChange={(tags) => setF({ ...f, tags })} />
+            <TagPicker kind="loss" label="Loss reasons" example="e.g. Bad prizing" value={f.tags} known={knownTags.loss} onChange={(tags) => setF({ ...f, tags })} />
           </div>
           {children}
         </div>
