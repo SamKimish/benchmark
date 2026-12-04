@@ -5,15 +5,19 @@ import { gameRow, PARSER_VERSION } from '@/lib/games'
 import { baseArchetype, isHammer } from '@/lib/parser'
 import { prettyArch } from '@/lib/format'
 import { spritesOf } from '@/lib/archetypes'
+import { storeTagRefs } from '@/lib/tag-store'
+import { isAutoTag } from '@/lib/tags'
 
 export interface GameEdit { deckId: string | null; oppArchetype: string | null; result: 'W' | 'L'; tags: string[]; winTags: string[] }
 
 /** Change what a saved game is filed as: deck, opponent's deck, result, and loss and win reasons. */
 export async function updateGame(id: string, edit: GameEdit): Promise<{ error?: string }> {
   const { supabase } = await requireUser()
+  // new custom tags typed in the pop-up are made here, and every tag is stored by id
+  const [tags, winTags] = await storeTagRefs(supabase, [{ kind: 'loss', refs: edit.tags }, { kind: 'win', refs: edit.winTags }])
   const patch: Record<string, unknown> = {
     deck_id: edit.deckId, opp_archetype: edit.oppArchetype?.trim() || null, result: edit.result,
-    tags: edit.tags, win_tags: edit.winTags,
+    tags, win_tags: winTags,
   }
   const { data: game } = await supabase.from('games').select('log, deck_id').eq('id', id).single()
   if (game && game.deck_id !== edit.deckId) {
@@ -49,13 +53,13 @@ const sameSet = (a: string[], b: string[]) => a.length === b.length && a.every((
 /**
  * Run saved games through the current parser again, a batch at a time: new stats and win reasons,
  * and the Hammer version of opponents' decks. Anything the user chose by hand (loss reasons, the
- * opponent's deck) is kept; only the parser's own guesses are replaced.
+ * opponent's deck, custom win reasons) is kept; only the parser's own guesses are replaced.
  */
 export async function reanalyseGames(): Promise<{ done: number; left: number; error?: string }> {
   const { supabase } = await requireUser()
   const [{ data: decks }, { data: games, error }] = await Promise.all([
     supabase.from('decks').select('id, archetype'),
-    supabase.from('games').select('id, log, deck_id, result, tags, opp_archetype, stats')
+    supabase.from('games').select('id, log, deck_id, result, tags, win_tags, opp_archetype, stats')
       .lt('parser_version', PARSER_VERSION).limit(100),
   ])
   if (error) return { done: 0, left: 0, error: error.message }
@@ -77,7 +81,8 @@ export async function reanalyseGames(): Promise<{ done: number; left: number; er
         my_archetype: r.my_archetype,
         opp_archetype: hammerOf || !opp || opp === old.opp_archetype ? r.opp_archetype : opp,
         tags: handTagged ? g.tags : r.tags,
-        win_tags: r.win_tags,
+        // the parser's win reasons, and any custom ones the user added
+        win_tags: [...r.win_tags, ...((g.win_tags ?? []) as string[]).filter((t) => !isAutoTag('win', t))],
         end_reason: r.end_reason,
         stats: r.stats,
         parser_version: PARSER_VERSION,

@@ -7,7 +7,9 @@ import QuickPaste from '@/components/QuickPaste'
 import { MatchEditor } from '@/components/MatchEditor'
 import Reanalyse from '@/components/Reanalyse'
 import Stat from '@/components/Stat'
-import { knownTagsFrom } from '@/lib/tags'
+import { knownTags as knownTagsOf, tagBook, tagInfo, type TagKind } from '@/lib/tags'
+import { loadCustomTags, loadTagUsage } from '@/lib/tag-store'
+import TagPill from '@/components/TagPill'
 import { PARSER_VERSION } from '@/lib/games'
 import type { Deck } from '@/lib/types'
 import MatchRows, { mySprites, ROW_COLUMNS, type Row } from './MatchRows'
@@ -56,8 +58,8 @@ export default async function MatchLog({ searchParams }: { searchParams: Promise
     return query
   }
   // the first two pages together (most logs fit), then any more in parallel once the total is known
-  const [{ data: deckData }, { data: last }, { count: outdated }, p0, p1] = await Promise.all([
-    deckRes ?? decksQ, lastQ, outdatedQ, page(0, true), page(PAGE),
+  const [{ data: deckData }, { data: last }, { count: outdated }, p0, p1, custom, usage] = await Promise.all([
+    deckRes ?? decksQ, lastQ, outdatedQ, page(0, true), page(PAGE), loadCustomTags(supabase), loadTagUsage(supabase),
   ])
   if (p0.error) throw p0.error
   if (p1.error) throw p1.error
@@ -94,7 +96,11 @@ export default async function MatchLog({ searchParams }: { searchParams: Promise
   for (const r of done) if (r.result === 'W') for (const t of r.win_tags) winCounts.set(t, (winCounts.get(t) ?? 0) + 1)
 
   // reasons for the edit pop-up, most used first
-  const knownTags = knownTagsFrom(rows)
+  const knownTags = knownTagsOf(usage, custom)
+  const book = tagBook(custom)
+  // a reason as counted above, drawn as its pill (a deleted custom tag isn't drawn)
+  const counted = (kind: TagKind, counts: Map<string, number>) =>
+    [...counts.entries()].flatMap(([ref, n]) => { const t = tagInfo(kind, ref, book); return t ? [{ t, n }] : [] }).sort((a, b) => b.n - a.n)
   const deck = (r: Row) => (r.deck_id ? deckById.get(r.deck_id) : undefined)
   const days: [string, Row[]][] = []
   for (const r of rows) {
@@ -163,7 +169,7 @@ export default async function MatchLog({ searchParams }: { searchParams: Promise
               return eager ? (
                 <details key={day} className="day" open={i === 0}>
                   <summary>{summary}</summary>
-                  <MatchRows rows={xs} decks={deckById} />
+                  <MatchRows rows={xs} decks={deckById} book={book} />
                 </details>
               ) : <LazyDay key={day} day={day} deckIds={ids} sig={signature(xs)} summary={summary} />
             })
@@ -198,8 +204,8 @@ export default async function MatchLog({ searchParams }: { searchParams: Promise
                 <table className="data">
                   <thead><tr><th>Reason</th><th className="num">Losses</th><th className="share-col">Share</th></tr></thead>
                   <tbody>
-                    {[...tagCounts.entries()].sort((a, b) => b[1] - a[1]).map(([t, n]) => (
-                      <tr key={t}><td><span className="pill bad">{t}</span></td><td className="num">{n}</td><td><Share n={n} of={losses} kind="bad" /></td></tr>
+                    {counted('loss', tagCounts).map(({ t, n }) => (
+                      <tr key={t.ref}><td><TagPill tag={t} kind="loss" /></td><td className="num">{n}</td><td><Share n={n} of={losses} kind="bad" /></td></tr>
                     ))}
                   </tbody>
                 </table>
@@ -209,8 +215,8 @@ export default async function MatchLog({ searchParams }: { searchParams: Promise
                 <table className="data">
                   <thead><tr><th>Reason</th><th className="num">Wins</th><th className="share-col">Share</th></tr></thead>
                   <tbody>
-                    {[...winCounts.entries()].sort((a, b) => b[1] - a[1]).map(([t, n]) => (
-                      <tr key={t}><td><span className="pill good">{t}</span></td><td className="num">{n}</td><td><Share n={n} of={wins(done)} kind="good" /></td></tr>
+                    {counted('win', winCounts).map(({ t, n }) => (
+                      <tr key={t.ref}><td><TagPill tag={t} kind="win" /></td><td className="num">{n}</td><td><Share n={n} of={wins(done)} kind="good" /></td></tr>
                     ))}
                   </tbody>
                 </table>

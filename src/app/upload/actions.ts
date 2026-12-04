@@ -6,6 +6,7 @@ import { LogError } from '@/lib/parser'
 import { TC_DECKS } from '@/lib/training-court'
 import { deckSprites, spritesOf } from '@/lib/archetypes'
 import type { Deck } from '@/lib/types'
+import { storeTagRefs } from '@/lib/tag-store'
 
 export interface UploadItem {
   log: string
@@ -72,6 +73,9 @@ export async function saveGames(items: UploadItem[]): Promise<{ saved: number; d
     }
   }
   if (!rows.length) return { saved: 0, duplicates: 0, errors }
+  // tags typed or imported by name are stored as the auto or custom tag of that name
+  const stored = await storeTagRefs(supabase, rows.flatMap((r) => [{ kind: 'loss' as const, refs: r.tags }, { kind: 'win' as const, refs: r.win_tags }]))
+  rows.forEach((r, i) => { r.tags = stored[2 * i]; r.win_tags = stored[2 * i + 1] })
   const { data, error } = await supabase
     .from('games')
     .upsert(rows, { onConflict: 'user_id,log_hash', ignoreDuplicates: true })

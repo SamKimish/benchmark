@@ -4,6 +4,8 @@ import { RowActions } from '@/components/MatchEditor'
 import { prettyArch, timeOnly } from '@/lib/format'
 import { gameSprites } from '@/lib/archetypes'
 import type { Deck } from '@/lib/types'
+import TagPill from '@/components/TagPill'
+import { tagInfos, type TagBook } from '@/lib/tags'
 
 export interface Row {
   id: string
@@ -31,7 +33,7 @@ export type RowDeck = Pick<Deck, 'id' | 'name' | 'version' | 'archetype' | 'spri
 export const mySprites = (r: Row, deck: RowDeck | undefined) => gameSprites(r, deck)
 
 /** One day's games on the match log. */
-export default function MatchRows({ rows, decks }: { rows: Row[]; decks: Map<string, RowDeck> }) {
+export default function MatchRows({ rows, decks, book }: { rows: Row[]; decks: Map<string, RowDeck>; book: TagBook }) {
   return (
     <ul className="matches">
       {rows.map((r) => {
@@ -49,8 +51,8 @@ export default function MatchRows({ rows, decks }: { rows: Row[]; decks: Map<str
                 </span>
               </span>
               <span className="match-tags">
-                {r.win_tags.map((t) => <span key={`w-${t}`} className="pill good">{t}</span>)}
-                {r.tags.map((t) => <span key={`l-${t}`} className="pill bad">{t}</span>)}
+                {tagInfos('win', r.win_tags, book).map((t) => <TagPill key={`w-${t.ref}`} tag={t} kind="win" />)}
+                {tagInfos('loss', r.tags, book).map((t) => <TagPill key={`l-${t.ref}`} tag={t} kind="loss" />)}
               </span>
               <span className="match-order">{r.went_first === null ? '–' : r.went_first ? '1st' : '2nd'}</span>
               <Sprites arch={r.opp_archetype} />
