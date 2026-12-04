@@ -45,7 +45,7 @@ function TagPicker({ value, known, onChange, kind, label, example }: {
       {shown.map((t) => (
         <button key={t.ref} type="button" className={`tag-toggle${value.includes(t.ref) ? ' on' : ''}${t.auto ? ' auto' : ''}`}
           aria-pressed={value.includes(t.ref)} onClick={() => toggle(t.ref)} title={t.auto ? 'Auto tag, found in the game log' : 'Your own tag'}>
-          {t.auto && <AutoMark />}{t.name}
+          {t.name}{t.auto && <AutoMark />}
         </button>
       ))}
       {hidden > 0 && <button type="button" className="tag-toggle tag-add" onClick={() => setMore(true)}>More ({hidden})</button>}

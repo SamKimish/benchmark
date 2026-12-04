@@ -3,7 +3,7 @@ import type { TagInfo, TagKind } from '@/lib/tags'
 /** The little bolt on auto tags: the log reader put it there. */
 export function AutoMark({ size = 11 }: { size?: number }) {
   return (
-    <svg className="auto-mark" width={size} height={size} viewBox="0 0 24 24" aria-hidden fill="currentColor">
+    <svg className="auto-mark" width={size} height={size} viewBox="2 1 20 22" aria-hidden fill="currentColor">
       <path d="M14 1.5L4 13.5h6.5L9 22.5l11-13h-6.8z" />
     </svg>
   )
@@ -17,7 +17,7 @@ export default function TagPill({ tag, kind, className = '' }: { tag: TagInfo; k
   return (
     <span className={`pill ${kind === 'win' ? 'good' : 'bad'} ${tag.auto ? 'auto' : 'custom'} ${className}`.trim()}
       title={tag.auto ? 'Auto tag, found in the game log' : 'Your own tag'}>
-      {tag.auto && <AutoMark />}{tag.name}
+      {tag.name}{tag.auto && <AutoMark />}
     </span>
   )
 }
