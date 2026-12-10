@@ -1,5 +1,5 @@
 /** Parse a TCG Live game log into a game record. Port of the ptcg-pipeline parse.py. */
-import { detectMe, esc, normalize, splitCards } from './text'
+import { detectMe, endLineOf, esc, normalize, splitCards } from './text'
 
 export const TWO_PRIZERS_SUPPORT = new Set(['Meowth ex', 'Fezandipiti ex', "Lillie's Clefairy ex", 'Squawkabilly ex'])
 // abilities are also "used"; these are never attacks
@@ -131,8 +131,7 @@ export function parse(raw: string, me?: string): ParsedGame {
   })
 
   // end reason, from the final line (TCG Live writes it from the exporter's point of view)
-  const nonEmpty = lines.filter((l) => l.trim())
-  const endLine = nonEmpty[nonEmpty.length - 1] ?? ''
+  const endLine = endLineOf(lines)
   const w = endLine.match(/(\S+) wins\.?$/)
   const ends: [string, EndReason][] = [['You conceded', 'i_conceded'], ['Opponent conceded', 'opp_conceded'],
     ['Prize cards', 'prizes'], ['No Benched', 'no_bench'], ['inactive', 'timeout'], ['ran out of cards', 'deckout']]
