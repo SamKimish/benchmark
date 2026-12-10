@@ -3,7 +3,7 @@
  * Each main line of the log is one event; its "- …" lines are details and its "• …" lines are cards.
  */
 import { parse, type Side } from './parse'
-import { esc, normalize, splitCards } from './text'
+import { endLineOf, esc, normalize, splitCards } from './text'
 
 export type EventKind =
   | 'attack' | 'ability' | 'ko' | 'prize' | 'evolve' | 'bench' | 'active' | 'stadium' | 'trainer'
@@ -47,8 +47,7 @@ export function timeline(raw: string): Timeline {
     .replace(new RegExp(`^${esc(me)} `), 'You ').replace(new RegExp(`\\b${esc(me)}\\b`, 'g'), 'you')
 
   const lines = normalize(raw).split('\n')
-  const nonEmpty = lines.filter((l) => l.trim())
-  const endLine = nonEmpty[nonEmpty.length - 1] ?? ''
+  const endLine = endLineOf(lines)
   const isEnd = (ln: string) => ln === endLine && /wins|conceded|Prize cards|Benched|inactive|ran out/.test(ln)
 
   const setup: LogEvent[] = []

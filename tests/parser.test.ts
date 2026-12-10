@@ -145,3 +145,31 @@ describe('timeline', () => {
     expect(tl.end).toBe('You won. All Prize cards taken.')
   })
 })
+
+describe('a log with lines after the result', () => {
+  // Boomerang Energy reattaches itself after the winning KO, so "Alpakamelon wins." isn't the last line.
+  const log = fixture('boomerang-after-win.txt')
+
+  it('still reads the result, prizes and Knockouts', () => {
+    const s = gameStats(log)
+    expect(s).toMatchObject({
+      me: 'Kimish17', opponent: 'Alpakamelon', result: 'L', went_first: false, end_reason: 'Prizes',
+      prizes_taken: 2, prizes_given: 6, opp_mulligans: 1, first_prize: 'Opponent', prize_states: [[0, 0], [0, 2], [2, 2], [2, 6]],
+    })
+    expect(parse(log).kos.map((k) => `${k.side}:${k.mon}`)).toEqual(
+      ['me:Meowth ex', "opp:Lillie's Clefairy ex", 'me:Drakloak', 'me:Budew', 'me:Dragapult ex'])
+  })
+
+  it('keeps every turn in the game view, ending on the result', async () => {
+    const { timeline } = await import('@/lib/parser/timeline')
+    const tl = timeline(log)
+    expect(tl.turns).toHaveLength(19)
+    expect(tl.turns.at(-1)?.score).toEqual([2, 6])
+    expect(tl.end).toBe('Alpakamelon won. Opponent took all of their Prize cards.')
+  })
+
+  it('reads a log that was copied HTML-escaped', () => {
+    const escaped = log.replace(/'/g, '&#39;')
+    expect(gameStats(escaped)).toMatchObject({ result: 'L', prizes_given: 6, opening_hand: expect.arrayContaining(["Rosa's Encouragement"]) })
+  })
+})

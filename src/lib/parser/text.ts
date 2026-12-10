@@ -5,7 +5,7 @@ export const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 /** Line endings to \n, newer "Turn # 3 - Name's Turn" headers to the older "Name's Turn",
  * and fill in the "[playerName]'s Turn" headers some TCG Live exports have. */
 export function normalize(raw: string): string {
-  const lines = raw.replace(/\r\n/g, '\n').replace(/\r/g, '').split('\n')
+  const lines = decodeEntities(raw).replace(/\r\n/g, '\n').replace(/\r/g, '').split('\n')
   for (let i = 0; i < lines.length; i++) {
     lines[i] = lines[i].replace(/^Turn # \d+ - (?=.+'s Turn$)/, '')
     if (lines[i] === "[playerName]'s Turn") {
@@ -15,6 +15,25 @@ export function normalize(raw: string): string {
     }
   }
   return lines.join('\n')
+}
+
+/** Logs copied out of a web page can arrive HTML-escaped ("Rosa&#39;s Encouragement"). */
+const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' }
+function decodeEntities(s: string): string {
+  if (!s.includes('&')) return s
+  return s.replace(/&(?:#(\d+)|#x([0-9a-f]+)|(amp|lt|gt|quot|apos|nbsp));/gi, (all, dec, hex, name) =>
+    dec ? String.fromCodePoint(Number(dec)) : hex ? String.fromCodePoint(parseInt(hex, 16)) : ENTITIES[name.toLowerCase()] ?? all)
+}
+
+/**
+ * The line that ends the game ("Opponent took all of their Prize cards. Alpakamelon wins."). Usually the last
+ * line, but effects can still fire after it (Boomerang Energy reattaching itself), so take the last "wins." line
+ * and fall back to the last line for logs that stop before the result.
+ */
+export function endLineOf(lines: string[]): string {
+  const nonEmpty = lines.filter((l) => l.trim())
+  for (let i = nonEmpty.length - 1; i >= 0; i--) if (/^[^-\s].*\S+ wins\.?$/.test(nonEmpty[i])) return nonEmpty[i]
+  return nonEmpty[nonEmpty.length - 1] ?? ''
 }
 
 export const splitCards = (s: string) => s.split(',').map((c) => c.trim()).filter(Boolean)
