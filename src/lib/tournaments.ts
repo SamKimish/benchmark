@@ -99,6 +99,25 @@ export function normaliseRounds(raw: unknown): Round[] {
   })
 }
 
+/**
+ * Everyone you have played, for suggesting names as you type: the most-played first, then the most
+ * recent. Spellings that differ only in case or spacing count as one person, written the latest way.
+ */
+export function pastOpponents(ts: { start_date: string; rounds: unknown }[]): string[] {
+  const seen = new Map<string, { name: string; n: number; last: string }>()
+  for (const t of ts) {
+    for (const r of normaliseRounds(t.rounds)) {
+      const name = r.opponent.trim().replace(/\s+/g, ' ')
+      if (!name) continue
+      const key = name.toLowerCase()
+      const was = seen.get(key)
+      if (!was) seen.set(key, { name, n: 1, last: t.start_date })
+      else seen.set(key, { name: t.start_date >= was.last ? name : was.name, n: was.n + 1, last: t.start_date > was.last ? t.start_date : was.last })
+    }
+  }
+  return [...seen.values()].sort((a, b) => b.n - a.n || b.last.localeCompare(a.last) || a.name.localeCompare(b.name)).map((x) => x.name)
+}
+
 /** Whether round i is the first of day two. */
 export const startsDay2 = (rounds: Pick<Round, 'day'>[], i: number) => (rounds[i]?.day ?? 1) > 1 && (rounds[i - 1]?.day ?? 1) === 1
 

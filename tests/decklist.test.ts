@@ -97,3 +97,13 @@ describe('Hammer decks', () => {
     expect(matchArchetypes(['Dreepy', 'Drakloak', 'Dragapult ex'], 6, true)[0].name).toBe('Hammer Pult')
   })
 })
+
+describe('Decks built from two Pokémon', () => {
+  it('keep both when each is a deck of its own', async () => {
+    const { prettyArch } = await import('@/lib/format')
+    const { deckSprites } = await import('@/lib/archetypes')
+    expect(prettyArch('greninja,zoroark')).toBe('Greninja / Zoroark')
+    expect(deckSprites('greninja,zoroark')).toEqual(['greninja', 'zoroark'])
+    expect(prettyArch('hydreigon,pidgeot')).toBe('Hydreigon')   // Pidgeot is only support
+  })
+})
