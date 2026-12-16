@@ -6,11 +6,14 @@ export interface Archetype { id: string; name: string; key: string; count: numbe
 export const LIMITLESS: Archetype[] = data
 
 const byKey = new Map(LIMITLESS.map((a) => [a.key, a]))
+/** Pokémon that are a Limitless deck on their own ('greninja', 'zoroark'), Mega forms counted as the regular one. */
+const SINGLE = new Set(LIMITLESS.filter((a) => !a.key.includes(',')).map((a) => a.key.replace(/-mega$/, '')))
 export const archetypeName = (key: string | null | undefined) => (key ? byKey.get(key)?.name : undefined)
 
 /**
  * The Limitless archetype a deck key belongs to: an exact match, or else the archetype whose Pokémon
  * are all in the key ('hydreigon,pidgeot' is Hydreigon), naming the most Pokémon, then the most played.
+ * Two Pokémon that are each a deck of their own ('greninja,zoroark') match neither: that is a deck of its own.
  */
 export function limitlessArchetype(key: string | null | undefined): Archetype | undefined {
   if (!key) return undefined
@@ -24,6 +27,11 @@ export function limitlessArchetype(key: string | null | undefined): Archetype | 
   const exactHits = (a: Archetype) => a.key.split(',').filter((p) => have.has(p)).length
   return LIMITLESS
     .filter((a) => a.key.split(',').every((p) => haveBase.has(base(p))))
+    // a Pokémon left out must not be a deck of its own: Greninja + Zoroark is its own deck, not N's Zoroark
+    .filter((a) => {
+      const named = new Set(a.key.split(',').map(base))
+      return [...haveBase].every((p) => named.has(p) || !SINGLE.has(p))
+    })
     .sort((x, y) => y.key.split(',').length - x.key.split(',').length || exactHits(y) - exactHits(x) || y.count - x.count)[0]
 }
 
