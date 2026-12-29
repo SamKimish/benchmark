@@ -4,12 +4,11 @@
 -- Training Court import doesn't count. "Active" = pasted at least one game that week. Only admins can read it,
 -- because it counts across every account (counts only: no emails, names or games).
 
+-- public.admins comes from 20261229000000_invites_and_account.sql (made again here only if that hasn't run)
 create table if not exists public.admins (
   user_id uuid primary key references auth.users on delete cascade
 );
 alter table public.admins enable row level security;
-drop policy if exists "see own admin row" on public.admins;
-create policy "see own admin row" on public.admins for select to authenticated using (user_id = (select auth.uid()));
 
 -- Sam, who runs the beta (a no-op on any other Supabase project)
 insert into public.admins (user_id)

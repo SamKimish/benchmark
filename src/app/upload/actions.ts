@@ -7,6 +7,7 @@ import { TC_DECKS } from '@/lib/training-court'
 import { deckSprites, spritesOf } from '@/lib/archetypes'
 import type { Deck } from '@/lib/types'
 import { storeTagRefs } from '@/lib/tag-store'
+import { allow, LIMITS } from '@/lib/rate-limit'
 
 export interface UploadItem {
   log: string
@@ -46,6 +47,10 @@ export async function ensureTrainingCourtDecks(used?: string[]): Promise<Deck[]>
 
 export async function saveGames(items: UploadItem[]): Promise<{ saved: number; duplicates: number; errors: string[] }> {
   const { supabase } = await requireUser()
+  if (items.length > 500) return { saved: 0, duplicates: 0, errors: ['Send at most 500 games at a time.'] }
+  if (!(await allow(supabase, LIMITS.upload, { cost: Math.max(1, items.length) }))) {
+    return { saved: 0, duplicates: 0, errors: ["That's a lot of games in one hour. Wait a while and try again."] }
+  }
   const { data: decks } = await supabase.from('decks').select('id, archetype, sprites')
   const arch = new Map((decks ?? []).map((d) => [d.id, d.archetype as string | null]))
   // each game keeps the sprites its deck had when it was saved

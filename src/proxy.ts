@@ -1,7 +1,7 @@
 import { createServerClient } from '@supabase/ssr'
 import { NextResponse, type NextRequest } from 'next/server'
 
-const PUBLIC = ['/login', '/auth', '/s/']
+const PUBLIC = ['/login', '/signup', '/privacy', '/auth', '/s/']
 
 export async function proxy(request: NextRequest) {
   // Supabase sends sign-in links to the Site URL when the callback isn't an allowed redirect

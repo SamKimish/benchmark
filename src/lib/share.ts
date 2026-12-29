@@ -1,4 +1,5 @@
-import { esc, normalize } from './parser/text'
+import { normalize } from './parser/text'
+import { maskName } from './privacy'
 import type { GameStats } from './parser'
 import { gameSprites } from './archetypes'
 import { tagInfos, type TagBook, type TagInfo } from './tags'
@@ -32,10 +33,7 @@ export interface ShareSnapshot {
 }
 
 /** Swap a player name for another wherever it stands as a whole word ("Ash", "Ash's", but not "Ashley"). */
-export function replaceName(text: string, name: string, as: string): string {
-  if (!name) return text
-  return text.replace(new RegExp(`(?<![\\w])${esc(name)}(?![\\w])`, 'g'), as)
-}
+export const replaceName = (text: string, name: string, as: string): string => maskName(text, name, as)
 
 /**
  * The opponent's name or names in a log. Usually the parser has it from their turns; a log that stops before
