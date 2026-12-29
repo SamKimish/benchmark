@@ -422,7 +422,7 @@ button.danger { background: var(--loss); color: #fff; }
 
 /* ---- tournaments ---- */
 .nav-tournaments .nav-label { color: #b7791f; }
-.nav-review .nav-label { color: #7b4fb0; }
+.nav-review .nav-label { color: #2f8f5b; }
 :root { --tie-row: #fdf3c4; --tie: #a8740a; }
 @media (prefers-color-scheme: dark) { :root { --tie-row: #3a3317; --tie: #f0c95a; } }
 .t-pill { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 99px;
