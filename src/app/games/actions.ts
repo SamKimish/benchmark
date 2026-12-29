@@ -14,6 +14,11 @@ export interface GameEdit { deckId: string | null; oppArchetype: string | null; 
 /** Change what a saved game is filed as: deck, opponent's deck, result, and loss and win reasons. */
 export async function updateGame(id: string, edit: GameEdit): Promise<{ error?: string }> {
   const { supabase } = await requireUser()
+  // a deck id from the browser must be one of this user's own decks: foreign keys don't go through row-level security
+  if (edit.deckId) {
+    const { data: own } = await supabase.from('decks').select('id').eq('id', edit.deckId).maybeSingle()
+    if (!own) return { error: 'That deck no longer exists.' }
+  }
   // new custom tags typed in the pop-up are made here, and every tag is stored by id
   const [tags, winTags] = await storeTagRefs(supabase, [{ kind: 'loss', refs: edit.tags }, { kind: 'win', refs: edit.winTags }])
   const patch: Record<string, unknown> = {

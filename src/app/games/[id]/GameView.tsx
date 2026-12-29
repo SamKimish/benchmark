@@ -12,6 +12,7 @@ import Icon from '@/components/Icon'
 import { MatchEditor, RowActions } from '@/components/MatchEditor'
 import type { KnownTags } from '@/components/GameDialog'
 import TagPill from '@/components/TagPill'
+import CopyLogHelp from '@/components/CopyLogHelp'
 import { tagInfos, type TagBook } from '@/lib/tags'
 
 /** A headline number for one game. `tone` colours it when it's clearly good or bad for you. */
@@ -25,8 +26,13 @@ function Tile({ label, value, sub, tone }: { label: string; value: string; sub?:
   )
 }
 
-/** The game page itself, given everything it shows. */
-export default function GameView({ game, decks, knownTags, book }: { game: Game; decks: Deck[]; knownTags: KnownTags; book: TagBook }) {
+/**
+ * The game page itself, given everything it shows. `sample` draws the sample game a new user can open
+ * before they paste one: nothing on it can be edited or saved.
+ */
+export default function GameView({ game, decks, knownTags, book, sample = false }: {
+  game: Game; decks: Deck[]; knownTags: KnownTags; book: TagBook; sample?: boolean
+}) {
   const s = game.stats
   const deck = (decks).find((d) => d.id === game.deck_id)
   const myArch = deck?.archetype ?? game.my_archetype
@@ -51,6 +57,14 @@ export default function GameView({ game, decks, knownTags, book }: { game: Game;
     <MatchEditor decks={decks} knownTags={knownTags} afterDelete="/">
       <Link href="/" className="button secondary back-link"><Icon name="back" /> Match log</Link>
 
+      {sample && (
+        <div className="panel first-run-note">
+          <span><strong>This is a sample game.</strong> It&apos;s what you get from each game you paste: why it was won or lost, the
+          key numbers, every turn and knockout.</span>
+          <CopyLogHelp label="How to copy your own game from TCG Live" />
+        </div>
+      )}
+
       <div className={`game-hero ${game.result ?? 'none'}`}>
         <div className="hero-side">
           <Sprites slugs={gameSprites(game, deck)} arch={myArch} />
@@ -67,13 +81,20 @@ export default function GameView({ game, decks, knownTags, book }: { game: Game;
           <Sprites arch={game.opp_archetype} />
           <span className="hero-deck">{prettyArch(game.opp_archetype)}<span className="ver">{game.opponent ?? 'Unknown player'}</span></span>
         </div>
-        <RowActions row={editRow} />
+        {!sample && <RowActions row={editRow} />}
       </div>
 
       {(game.win_tags.length > 0 || game.tags.length > 0) && (
         <div className="hero-tags">
           {tagInfos('win', game.win_tags, book).map((t) => <TagPill key={`w-${t.ref}`} tag={t} kind="win" />)}
           {tagInfos('loss', game.tags, book).map((t) => <TagPill key={`l-${t.ref}`} tag={t} kind="loss" />)}
+        </div>
+      )}
+
+      {!sample && !game.deck_id && (
+        <div className="panel first-run-note save-deck-note">
+          <span>This game isn&apos;t filed under one of your decks yet. Save your deck from it: the cards the log shows are filled in for you.</span>
+          <Link href={`/decks/new?game=${game.id}`} className="button"><Icon name="save" /> Save as deck</Link>
         </div>
       )}
 
@@ -135,10 +156,12 @@ export default function GameView({ game, decks, knownTags, book }: { game: Game;
             </div>
           </div>
 
-          <div className="panel">
-            <h3>Notes</h3>
-            <GameNotes id={game.id} initial={game.notes ?? ''} />
-          </div>
+          {!sample && (
+            <div className="panel">
+              <h3>Notes</h3>
+              <GameNotes id={game.id} initial={game.notes ?? ''} />
+            </div>
+          )}
         </aside>
       </div>
     </MatchEditor>

@@ -38,13 +38,39 @@ npm test
 
 ## Setup
 
-1. Create a Supabase project and run `supabase/migrations/20261023000000_init.sql` in its SQL editor
+1. Create a Supabase project and run the files in `supabase/migrations/` in order in its SQL editor
    (or `supabase db push` with the CLI).
 2. In Supabase, Authentication > URL configuration: set the Site URL to `https://benchmark.kimish.co.uk` and add
    `https://benchmark.kimish.co.uk/auth/callback` and `http://localhost:3000/auth/callback` as redirect URLs.
-   After signing in for the first time, turn off "Allow new users to sign up" under Authentication > Sign In / Providers.
-3. Copy `.env.example` to `.env.local` and fill it in. `ALLOWED_EMAILS` limits who can be sent a sign-in link.
+3. Copy `.env.example` to `.env.local` and fill it in.
 4. `npm install && npm run dev`.
+
+### Invite-only sign-up
+
+New accounts need an invite code, made in Settings > Invites by an admin (the first account made is the first
+admin; add more with `insert into public.admins values ('<user id>')`). `/signup?invite=...` sends a sign-in link
+with the code in the new account's metadata, and the `hook_require_invite` database function checks and uses it
+up before Supabase makes the account. That covers every way of signing up, including direct calls to the Auth API.
+To switch it on:
+
+1. Authentication > Auth Hooks: add a **Before User Created** hook, type Postgres, function `public.hook_require_invite`.
+2. Only then, Authentication > Sign In / Providers: turn **Allow new users to sign up** on.
+
+Existing accounts aren't affected: the hook only runs when an account is made, and `/login` never makes one.
+
+### Email
+
+Sign-in emails go through Resend, not Supabase's built-in sender (which only allows a few emails an hour).
+In Supabase, Authentication > Emails > SMTP Settings: host `smtp.resend.com`, port `465`, username `resend`,
+password a Resend API key with sending access to `kimish.co.uk`, sender `BenchMark <login@kimish.co.uk>`.
+Then raise the email rate limit under Authentication > Rate Limits.
+
+### Rate limits
+
+Sign-in and sign-up are limited per IP and per email (hashed), and saving games per user, by the
+`public.rate_limit` database function. Limits for signed-out visitors need `RATE_LIMIT_SECRET` in the
+environment (from `select value from private.app_secrets where name = 'rate_limit'`); without it they're skipped.
+The limits themselves are in `src/lib/rate-limit.ts`.
 
 ### Deploying
 
