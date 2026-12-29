@@ -15,13 +15,41 @@ async function changePassword(form: FormData) {
   redirect(error ? `/settings?error=${encodeURIComponent(error.message)}` : '/settings?saved=1')
 }
 
+interface MetricRow { week_start: string; active_users: number; games_pasted: number; per_active_user: number; signed_up: number }
+
+/** The beta's one number, games pasted per active user per week (admins only). */
+function BetaMetric({ rows }: { rows: MetricRow[] }) {
+  const wk = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })
+  return (
+    <div className="panel" style={{ marginTop: 16 }}>
+      <h2 style={{ marginTop: 0 }}>Beta: games pasted per active user</h2>
+      <p className="muted small">Every account, by the UK week games were pasted or uploaded (Training Court imports don’t count). Active = pasted at least one game that week. Only admins see this.</p>
+      <div className="table-wrap">
+        <table className="data">
+          <thead><tr><th>Week of</th><th className="num">Per active user</th><th className="num">Active users</th><th className="num">Games pasted</th><th className="num">Accounts</th></tr></thead>
+          <tbody>
+            {rows.map((r) => (
+              <tr key={r.week_start}>
+                <td>{wk(r.week_start)}</td><td className="num"><strong>{Number(r.per_active_user).toFixed(1)}</strong></td>
+                <td className="num">{r.active_users}</td><td className="num">{r.games_pasted}</td><td className="num muted">{r.signed_up}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  )
+}
+
 export default async function Settings({ searchParams }: { searchParams: Promise<{ saved?: string; error?: string }> }) {
   const q = await searchParams
   const { supabase, user } = await requireUser()
-  const [{ count: games }, { count: decks }, custom, usage] = await Promise.all([
+  const [{ count: games }, { count: decks }, custom, usage, { data: metric }] = await Promise.all([
     supabase.from('games').select('id', { count: 'exact', head: true }),
     supabase.from('decks').select('id', { count: 'exact', head: true }).eq('active', true),
     loadCustomTags(supabase), loadTagUsage(supabase),
+    // admins only; anyone else gets an error and sees nothing
+    supabase.rpc('beta_weekly_metric', { weeks: 8 }),
   ])
   const uses = { loss: {} as Record<string, number>, win: {} as Record<string, number> }
   for (const u of usage) uses[u.kind][u.ref] = u.n
@@ -44,6 +72,7 @@ export default async function Settings({ searchParams }: { searchParams: Promise
         {q.saved && <p>Password changed.</p>}
         {q.error && <p className="error">{q.error}</p>}
       </div>
+      {Array.isArray(metric) && metric.length > 0 && <BetaMetric rows={metric as MetricRow[]} />}
       <div className="panel form" style={{ marginTop: 16 }}>
         <h2 style={{ marginTop: 0 }}>Import</h2>
         <p className="small">To bring games over from Training Court, drop its JSON export on the <Link href="/upload">Upload</Link> page.</p>

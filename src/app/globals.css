@@ -422,6 +422,7 @@ button.danger { background: var(--loss); color: #fff; }
 
 /* ---- tournaments ---- */
 .nav-tournaments .nav-label { color: #b7791f; }
+.nav-week .nav-label { color: #3f8f3a; }
 :root { --tie-row: #fdf3c4; --tie: #a8740a; }
 @media (prefers-color-scheme: dark) { :root { --tie-row: #3a3317; --tie: #f0c95a; } }
 .t-pill { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 99px;
@@ -872,3 +873,23 @@ details.deck-archive[open] .archive-grid > .deck-tile { animation: shelf-in .6s 
 .auto-list li > .muted { font-variant-numeric: tabular-nums; font-size: .78rem; min-width: 3ch; text-align: right; }
 .auto-list .pill { margin: 0; }
 .tag-row .error { margin: 6px 0 0; }
+
+/* ---- weekly summary ---- */
+.week-range { margin: 2px 0 0; }
+.week-patterns { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 10px; }
+.week-pattern { display: flex; align-items: center; gap: 14px; border-left: 4px solid var(--loss); }
+.week-pattern-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 2px; }
+.week-change { font-weight: 600; font-variant-numeric: tabular-nums; }
+.week-change.up { color: var(--loss); }
+.week-change.down { color: var(--win); }
+
+/* ---- share links ---- */
+.game-page { position: relative; }
+.game-share { position: absolute; right: 0; top: 0; z-index: 2; }
+.share-modal .row { margin-top: 12px; }
+.share-url { display: flex; gap: 8px; }
+.share-url input { flex: 1; min-width: 0; font-family: ui-monospace, monospace; font-size: .85rem; }
+.share-check { display: flex; align-items: center; gap: 8px; margin: 12px 0 4px; font-weight: 500; }
+.share-check input { width: auto; }
+.shared-note { margin: 0 0 12px; }
+.shared-cta .button { display: inline-block; margin-top: 4px; }
