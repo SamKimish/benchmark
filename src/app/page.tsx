@@ -143,7 +143,7 @@ export default async function MatchLog({ searchParams }: { searchParams: Promise
         q.deck ? <p className="panel">No games with this deck yet.</p> : (
           <section className="panel first-run">
             <h2 className="first-run-title">Paste your first game</h2>
-            <p className="muted">Benchmark reads a TCG Live game log and shows you why you won or lost: the turn your attacker came online, every knockout, and what went wrong. No deck to set up first.</p>
+            <p className="muted">BenchMark reads a TCG Live game log and shows you why you won or lost: the turn your attacker came online, every knockout, and what went wrong. No deck to set up first.</p>
             <CopyLogSteps />
             <div className="row first-run-actions">
               <Link href="/sample" className="button secondary">See a sample game first</Link>
