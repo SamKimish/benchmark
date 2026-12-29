@@ -23,8 +23,10 @@ export default function Privacy() {
         <li>
           <strong>Your opponents&apos; usernames.</strong> A TCG Live log names both players, so every saved log holds
           your opponent&apos;s in-game username. BenchMark doesn&apos;t look them up or link them to anything else.
-          They&apos;re only shown to you, and you can hide them everywhere in <Link href="/settings">Settings</Link>.
+          They&apos;re only shown to you (unless you choose to show them on a share link, below), and you can hide them
+          everywhere in <Link href="/settings">Settings</Link>.
         </li>
+        <li><strong>Invites:</strong> which invite code your account was made with, and who made that code.</li>
         <li><strong>Security records:</strong> short-lived counts of sign-in tries per IP address and per (hashed) email, to stop abuse. These are deleted after a day.</li>
       </ul>
 
@@ -35,9 +37,21 @@ export default function Privacy() {
         removing them would break reading the log; the basis is legitimate interests, and they&apos;re never shown to anyone but you.
       </p>
 
+      <h2>Share links</h2>
+      <p>
+        Nothing is public unless you press <strong>Share</strong> on a game. That makes a link with a random, unguessable
+        address that anyone who has it can open without signing in. It shows a copy of that one game: the log and its
+        stats, the result, both decks, your deck&apos;s name and list, and its win and loss reasons. Your opponent&apos;s
+        username is replaced with &ldquo;Opponent&rdquo; unless you tick &ldquo;Show my opponent&apos;s name&rdquo;. Your own
+        TCG Live name stays in the log. Your notes, your other games and your email are never included. Shared pages
+        aren&apos;t listed anywhere or shown to search engines, and BenchMark counts how many times each is opened.
+        Stop sharing, or delete the game or your account, and the link stops working and its copy is deleted.
+      </p>
+
       <h2>Who else sees it</h2>
       <p>
-        Nobody, except the services BenchMark runs on: <strong>Supabase</strong> (database and sign-in, hosted in London),
+        The site&apos;s owner can see how many games each account pastes per week (counts only, with no emails or names),
+        to see whether BenchMark is useful. Otherwise nobody, except the services BenchMark runs on: <strong>Supabase</strong> (database and sign-in, hosted in London),
         <strong> Vercel</strong> (the website) and <strong>Resend</strong> (sign-in emails). Card images and Pokémon sprites
         load from Limitless&apos;s servers, which see your IP address like any website you load images from. There are no
         adverts, no tracking and no data sold or shared.
