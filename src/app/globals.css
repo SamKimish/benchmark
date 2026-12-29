@@ -36,6 +36,17 @@ h2 { font-size: 1.15rem; margin: 28px 0 10px; }
 .nav-art { display: block; width: auto; transition: transform .2s ease; transform-origin: 50% 100%;
   height: calc(var(--tablet) * 200 / (var(--bottom) - var(--top)));
   margin-bottom: calc(-1 * var(--tablet) * (200 - var(--bottom)) / (var(--bottom) - var(--top))); }
+/* Wide screens: all six scenes on the line. Narrower: four bigger scenes, with Settings and Log out as icons. */
+.nav-utility { display: none; position: absolute; right: var(--gutter); top: 14px; gap: 8px; }
+.util-btn { all: unset; box-sizing: border-box; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--panel); color: var(--ink, #2b2f3a); transition: background .15s, color .15s; }
+.util-btn:hover, .util-btn:focus-visible, .util-btn.active { background: var(--tag); }
+@media (max-width: 1599px) {
+  .site-nav .nav-settings, .site-nav .nav-logout { display: none; }
+  .nav-utility { display: flex; }
+  .site-nav { --tablet: 84px; margin-right: 100px; }
+}
+@media (max-width: 1199px) { .site-nav { --tablet: 64px; } }
 .nav-item:hover .nav-art, .nav-item:focus-visible .nav-art { transform: translateY(-4px) rotate(-2deg); }
 .nav-label { position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%); white-space: nowrap;
   font-family: var(--font-display), system-ui, sans-serif; font-weight: 600; font-size: 1.35rem; text-transform: uppercase;
@@ -51,8 +62,10 @@ h2 { font-size: 1.15rem; margin: 28px 0 10px; }
   .brand { padding-bottom: 10px; }
   .site-bar { gap: 6px; padding: 8px 8px 0; }
   .site-nav { gap: 4px; flex: 1; justify-content: space-between; min-width: 0; }
-  .site-nav { --tablet: 30px; }
+  .site-nav { --tablet: 30px; margin-right: 0; }
   .nav-art { margin-inline: auto; }
+  .nav-utility { position: static; gap: 4px; align-self: center; padding-bottom: 6px; }
+  .util-btn { width: 30px; height: 30px; border-radius: 8px; }
   .nav-item { flex: 1 1 0; min-width: 0; }
   .nav-label { font-size: .62rem; top: calc(100% + 8px); }
   .site-header { margin-bottom: 44px; }
@@ -423,8 +436,8 @@ button.danger { background: var(--loss); color: #fff; }
 }
 
 /* ---- tournaments ---- */
-.nav-tournaments .nav-label { color: #b7791f; }
-.nav-review .nav-label { color: #2f8f5b; }
+.nav-tournaments .nav-label { color: #f35f46; }
+.nav-review .nav-label { color: #00b79e; }
 :root { --tie-row: #fdf3c4; --tie: #a8740a; }
 @media (prefers-color-scheme: dark) { :root { --tie-row: #3a3317; --tie: #f0c95a; } }
 .t-pill { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 99px;

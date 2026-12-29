@@ -1,6 +1,7 @@
 'use client'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
+import Icon from './Icon'
 
 /**
  * Where the square tablet behind each scene starts and ends, in pixels of its 200px-high artwork, so every
@@ -41,6 +42,13 @@ export default function SiteNav() {
           <span className="nav-label">Log out</span>
         </button>
       </form>
+      {/* on narrower screens Settings and Log out leave the line and become two small icons in the corner */}
+      <div className="nav-utility">
+        <Link href="/settings" className={`util-btn${path.startsWith('/settings') ? ' active' : ''}`} title="Settings" aria-label="Settings"><Icon name="gear" size={20} /></Link>
+        <form action="/auth/signout" method="post">
+          <button className="util-btn" title="Log out" aria-label="Log out"><Icon name="logout" size={20} /></button>
+        </form>
+      </div>
     </nav>
   )
 }
