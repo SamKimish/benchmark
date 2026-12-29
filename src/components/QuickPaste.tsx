@@ -21,7 +21,7 @@ interface Toast { text: string; href?: string }
  * on the page), check the guesses, save. Someone with no decks yet skips the check: the game is saved
  * as the log reads and its breakdown opens straight away, where they can save their deck from it.
  */
-export default function QuickPaste({ decks, lastPlayed, knownTags }: { decks: Deck[]; lastPlayed: Record<string, string>; knownTags: KnownTags }) {
+export default function QuickPaste({ decks, lastPlayed, knownTags, hideNames = false }: { decks: Deck[]; lastPlayed: Record<string, string>; knownTags: KnownTags; hideNames?: boolean }) {
   const router = useRouter()
   const [draft, setDraft] = useState<Draft | null>(null)
   const [manual, setManual] = useState(false)
@@ -114,7 +114,7 @@ export default function QuickPaste({ decks, lastPlayed, knownTags }: { decks: De
       {draft && (
         <GameDialog key={draft.key} title="Add game" saveLabel="Save game" decks={decks} knownTags={knownTags}
           myArch={draft.stats.my_archetype} onSave={save} onClose={close}
-          info={`vs ${draft.stats.opponent}${draft.stats.went_first === null ? '' : draft.stats.went_first ? ' · went 1st' : ' · went 2nd'} · prizes ${draft.stats.prizes_taken}–${draft.stats.prizes_given}`}
+          info={`vs ${hideNames ? 'opponent' : draft.stats.opponent}${draft.stats.went_first === null ? '' : draft.stats.went_first ? ' · went 1st' : ' · went 2nd'} · prizes ${draft.stats.prizes_taken}–${draft.stats.prizes_given}`}
           initial={{
             deckId: guessDeck(decks, draft.stats.my_archetype, lastPlayed), oppArchetype: draft.stats.opp_archetype ?? '',
             result: draft.stats.result, tags: draft.stats.tags, winTags: draft.stats.win_tags,

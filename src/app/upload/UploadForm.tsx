@@ -21,7 +21,7 @@ function pickDeck(decks: Deck[], archetype: string | null) {
   return (decks.find((d) => d.archetype && d.archetype === archetype) ?? decks[0])?.id ?? null
 }
 
-export default function UploadForm({ decks: initialDecks }: { decks: Deck[] }) {
+export default function UploadForm({ decks: initialDecks, hideNames = false }: { decks: Deck[]; hideNames?: boolean }) {
   const [decks, setDecks] = useState(initialDecks)
   const [items, setItems] = useState<Pending[]>([])
   const [paste, setPaste] = useState('')
@@ -163,7 +163,7 @@ export default function UploadForm({ decks: initialDecks }: { decks: Deck[] }) {
               <tbody>
                 {items.map((x) => (
                   <tr key={x.key}>
-                    <td className="wrap">{x.name}{x.stats && <div className="muted small">vs {x.stats.opponent}</div>}</td>
+                    <td className="wrap">{x.name}{x.stats && !hideNames && <div className="muted small">vs {x.stats.opponent}</div>}</td>
                     {x.error ? <td colSpan={6} className="error wrap">{x.error}</td> : (
                       <>
                         <td><input type="datetime-local" value={x.playedAt} onChange={(e) => update(x.key, { playedAt: e.target.value })} /></td>
