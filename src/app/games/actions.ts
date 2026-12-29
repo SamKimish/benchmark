@@ -7,6 +7,7 @@ import { prettyArch } from '@/lib/format'
 import { spritesOf } from '@/lib/archetypes'
 import { storeTagRefs } from '@/lib/tag-store'
 import { isAutoTag } from '@/lib/tags'
+import { attackersByDeck } from '@/lib/deck-plans'
 
 export interface GameEdit { deckId: string | null; oppArchetype: string | null; result: 'W' | 'L'; tags: string[]; winTags: string[] }
 
@@ -23,7 +24,8 @@ export async function updateGame(id: string, edit: GameEdit): Promise<{ error?: 
   if (game && game.deck_id !== edit.deckId) {
     // a different deck can mean a different game plan, so the stats are worked out again
     const { data: deck } = edit.deckId ? await supabase.from('decks').select('archetype, sprites').eq('id', edit.deckId).single() : { data: null }
-    const r = gameRow(game.log, deck?.archetype)
+    const attackers = await attackersByDeck(supabase, [edit.deckId])
+    const r = gameRow(game.log, deck?.archetype, edit.deckId ? attackers.get(edit.deckId) : undefined)
     // and the game takes the new deck's sprites
     Object.assign(patch, { stats: r.stats, my_archetype: r.my_archetype, my_sprites: deck ? spritesOf(deck) : [] })
   }
@@ -64,11 +66,12 @@ export async function reanalyseGames(): Promise<{ done: number; left: number; er
   ])
   if (error) return { done: 0, left: 0, error: error.message }
   const arch = new Map((decks ?? []).map((d) => [d.id, d.archetype as string | null]))
+  const attackers = await attackersByDeck(supabase, (games ?? []).map((g) => g.deck_id))
   const failed: string[] = []
   for (let i = 0; i < (games ?? []).length; i += 20) {
     await Promise.all(games!.slice(i, i + 20).map(async (g) => {
       let r
-      try { r = gameRow(g.log, g.deck_id ? arch.get(g.deck_id) : undefined) } catch {
+      try { r = gameRow(g.log, g.deck_id ? arch.get(g.deck_id) : undefined, g.deck_id ? attackers.get(g.deck_id) : undefined) } catch {
         // a log the parser can't read any more: mark it done so it isn't retried forever
         await supabase.from('games').update({ parser_version: PARSER_VERSION }).eq('id', g.id)
         return

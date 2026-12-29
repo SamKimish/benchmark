@@ -3,10 +3,11 @@ import { revalidatePath } from 'next/cache'
 import { requireUser } from '@/lib/supabase/server'
 import { gameRow } from '@/lib/games'
 import { LogError } from '@/lib/parser'
-import { TC_DECKS } from '@/lib/training-court'
+import type { NewDeck } from '@/lib/training-court'
 import { deckSprites, spritesOf } from '@/lib/archetypes'
 import type { Deck } from '@/lib/types'
 import { storeTagRefs } from '@/lib/tag-store'
+import { attackersByDeck } from '@/lib/deck-plans'
 
 export interface UploadItem {
   log: string
@@ -21,17 +22,28 @@ export interface UploadItem {
   sourceId?: string
 }
 
-/** Make sure the decks that Training Court games are filed under exist, and return all decks. */
-export async function ensureTrainingCourtDecks(used?: string[]): Promise<Deck[]> {
+const SLUGS = /^[a-z0-9-]+(,[a-z0-9-]+)*$/
+const cleanDeck = (d: NewDeck): NewDeck | null =>
+  typeof d?.name === 'string' && d.name.trim() && d.name.length <= 80 && typeof d.version === 'string' && d.version.length <= 20
+  && typeof d.archetype === 'string' && SLUGS.test(d.archetype)
+    ? { name: d.name.trim(), version: d.version, version_order: Number(d.version_order) || 1, archetype: d.archetype,
+        basics: typeof d.basics === 'number' ? d.basics : undefined, active: d.active !== false,
+        decklist: typeof d.decklist === 'string' ? d.decklist.slice(0, 5000) : '' }
+    : null
+
+/**
+ * Make sure the decks that Training Court games are filed under exist, and return all decks. `wanted`
+ * is the import's own decks (tcDeckPlan), so an import never leaves empty decks behind.
+ */
+export async function ensureTrainingCourtDecks(wantedDecks: NewDeck[]): Promise<Deck[]> {
   const { supabase } = await requireUser()
   const { data: have } = await supabase.from('decks').select('name, version, line_id')
-  // only the decks this import's games are filed under, so an import never leaves empty decks behind
-  const wanted = used ? TC_DECKS.filter((d) => used.includes(`${d.name}|${d.version}`)) : TC_DECKS
+  const wanted = wantedDecks.slice(0, 200).map(cleanDeck).filter((d): d is NewDeck => !!d)
   const missing = wanted.filter((d) => !(have ?? []).some((h) => h.name === d.name && h.version === d.version))
   if (missing.length) {
     // versions of one deck share a line, so the deck page shows them as one list's history
     const lines = new Map<string, string>((have ?? []).filter((h) => h.line_id).map((h) => [h.name, h.line_id]))
-    const rows = missing.map(({ match: _, ...d }) => {
+    const rows = missing.map((d) => {
       if (!lines.has(d.name)) lines.set(d.name, crypto.randomUUID())
       return { ...d, sprites: deckSprites(d.archetype), decklist: d.decklist ?? '', basics: d.basics ?? null, active: d.active ?? true, line_id: lines.get(d.name) }
     })
@@ -50,12 +62,13 @@ export async function saveGames(items: UploadItem[]): Promise<{ saved: number; d
   const arch = new Map((decks ?? []).map((d) => [d.id, d.archetype as string | null]))
   // each game keeps the sprites its deck had when it was saved
   const sprites = new Map((decks ?? []).map((d) => [d.id, spritesOf(d as Pick<Deck, 'archetype' | 'sprites'>)]))
+  const attackers = await attackersByDeck(supabase, items.map((it) => it.deckId))
   const rows = []
   const errors: string[] = []
   for (const [i, it] of items.entries()) {
     try {
       // parsed again here: the browser's preview is only a preview
-      const r = gameRow(it.log, it.deckId ? arch.get(it.deckId) : undefined)
+      const r = gameRow(it.log, it.deckId ? arch.get(it.deckId) : undefined, it.deckId ? attackers.get(it.deckId) : undefined)
       rows.push({
         ...r,
         deck_id: it.deckId && arch.has(it.deckId) ? it.deckId : null,

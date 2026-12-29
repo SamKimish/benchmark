@@ -1,22 +1,11 @@
 /** One flat row of stats and loss tags per game. Port of the ptcg-pipeline build.py. */
-import { parse, ParsedGame, TWO_PRIZERS_SUPPORT } from './parse'
+import { ABILITIES, parse, ParsedGame, TWO_PRIZERS_SUPPORT } from './parse'
 import { cardSlug, esc, normalize, splitCards } from './text'
+import { isBasicMon, planFor, type Plan } from './plan'
 import { baseArchetype, detectArchetype, withHammer } from './archetype'
 import RETREAT_LOCK_LIST from './retreat-locks.json'
 import { abilityLocks, type AbilityLock } from './ability-lock'
 
-// Per archetype: main attackers, the Basics that start those lines, and the line pieces that are liabilities early
-interface Plan { attackers: Set<string>; lineBasics: Set<string>; lineEarly: Set<string> }
-const PULT: Plan = { attackers: new Set(['Dragapult ex']), lineBasics: new Set(['Dreepy']), lineEarly: new Set(['Dreepy', 'Drakloak']) }
-const PLANS: Record<string, Plan> = {
-  dragapult: PULT,
-  'dragapult,dusknoir': PULT,
-  'starmie-mega,froslass-mega': {
-    attackers: new Set(['Mega Starmie ex', 'Mega Froslass ex']),
-    lineBasics: new Set(['Staryu', 'Snorunt']),
-    lineEarly: new Set(['Staryu', 'Snorunt', 'Froslass']),
-  },
-}
 const SUPPORT_EX = new Set([...TWO_PRIZERS_SUPPORT, 'Latias ex', 'Bloodmoon Ursaluna ex', 'Iron Thorns ex', 'Shaymin'])
 SUPPORT_EX.delete('Squawkabilly ex')
 const NON_DAMAGE = new Set(['Recon Directive', 'Flip the Script', 'Fighting Gong', 'Tuck Tail', 'Run Errand', 'Bubble Gathering'])
@@ -56,14 +45,6 @@ export function retreatLocks(g: ParsedGame, by: 'me' | 'opp') {
   return n
 }
 
-/** A plan for decks without one: the attackers are the Pokémon the archetype is named after. */
-function planFor(key: string | null, inPlay: string[]): Plan {
-  const archetype = baseArchetype(key)
-  if (archetype && PLANS[archetype]) return PLANS[archetype]
-  const parts = new Set((archetype ?? '').split(','))
-  return { attackers: new Set(inPlay.filter((p) => parts.has(cardSlug(p)))), lineBasics: new Set(), lineEarly: new Set() }
-}
-
 /** (my turn number, Pokémon) for each Pokémon `who` put into play; turn 0 = setup. */
 export function enteredPlay(text: string, who: string): [number, string][] {
   const out: [number, string][] = []
@@ -81,6 +62,25 @@ export function enteredPlay(text: string, who: string): [number, string][] {
       for (const c of lines[i + 1].trim().replace(/^•+/, '').split(',')) out.push([turn, c.trim()])
   })
   return out
+}
+
+/**
+ * My turn the main attacker came online: the turn it evolved, or, for a Basic attacker (Mega Rayquaza
+ * ex, Raging Bolt ex), the turn it first attacked. null if it never did.
+ */
+export function onlineTurn(text: string, who: string, plan: Plan): number | null {
+  const evolved = evolutions(text, who).find(([, p]) => plan.attackers.has(cardSlug(p)))?.[0] ?? null
+  const basics = [...plan.attackers].filter(isBasicMon)
+  if (!basics.length) return evolved
+  const re = new RegExp(`^${esc(who)}'s (.+?) used (.+?)(?: on |\\.|$)`)
+  let turn = 0, attacked: number | null = null
+  for (const ln of text.split('\n')) {
+    const h = ln.match(/^(\S+)'s Turn$/)
+    if (h) { if (h[1] === who) turn++; continue }
+    const m = ln.match(re)
+    if (m && !NON_DAMAGE.has(m[2]) && !ABILITIES.has(m[2]) && basics.includes(cardSlug(m[1]))) { attacked = turn; break }
+  }
+  return evolved === null ? attacked : attacked === null ? evolved : Math.min(evolved, attacked)
 }
 
 /** Every Pokémon name `who` evolved into, with the turn it happened. */
@@ -266,21 +266,22 @@ export function showedCard(text: string, who: string, names: string[], card: str
  * Parse a raw log into stats. `archetype` is my deck's archetype slug when known (e.g. from the
  * deck it was uploaded against); otherwise it is detected from the Pokémon I played.
  */
-export function gameStats(raw: string, opts: { me?: string; archetype?: string | null } = {}): GameStats {
+export function gameStats(raw: string, opts: { me?: string; archetype?: string | null; attackers?: string[] } = {}): GameStats {
   const g = parse(raw, opts.me)
   const text = normalize(raw)
   const ins = enteredPlay(text, g.me)
   const myMons = [...ins.map(([, p]) => p), ...evolutions(text, g.me).map(([, p]) => p)]
   const oppMons = g.opp ? [...enteredPlay(text, g.opp), ...evolutions(text, g.opp)].map(([, p]) => p) : []
-  // a side that showed a Crushing Hammer (played, drawn, in the opening hand...) is the hammer version of its deck (Hammer Pult)
+  // a side that showed a Crushing Hammer (played, drawn, in the opening hand...) is the hammer version of its deck ('Dragapult + Hammers')
   const hammered = (who: string | null, key: string | null) =>
     key && who && showedCard(text, who, [g.me, g.opp].filter((n): n is string => !!n), 'Crushing Hammer') ? withHammer(key) : key
   const myArch = opts.archetype ?? hammered(g.me, detectArchetype(myMons))
   const oppArch = hammered(g.opp, detectArchetype(oppMons))
-  const plan = planFor(myArch, myMons)
+  const plan = planFor(baseArchetype(myArch), opts.attackers, myMons)
+  const inPlan = (set: Set<string>, mon: string) => set.has(cardSlug(mon))
 
-  const lineT1 = ins.filter(([t, p]) => plan.lineBasics.has(p) && t <= 1).length
-  const lineT2 = ins.filter(([t, p]) => plan.lineBasics.has(p) && t <= 2).length
+  const lineT1 = ins.filter(([t, p]) => inPlan(plan.lineBasics, p) && t <= 1).length
+  const lineT2 = ins.filter(([t, p]) => inPlan(plan.lineBasics, p) && t <= 2).length
   const supportBenched = [...new Set(ins.map(([, p]) => p).filter((p) => SUPPORT_EX.has(p)))].sort()
   const supportKod = g.kos.filter((k) => k.side === 'me' && SUPPORT_EX.has(k.mon)).map((k) => k.mon)
 
@@ -288,12 +289,12 @@ export function gameStats(raw: string, opts: { me?: string; archetype?: string |
   const myKos = g.kos.filter((k) => k.side === 'opp')
   const conv = g.diveSpread.filter((s) => myKos.some((k) => k.mon === s.target && k.turn >= s.turn)).length
   // Turns after the main attacker came online where I did not attack (skip the turn it evolved)
-  const online = evolutions(text, g.me).find(([, p]) => plan.attackers.has(p))?.[0] ?? null
+  const online = onlineTurn(text, g.me, plan)
   const idle = online ? g.turns.filter((t) => t.who === 'me' && t.n > online && !t.attacked).length : 0
 
   const win = g.winnerIsMe === true
   const slow = online === null || online > 3
-  const earlyLineKo = g.kos.filter((k) => k.side === 'me' && plan.lineEarly.has(k.mon) && k.turn <= 3).length
+  const earlyLineKo = g.kos.filter((k) => k.side === 'me' && inPlan(plan.lineEarly, k.mon) && k.turn <= 3).length
   const x = extras(text, g.me, g.opp)
   const locked = abilityLocks(text, g.me, g.opp, 'opp')
   const lockedThem = abilityLocks(text, g.me, g.opp, 'me')
