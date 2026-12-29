@@ -39,6 +39,14 @@ describe('game plans', () => {
     expect(arr(planFor('gardevoir,jellicent', undefined, ['Gardevoir ex', 'Ralts']).attackers)).toEqual(['gardevoir'])
   })
 
+  it('brings a Basic attacker online on its first attack, not its Ability', () => {
+    // Mega Rayquaza ex is a Basic: it never evolves, and Ruler's Roar on turn 2 is an Ability
+    const s = gameStats(fixture('rayquaza.txt'), { archetype: 'rayquaza-mega' })
+    expect(s.first_attacker_turn).toBe(3)
+    expect(s.tags).not.toContain('Slow start')
+    expect(s.line_basics_by_t2).toBe(1)
+  })
+
   it('gives a Dragapult Dudunsparce deck the Dragapult plan', () => {
     const s = gameStats(fixture('pult-loss.txt'), { archetype: 'dragapult,dudunsparce,crushing-hammer' })
     expect(s.tags).toEqual(gameStats(fixture('pult-loss.txt'), { archetype: 'dragapult' }).tags)

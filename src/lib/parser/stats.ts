@@ -78,7 +78,8 @@ export function onlineTurn(text: string, who: string, plan: Plan): number | null
     const h = ln.match(/^(\S+)'s Turn$/)
     if (h) { if (h[1] === who) turn++; continue }
     const m = ln.match(re)
-    if (m && !NON_DAMAGE.has(m[2]) && !ABILITIES.has(m[2]) && basics.includes(cardSlug(m[1]))) { attacked = turn; break }
+    // an attack names its target ("used Storm Emerald on ..."); Abilities like Ruler's Roar don't
+    if (m && ln.includes(' on ') && !NON_DAMAGE.has(m[2]) && !ABILITIES.has(m[2]) && basics.includes(cardSlug(m[1]))) { attacked = turn; break }
   }
   return evolved === null ? attacked : attacked === null ? evolved : Math.min(evolved, attacked)
 }
