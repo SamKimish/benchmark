@@ -8,9 +8,14 @@ import './globals.css'
 const jost = Jost({ subsets: ['latin'], weight: ['500', '600', '700'], variable: '--font-display' })
 const figtree = Figtree({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-body' })
 
+const SITE = 'https://benchmark.kimish.co.uk'
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE),
   title: 'BenchMark',
   description: 'Upload Pokémon TCG Live game logs and see where games are won and lost.',
+  openGraph: { siteName: 'BenchMark', type: 'website', locale: 'en_GB' },
+  twitter: { card: 'summary_large_image' },
 }
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {

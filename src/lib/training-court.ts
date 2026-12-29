@@ -1,4 +1,4 @@
-/** Rows exported from Training Court's `logs` table, and which Benchmark deck each one belongs to. */
+/** Rows exported from Training Court's `logs` table, and which BenchMark deck each one belongs to. */
 import spec from './training-court-decks.json'
 import { prettyArch } from './format'
 

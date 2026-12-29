@@ -1,7 +1,8 @@
 import { createServerClient } from '@supabase/ssr'
 import { NextResponse, type NextRequest } from 'next/server'
 
-const PUBLIC = ['/login', '/signup', '/privacy', '/auth', '/s/']
+// the social preview image is fetched by Discord, iMessage etc., signed out
+const PUBLIC = ['/login', '/signup', '/privacy', '/auth', '/s/', '/opengraph-image']
 
 export async function proxy(request: NextRequest) {
   // Supabase sends sign-in links to the Site URL when the callback isn't an allowed redirect

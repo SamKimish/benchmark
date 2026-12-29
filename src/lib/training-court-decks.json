@@ -1,5 +1,5 @@
 {
-  "_comment": "Training Court (archetype, decklist id) -> Benchmark deck. decklist null = games logged before Training Court had decklists.",
+  "_comment": "Training Court (archetype, decklist id) -> BenchMark deck. decklist null = games logged before Training Court had decklists.",
   "decks": [
     {
       "name": "Straight Pult",
