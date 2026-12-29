@@ -27,6 +27,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           </div>
         </header>
         <main>{children}</main>
+        <footer className="site-footer small muted">
+          BenchMark is an unofficial fan tool, not affiliated with Nintendo, The Pokémon Company or Limitless.
+          Pokémon names and images belong to their owners. <Link href="/privacy">Privacy</Link>
+        </footer>
       </body>
     </html>
   )

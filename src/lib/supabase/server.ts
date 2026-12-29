@@ -29,7 +29,10 @@ export const currentUser = cache(async () => {
   const supabase = await supabaseServer()
   const { data } = await supabase.auth.getClaims()
   const c = data?.claims
-  return c?.sub ? { supabase, user: { id: c.sub, email: (c.email as string | undefined) ?? '' } } : { supabase, user: null }
+  const meta = (c?.user_metadata ?? {}) as { hide_opponent_names?: boolean }
+  return c?.sub
+    ? { supabase, user: { id: c.sub, email: (c.email as string | undefined) ?? '', hideOpponentNames: meta.hide_opponent_names === true } }
+    : { supabase, user: null }
 })
 
 /** The signed-in user and a client acting as them; sends anyone else to /login. */
