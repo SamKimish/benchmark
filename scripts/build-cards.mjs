@@ -6,10 +6,14 @@ const RAW = 'https://raw.githubusercontent.com/PokemonTCG/pokemon-tcg-data/maste
 // Regulation marks legal in Standard (G rotated on 10 April 2026). At the next rotation, drop the old mark here and
 // re-run: cards with it leave the deckbuilder's search and go into rotated.json, which archives decks still using them.
 const MARKS = new Set(['H', 'I', 'J', 'K', 'L'])
+// Retries a few times with backoff: GitHub's raw host sometimes answers 5xx for a minute (it did on 28 Dec 2026)
 const get = async (p) => {
-  const r = await fetch(`${RAW}/${p}`)
-  if (!r.ok) throw new Error(`${p}: ${r.status}`)
-  return r.json()
+  for (let i = 1; ; i++) {
+    const r = await fetch(`${RAW}/${p}`).catch((e) => ({ ok: false, status: e.message }))
+    if (r.ok) return r.json()
+    if (i === 4 || (r.status >= 400 && r.status < 500)) throw new Error(`${p}: ${r.status}`)
+    await new Promise((res) => setTimeout(res, 5000 * 2 ** i))
+  }
 }
 
 const sets = (await get('sets/en.json')).filter((s) => /^(sv|me|zsv|rsv)/.test(s.id))

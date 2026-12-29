@@ -12,7 +12,11 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
+      # Always build on the newest main. A re-run otherwise checks out the commit the first attempt ran on, and its
+      # push is then rejected once anything has merged since (as on 29 Dec 2026).
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -25,4 +29,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git commit -m "Refresh card data and Limitless archetypes"
-          git push
+          # Pick up anything merged while the job ran, then push; retry if main moves again in between
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
