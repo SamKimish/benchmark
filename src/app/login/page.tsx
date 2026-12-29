@@ -35,20 +35,31 @@ async function sendLink(form: FormData) {
 export default async function Login({ searchParams }: { searchParams: Promise<{ sent?: string; error?: string }> }) {
   const q = await searchParams
   return (
-    <div className="panel form" style={{ margin: '40px auto' }}>
-      <h1>Sign in</h1>
+    <div className="auth-mat">
+      <p className="zone-label">BenchMark · sign in</p>
+      <h1 className="auth-title">Back to the table</h1>
+      {q.error && <p className="auth-error" role="alert">{q.error}</p>}
       {q.sent ? (
-        <p>If that address has an account, a sign-in link is on its way. Open it on this device.</p>
+        <div className="auth-sent" role="status">
+          <span className="auth-sent-card" aria-hidden><span className="prize-ball" /></span>
+          <p>If that address has an account, a sign-in link is on its way. Open it on this device.</p>
+          <Link href="/login" className="button secondary">Use a different email</Link>
+        </div>
       ) : (
-        <form action={sendLink} className="form">
-          <label>Email<input name="email" type="email" required autoComplete="email" /></label>
-          <label>Password <span className="small">(leave empty to get a sign-in link by email)</span>
-            <input name="password" type="password" autoComplete="current-password" /></label>
-          <SubmitButton pending="Signing in…">Sign in</SubmitButton>
+        <form action={sendLink} className="auth-form">
+          <div className="zone">
+            <label className="zone-label" htmlFor="email">Active · your email</label>
+            <input id="email" name="email" type="email" required autoComplete="email" placeholder="you@example.com" />
+          </div>
+          <div className="zone">
+            <label className="zone-label" htmlFor="password">Bench · password <span>(optional)</span></label>
+            <input id="password" name="password" type="password" autoComplete="current-password" />
+            <p className="zone-note">Leave it empty and we&apos;ll email you a sign-in link instead.</p>
+          </div>
+          <SubmitButton pending="Signing in…" className="auth-submit">Sign in</SubmitButton>
         </form>
       )}
-      {q.error && <p className="error">{q.error}</p>}
-      <p className="small muted">New here? BenchMark is invite-only for now. <Link href="/signup">Got an invite code?</Link></p>
+      <p className="auth-foot">New here? BenchMark is invite-only for now. <Link href="/signup">Got an invite code?</Link></p>
     </div>
   )
 }

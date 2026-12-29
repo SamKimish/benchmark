@@ -8,7 +8,7 @@ import Headline from '@/components/Headline'
 import { CopyLogSteps } from '@/components/CopyLogHelp'
 import { MatchEditor } from '@/components/MatchEditor'
 import Reanalyse from '@/components/Reanalyse'
-import Stat from '@/components/Stat'
+import Playmat from '@/components/Playmat'
 import { knownTags as knownTagsOf, tagBook, tagInfo, type TagKind } from '@/lib/tags'
 import { loadCustomTags, loadTagUsage } from '@/lib/tag-store'
 import TagPill from '@/components/TagPill'
@@ -86,8 +86,6 @@ export default async function MatchLog({ searchParams }: { searchParams: Promise
 
   const done = rows.filter((r) => r.result)
   const wins = (xs: Row[]) => xs.filter((r) => r.result === 'W').length
-  const first = done.filter((r) => r.went_first === true)
-  const second = done.filter((r) => r.went_first === false)
 
   const byOpp = new Map<string, Row[]>()
   for (const r of done) byOpp.set(r.opp_archetype ?? '', [...(byOpp.get(r.opp_archetype ?? '') ?? []), r])
@@ -154,12 +152,9 @@ export default async function MatchLog({ searchParams }: { searchParams: Promise
       ) : (
         <>
           <Headline games={rows} book={book} />
-          <div className="tiles">
-            <Stat label="Games" value={String(rows.length)} sub={`${wins(done)} W · ${done.length - wins(done)} L`} />
-            <Stat label="Win rate" w={wins(done)} n={done.length} />
-            <Stat label="Going 1st" w={wins(first)} n={first.length} />
-            <Stat label="Going 2nd" w={wins(second)} n={second.length} />
-          </div>
+          <Playmat
+            games={rows.map((r) => { const d = deck(r); return { id: r.id, result: r.result, went_first: r.went_first, opp_archetype: r.opp_archetype, deckName: d?.name ?? null, deckVersion: d?.version ?? null, sprites: mySprites(r, d) } })}
+            losses={counted('loss', tagCounts)} lossCount={losses} />
 
           <h2 className="section-head">Matches <span className="section-meta">{days.length} {days.length === 1 ? 'day' : 'days'}</span></h2>
           <Reanalyse outdated={outdated ?? 0} />
@@ -191,7 +186,7 @@ export default async function MatchLog({ searchParams }: { searchParams: Promise
           </MatchEditor>
 
           <div className="grid2">
-            <div>
+            <div id="matchups" className="anchor">
               <h2 className="section-head">Matchups <span className="section-meta">{matchups.length} decks faced</span></h2>
               <div className="table-wrap">
                 <table className="data">
@@ -213,7 +208,7 @@ export default async function MatchLog({ searchParams }: { searchParams: Promise
               </div>
             </div>
             <div>
-              <h2 className="section-head">What went wrong in losses</h2>
+              <h2 className="section-head anchor" id="losses">What went wrong in losses</h2>
               <div className="table-wrap">
                 <table className="data">
                   <thead><tr><th>Reason</th><th className="num">Losses</th><th className="share-col">Share</th></tr></thead>

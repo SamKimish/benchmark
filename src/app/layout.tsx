@@ -1,11 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { Jost } from 'next/font/google'
+import { Figtree, Jost } from 'next/font/google'
 import { currentUser } from '@/lib/supabase/server'
 import SiteNav from '@/components/SiteNav'
 import './globals.css'
 
-const jost = Jost({ subsets: ['latin'], weight: ['500', '600'], variable: '--font-display' })
+const jost = Jost({ subsets: ['latin'], weight: ['500', '600', '700'], variable: '--font-display' })
+const figtree = Figtree({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-body' })
 
 export const metadata: Metadata = {
   title: 'BenchMark',
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const { user } = await currentUser()
   return (
-    <html lang="en-GB" className={jost.variable}>
+    <html lang="en-GB" className={`${jost.variable} ${figtree.variable}`}>
       <body>
         <header className={`site-header${user ? '' : ' signed-out'}`}>
           <div className="site-bar">
