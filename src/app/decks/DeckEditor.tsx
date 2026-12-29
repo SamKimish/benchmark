@@ -9,7 +9,7 @@ import {
 import { archetypeName, deckSprites, matchArchetypes, sameSprites, spritesOf } from '@/lib/archetypes'
 import { prettyArch } from '@/lib/format'
 import type { Deck } from '@/lib/types'
-import { deckHistory, saveDeck, type PastGames } from './actions'
+import { deckHistory, fileGamesUnderDeck, saveDeck, type PastGames } from './actions'
 import DeckDiff from './DeckDiff'
 import Pokeball from '@/components/Pokeball'
 import Icon from '@/components/Icon'
@@ -33,8 +33,15 @@ function CardImg({ e, cards, size = 'SM' }: { e: { name: string; set: string; no
   return <img className="card-img" src={src} alt={`${e.name} ${e.set} ${e.no}`} loading="lazy" onError={() => setBroken(src)} />
 }
 
-export default function DeckEditor({ deck, latest, gameCount = 0, stats }: {
+/** A new deck started from one game's log: the cards it showed, and the games to file under it once saved. */
+export interface DeckDraft { decklist: string; name: string; archetype: string | null; gameId: string; opponent: string | null }
+
+export default function DeckEditor({ deck, latest, gameCount = 0, stats, draft, notice }: {
   deck?: Deck
+  /** a new deck filled in from a game */
+  draft?: DeckDraft
+  /** a line to show by the card count when the page opens */
+  notice?: string
   /** the newest version of this deck, when that isn't the one being edited */
   latest?: { id: string; version: string; version_order: number }
   /** games played with any version of this deck */
@@ -46,17 +53,17 @@ export default function DeckEditor({ deck, latest, gameCount = 0, stats }: {
   const [cards, setCards] = useState<Card[]>([])
   const index = useMemo(() => new Map(cards.map((c) => [cardKey(c.s, c.no), c])), [cards])
   const [saved, setSaved] = useState<Deck | undefined>(deck)
-  const [entries, setEntries] = useState<Entry[]>(() => parseDecklist(deck?.decklist ?? ''))
-  const [name, setName] = useState(deck?.name ?? '')
-  const [archetype, setArchetype] = useState(deck?.archetype ?? '')
+  const [entries, setEntries] = useState<Entry[]>(() => parseDecklist(deck?.decklist ?? draft?.decklist ?? ''))
+  const [name, setName] = useState(deck?.name ?? draft?.name ?? '')
+  const [archetype, setArchetype] = useState(deck?.archetype ?? draft?.archetype ?? '')
   // sprites picked by hand; until then they follow the archetype
   const [chosenSprites, setChosenSprites] = useState<string[] | null>(deck?.sprites?.length ? deck.sprites : null)
   const [askPast, setAskPast] = useState(false)
   const [query, setQuery] = useState('')
-  const [importing, setImporting] = useState(!deck)
+  const [importing, setImporting] = useState(!deck && !draft)
   const [importText, setImportText] = useState('')
   const [history, setHistory] = useState<Deck[] | null>(null)
-  const [status, setStatus] = useState<{ ok?: string; error?: string }>({})
+  const [status, setStatus] = useState<{ ok?: string; error?: string }>(notice ? { ok: notice } : {})
   const [busy, setBusy] = useState(false)
   const [loadingHistory, setLoadingHistory] = useState(false)
 
@@ -156,6 +163,13 @@ export default function DeckEditor({ deck, latest, gameCount = 0, stats }: {
     }, pastGames)
     setBusy(false)
     if (res.error) return setStatus({ error: res.error })
+    // a deck started from a game takes that game, and others like it that have no deck yet
+    if (draft && !saved && res.id) {
+      const filed = await fileGamesUnderDeck(res.id, draft.gameId)
+      if (filed.error) return setStatus({ error: filed.error })
+      router.replace(`/decks/${res.id}?filed=${filed.count}`)
+      return
+    }
     if (!name.trim() && best) setName(best.name)
     if (!archetype.trim() && best) setArchetype(best.key)
     setStatus({ ok: res.newVersion ? `Saved as ${res.version}` : pastGames === 'update' ? `Saved, and updated ${gameCount} past match${gameCount === 1 ? '' : 'es'}` : 'Saved' })
@@ -228,6 +242,16 @@ export default function DeckEditor({ deck, latest, gameCount = 0, stats }: {
             onChange={(k) => { setStatus({}); setArchetype(k); setDismissed(true); if (!name.trim()) setName(archetypeName(k) ?? prettyArch(k)) }} />
           <SpritePicker value={sprites} suggested={archSprites} onChange={(x) => { setStatus({}); setChosenSprites(x) }} />
         </div>
+
+        {draft && !saved && (
+          <div className="confirm from-game">
+            <span>
+              Started from your game{draft.opponent ? <> vs <strong>{draft.opponent}</strong></> : null}: these are the {count} cards the log showed you had.
+              {count < 60 ? <> Add the other {60 - count} to finish the list, or save it as it is and fill it in later.</> : null}
+              {' '}Saving files that game, and any others like it without a deck, under this deck.
+            </span>
+          </div>
+        )}
 
         {older && (
           <div className="confirm">

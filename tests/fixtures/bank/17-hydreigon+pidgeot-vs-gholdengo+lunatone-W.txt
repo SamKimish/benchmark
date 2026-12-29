@@ -1,0 +1,390 @@
+Setup
+BenchHero chose tails for the opening coin flip.
+BenchHero won the coin toss.
+BenchHero decided to go second.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Super Rod, Technical Machine: Devolution, Hydreigon ex, Zweilous, Hilda, Super Rod, Toxtricity
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero took a mulligan.
+- Cards revealed from Mulligan 1
+   • Super Rod, Technical Machine: Devolution, Hydreigon ex, Zweilous, Hilda, Super Rod, Toxtricity
+BenchRival drew 1 more card because BenchHero took at least 1 mulligan.
+- BenchRival drew a card.
+BenchHero played Deino to the Active Spot.
+BenchHero played Hoothoot to the Bench.
+BenchRival played Solrock to the Active Spot.
+BenchRival played Gimmighoul to the Bench.
+
+[playerName]'s Turn
+BenchRival drew a card.
+BenchRival played Artazon to the Stadium spot.
+BenchRival played Artazon.
+- BenchRival drew Lunatone and played it to the Bench.
+- BenchRival shuffled their deck.
+BenchRival played Fighting Gong.
+- BenchRival drew Basic Fighting Energy.
+- BenchRival shuffled their deck.
+BenchRival attached Basic Fighting Energy to Solrock in the Active Spot.
+BenchRival's Lunatone used Lunar Cycle.
+- BenchRival discarded Basic Fighting Energy.
+- BenchRival drew 3 cards.
+BenchRival attached Technical Machine: Evolution to Solrock in the Active Spot.
+BenchRival ended their turn.
+Technical Machine: Evolution was activated.
+- Technical Machine: Evolution was discarded from BenchRival's Solrock.
+
+[playerName]'s Turn
+BenchHero drew Super Rod.
+BenchHero played Dawn.
+- BenchHero drew 3 cards.
+   • Fan Rotom, Toxtricity, Pidgeot ex
+- BenchHero shuffled their deck.
+BenchHero played Fan Rotom to the Bench.
+BenchHero's Fan Rotom used Fan Call.
+- BenchHero drew 3 cards.
+   • Pidgey, Hoothoot, Hoothoot
+- BenchHero shuffled their deck.
+BenchHero played Pidgey to the Bench.
+BenchHero played Hoothoot to the Bench.
+BenchHero attached Jet Energy to Fan Rotom on the Bench.
+Jet Energy was activated.
+- BenchHero's Fan Rotom was switched with BenchHero's Deino to become the Active Pokémon.
+BenchHero's Fan Rotom is now in the Active Spot.
+BenchHero played Artazon.
+- BenchRival drew Toxel and played it to the Bench.
+- BenchHero shuffled their deck.
+BenchHero's Fan Rotom used Assault Landing on BenchRival’s Solrock for 70 damage.
+- Damage breakdown:
+   • Base damage: 70 damage
+   • Damage: 70 damage
+   • Total damage: 70 damage
+
+
+[playerName]'s Turn
+BenchRival drew a card.
+BenchRival played Artazon.
+- BenchRival drew Gimmighoul and played it to the Bench.
+- BenchRival shuffled their deck.
+BenchRival played Arven.
+- BenchRival drew 2 cards.
+   • Earthen Vessel, Air Balloon
+- BenchRival shuffled their deck.
+BenchRival played Earthen Vessel.
+- BenchRival discarded Air Balloon.
+- BenchRival drew 2 cards.
+   • Basic Fighting Energy, Basic Fighting Energy
+- BenchRival shuffled their deck.
+BenchRival's Lunatone used Lunar Cycle.
+- BenchRival discarded Basic Fighting Energy.
+- BenchRival drew 3 cards.
+BenchRival played Buddy-Buddy Poffin.
+- BenchRival drew 2 cards and played them to the Bench.
+   • Gimmighoul, Gimmighoul
+- BenchRival shuffled their deck.
+BenchRival played Ultra Ball.
+- BenchRival discarded 2 cards.
+   • Air Balloon, Basic Fighting Energy
+- BenchRival drew Gholdengo ex.
+- BenchRival shuffled their deck.
+BenchRival evolved Gimmighoul to Gholdengo ex on the Bench.
+BenchRival retreated Solrock to the Bench.
+- Basic Fighting Energy was discarded from BenchRival's Solrock.
+BenchRival's Gholdengo ex is now in the Active Spot.
+BenchRival's Gholdengo ex used Coin Bonus.
+- BenchRival drew a card.
+- BenchRival drew a card.
+BenchRival attached Basic Metal Energy to Gholdengo ex in the Active Spot.
+BenchRival played Superior Energy Retrieval.
+- BenchRival discarded 2 cards.
+   • Arven, Artazon
+- BenchRival moved BenchRival's 4 cards to their hand.
+   • Basic Fighting Energy, Basic Fighting Energy, Basic Fighting Energy, Basic Fighting Energy
+BenchRival played Earthen Vessel.
+- BenchRival discarded Basic Fighting Energy.
+- BenchRival drew 2 cards.
+   • Basic Fighting Energy, Basic Fighting Energy
+- BenchRival shuffled their deck.
+BenchRival's Gholdengo ex used Make It Rain on BenchHero’s Fan Rotom for 100 damage.
+- Damage breakdown:
+   • 2 selected Energy: 100 damage
+
+- BenchRival discarded 2 cards.
+   • Basic Fighting Energy, Basic Fighting Energy
+BenchHero's Fan Rotom was Knocked Out!
+Jet Energy was discarded from BenchHero's Fan Rotom.
+BenchRival took a Prize card.
+A card was added to BenchRival's hand.
+BenchHero's Pidgey is now in the Active Spot.
+
+[playerName]'s Turn
+BenchHero drew Counter Catcher.
+BenchHero evolved Toxel to Toxtricity on the Bench.
+BenchHero played Dawn.
+- BenchHero drew 3 cards.
+   • Terapagos ex, Noctowl, Hydreigon ex
+- BenchHero shuffled their deck.
+BenchHero played Terapagos ex to the Bench.
+BenchHero evolved Hoothoot to Noctowl on the Bench.
+BenchHero's Noctowl used Jewel Seeker.
+- BenchHero drew 2 cards.
+   • Area Zero Underdepths, Rare Candy
+- BenchHero shuffled their deck.
+BenchHero played Rare Candy.
+- BenchHero evolved Pidgey to Pidgeot ex in the Active Spot.
+BenchHero played Area Zero Underdepths to the Stadium spot.
+- BenchRival discarded Artazon.
+BenchHero played Hoothoot to the Bench.
+BenchHero evolved Hoothoot to Noctowl on the Bench.
+BenchHero's Noctowl used Jewel Seeker.
+- BenchHero drew 2 cards.
+   • Rare Candy, Buddy-Buddy Poffin
+- BenchHero shuffled their deck.
+BenchHero played Rare Candy.
+- BenchHero evolved Deino to Hydreigon ex on the Bench.
+BenchHero's Toxtricity used Sinister Surge.
+- BenchHero attached Basic Darkness Energy to Hydreigon ex on the Bench.
+- BenchHero shuffled their deck.
+- BenchHero put 2 damage counters on BenchHero's Hydreigon ex.
+BenchHero played Buddy-Buddy Poffin.
+- BenchHero drew 2 cards and played them to the Bench.
+   • Deino, Pidgey
+- BenchHero shuffled their deck.
+BenchHero's Pidgeot ex used Quick Search.
+- BenchHero drew Jet Energy.
+- BenchHero shuffled their deck.
+BenchHero attached Jet Energy to Hydreigon ex on the Bench.
+Jet Energy was activated.
+- BenchHero's Hydreigon ex was switched with BenchHero's Pidgeot ex to become the Active Pokémon.
+BenchHero's Hydreigon ex is now in the Active Spot.
+BenchHero's Hydreigon ex used Crashing Headbutt on BenchRival’s Gholdengo ex for 200 damage.
+- BenchHero moved BenchHero's 3 cards to the discard pile.
+   • Boss's Orders, Buneary, Basic Metal Energy
+
+[playerName]'s Turn
+BenchRival drew a card.
+BenchRival evolved Gimmighoul to Gholdengo ex on the Bench.
+BenchRival's Lunatone used Lunar Cycle.
+- BenchRival discarded Basic Fighting Energy.
+- BenchRival drew 3 cards.
+BenchRival's Gholdengo ex used Coin Bonus.
+- BenchRival drew a card.
+BenchRival's Gholdengo ex used Coin Bonus.
+- BenchRival drew a card.
+- BenchRival drew a card.
+BenchRival played Energy Retrieval.
+- BenchRival moved BenchRival's 2 cards to their hand.
+   • Basic Fighting Energy, Basic Fighting Energy
+BenchRival played Fighting Gong.
+- BenchRival drew Solrock.
+- BenchRival shuffled their deck.
+BenchRival played Superior Energy Retrieval.
+- BenchRival discarded 2 cards.
+   • Lunatone, Solrock
+- BenchRival moved BenchRival's 3 cards to their hand.
+   • Basic Fighting Energy, Basic Fighting Energy, Basic Metal Energy
+BenchRival's Gholdengo ex used Make It Rain on BenchHero’s Hydreigon ex for 350 damage.
+- Damage breakdown:
+   • 7 selected Energy: 350 damage
+
+- BenchRival discarded 7 cards.
+   • Basic Fighting Energy, Basic Fighting Energy, Basic Fighting Energy, Basic Fighting Energy, Basic Fighting Energy, Basic Fighting Energy, Basic Fighting Energy
+BenchHero's Hydreigon ex was Knocked Out!
+- 3 cards were discarded from BenchHero's Hydreigon ex.
+   • Basic Darkness Energy, Jet Energy, Deino
+BenchRival took 2 Prize cards.
+A card was added to BenchRival's hand.
+A card was added to BenchRival's hand.
+BenchHero's Pidgeot ex is now in the Active Spot.
+
+[playerName]'s Turn
+BenchHero drew Technical Machine: Devolution.
+BenchHero played Counter Catcher.
+- BenchRival's Gimmighoul was switched with BenchRival's Gholdengo ex to become the Active Pokémon.
+BenchRival's Gimmighoul is now in the Active Spot.
+BenchHero's Toxtricity used Sinister Surge.
+- BenchHero attached Basic Darkness Energy to Deino on the Bench.
+- BenchHero shuffled their deck.
+- BenchHero put 2 damage counters on BenchHero's Deino.
+BenchHero attached Technical Machine: Devolution to Deino on the Bench.
+BenchHero played Iono.
+- BenchHero shuffled their hand.
+- BenchHero put Super Rod on the bottom of their deck.
+- BenchRival shuffled their hand.
+- BenchHero moved BenchHero's 8 cards to their deck.
+- BenchHero drew 6 cards.
+   • Toxel, Buddy-Buddy Poffin, Super Rod, Pecharunt ex, Rare Candy, Fezandipiti ex
+- BenchHero drew 3 cards.
+BenchHero played Fezandipiti ex to the Bench.
+BenchHero's Fezandipiti ex used Flip the Script.
+- BenchHero drew 3 cards.
+   • Dawn, Neo Upper Energy, Zweilous
+BenchHero evolved Deino to Zweilous on the Bench.
+BenchHero retreated Pidgeot ex to the Bench.
+BenchHero's Zweilous is now in the Active Spot.
+BenchHero's Zweilous used Devolution.
+- BenchHero devolved BenchRival's Gholdengo ex to Gimmighoul on the Bench.
+- BenchHero moved BenchHero's Gholdengo ex to their hand.
+- BenchHero devolved BenchRival's Gholdengo ex to Gimmighoul on the Bench.
+- BenchHero moved BenchHero's Gholdengo ex to their hand.
+BenchRival's Gimmighoul was Knocked Out!
+Basic Metal Energy was discarded from BenchRival's Gimmighoul.
+BenchHero took a Prize card.
+Basic Darkness Energy was added to BenchHero's hand.
+Technical Machine: Devolution was activated.
+- Technical Machine: Devolution was discarded from BenchHero's Zweilous.
+
+[playerName]'s Turn
+BenchRival drew a card.
+BenchRival evolved Gimmighoul to Gholdengo ex in the Active Spot.
+BenchRival evolved Gimmighoul to Gholdengo ex on the Bench.
+BenchRival's Gholdengo ex used Coin Bonus.
+- BenchRival drew a card.
+- BenchRival drew a card.
+BenchRival played Fezandipiti ex to the Bench.
+BenchRival's Fezandipiti ex used Flip the Script.
+- BenchRival drew 3 cards.
+BenchRival evolved Gimmighoul to Gholdengo ex on the Bench.
+BenchRival's Gholdengo ex used Coin Bonus.
+- BenchRival drew a card.
+BenchRival's Gholdengo ex used Coin Bonus.
+- BenchRival drew a card.
+BenchRival played Fighting Gong.
+- BenchRival shuffled their deck.
+BenchRival played Super Rod.
+- BenchRival shuffled 3 cards into their deck.
+   • Basic Fighting Energy, Basic Fighting Energy, Basic Fighting Energy
+BenchRival played Professor Turo's Scenario.
+- BenchRival moved BenchRival's Solrock to their hand.
+BenchRival played Solrock to the Bench.
+BenchRival ended their turn.
+
+[playerName]'s Turn
+BenchHero drew Pidgeot ex.
+BenchHero played Rare Candy.
+- BenchHero evolved Pidgey to Pidgeot ex on the Bench.
+BenchHero played Dawn.
+- BenchHero drew 2 cards.
+   • Deino, Noctowl
+- BenchHero shuffled their deck.
+BenchHero played Super Rod.
+- BenchHero shuffled 2 cards into their deck.
+   • Hydreigon ex, Basic Darkness Energy
+BenchHero's Pidgeot ex used Quick Search.
+- BenchHero drew Hydreigon ex.
+- BenchHero shuffled their deck.
+BenchHero evolved Zweilous to Hydreigon ex in the Active Spot.
+BenchHero attached Basic Darkness Energy to Hydreigon ex in the Active Spot.
+BenchHero's Hydreigon ex used Crashing Headbutt on BenchRival’s Gholdengo ex for 200 damage.
+- BenchHero moved BenchHero's 3 cards to the discard pile.
+   • Basic Metal Energy, Basic Fighting Energy, Basic Fighting Energy
+
+[playerName]'s Turn
+BenchRival drew a card.
+BenchRival's Gholdengo ex used Coin Bonus.
+- BenchRival drew a card.
+- BenchRival drew a card.
+BenchRival's Gholdengo ex used Coin Bonus.
+- BenchRival drew a card.
+BenchRival played Superior Energy Retrieval.
+- BenchRival discarded 2 cards.
+   • Nest Ball, Nest Ball
+- BenchRival moved BenchRival's 4 cards to their hand.
+   • Basic Metal Energy, Basic Fighting Energy, Basic Fighting Energy, Basic Fighting Energy
+BenchRival played Earthen Vessel.
+- BenchRival discarded Picnic Basket.
+- BenchRival drew 2 cards.
+   • Basic Metal Energy, Basic Fighting Energy
+- BenchRival shuffled their deck.
+BenchRival played Prime Catcher.
+- BenchHero's Terapagos ex was switched with BenchHero's Hydreigon ex to become the Active Pokémon.
+- BenchRival's Gholdengo ex was switched with BenchRival's Gholdengo ex to become the Active Pokémon.
+BenchHero's Terapagos ex is now in the Active Spot.
+BenchRival's Gholdengo ex is now in the Active Spot.
+BenchRival attached Basic Metal Energy to Gholdengo ex in the Active Spot.
+BenchRival's Gholdengo ex used Make It Rain on BenchHero’s Terapagos ex for 250 damage.
+- Damage breakdown:
+   • 5 selected Energy: 250 damage
+
+- BenchRival discarded 5 cards.
+   • Basic Fighting Energy, Basic Fighting Energy, Basic Fighting Energy, Basic Fighting Energy, Basic Metal Energy
+BenchHero's Terapagos ex was Knocked Out!
+BenchRival took 2 Prize cards.
+A card was added to BenchRival's hand.
+A card was added to BenchRival's hand.
+BenchHero's Hydreigon ex is now in the Active Spot.
+
+[playerName]'s Turn
+BenchHero drew Super Rod.
+BenchHero attached Neo Upper Energy to Hydreigon ex in the Active Spot.
+BenchHero played Pecharunt ex to the Bench.
+BenchHero's Toxtricity used Sinister Surge.
+- BenchHero attached Basic Darkness Energy to Pecharunt ex on the Bench.
+- BenchHero shuffled their deck.
+- BenchHero put 2 damage counters on BenchHero's Pecharunt ex.
+BenchHero's Pidgeot ex used Quick Search.
+- BenchHero drew Iono.
+- BenchHero shuffled their deck.
+BenchHero played Iono.
+- BenchHero shuffled their hand.
+- BenchHero put 5 cards on the bottom of their deck.
+   • Super Rod, Toxel, Buddy-Buddy Poffin, Deino, Noctowl
+- BenchRival shuffled their hand.
+- BenchHero moved BenchHero's 6 cards to their deck.
+- BenchHero drew 5 cards.
+   • Area Zero Underdepths, Nest Ball, Rare Candy, Buddy-Buddy Poffin, Hilda
+- BenchHero drew a card.
+BenchHero's Fezandipiti ex used Flip the Script.
+- BenchHero drew 3 cards.
+   • Boss's Orders, Dawn, Fan Rotom
+BenchHero's Hydreigon ex used Crashing Headbutt on BenchRival’s Gholdengo ex for 200 damage.
+- BenchHero moved BenchHero's 3 cards to the discard pile.
+   • Boss's Orders, Genesect ex, Nest Ball
+
+[playerName]'s Turn
+BenchRival drew a card.
+BenchRival's Gholdengo ex used Coin Bonus.
+- BenchRival drew a card.
+- BenchRival drew a card.
+BenchRival's Gholdengo ex used Coin Bonus.
+- BenchRival drew a card.
+BenchRival's Gholdengo ex used Coin Bonus.
+- BenchRival drew a card.
+BenchRival played Professor Turo's Scenario.
+- BenchRival moved BenchRival's 2 cards to their hand.
+   • Gholdengo ex, Gimmighoul
+- Basic Metal Energy was discarded from BenchRival's Gholdengo ex.
+BenchRival's Solrock is now in the Active Spot.
+BenchRival played Gimmighoul to the Bench.
+BenchRival attached Basic Fighting Energy to Solrock in the Active Spot.
+BenchRival's Solrock used Cosmic Beam on BenchHero’s Hydreigon ex for 70 damage.
+
+[playerName]'s Turn
+BenchHero drew Tera Orb.
+BenchHero's Hydreigon ex used Obsidian on BenchRival’s Solrock for 130 damage.
+BenchRival's Gimmighoul took 130 damage.
+BenchRival's Gholdengo ex took 130 damage.
+BenchRival's Solrock was Knocked Out!
+Basic Fighting Energy was discarded from BenchRival's Solrock.
+BenchRival's Gholdengo ex was Knocked Out!
+Gimmighoul was discarded from BenchRival's Gholdengo ex.
+BenchRival's Gimmighoul was Knocked Out!
+BenchHero took 4 Prize cards.
+Basic Darkness Energy was added to BenchHero's hand.
+Buddy-Buddy Poffin was added to BenchHero's hand.
+Boss's Orders was added to BenchHero's hand.
+Hoopa ex was added to BenchHero's hand.
+BenchRival's Gholdengo ex is now in the Active Spot.
+
+[playerName]'s Turn
+BenchRival drew a card.
+BenchRival ended their turn.
+
+[playerName]'s Turn
+BenchHero drew Ultra Ball.
+BenchHero's Hydreigon ex used Crashing Headbutt on BenchRival’s Gholdengo ex for 200 damage.
+
+[playerName]'s Turn
+Opponent's deck ran out of cards. BenchHero wins.
+

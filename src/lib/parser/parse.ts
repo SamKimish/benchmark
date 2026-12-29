@@ -3,7 +3,7 @@ import { detectMe, endLineOf, esc, normalize, splitCards } from './text'
 
 export const TWO_PRIZERS_SUPPORT = new Set(['Meowth ex', 'Fezandipiti ex', "Lillie's Clefairy ex", 'Squawkabilly ex'])
 // abilities are also "used"; these are never attacks
-const ABILITIES = new Set(['Recon Directive', 'Flip the Script', 'Adrena-Brain', 'Fighting Gong'])
+export const ABILITIES = new Set(['Recon Directive', 'Flip the Script', 'Adrena-Brain', 'Fighting Gong'])
 
 export type Side = 'me' | 'opp'
 export interface Turn { who: Side; n: number; attacked: boolean; lines: string[] }

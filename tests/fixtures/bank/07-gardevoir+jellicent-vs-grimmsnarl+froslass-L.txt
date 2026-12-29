@@ -1,0 +1,101 @@
+Setup
+BenchHero chose tails for the opening coin flip.
+BenchHero won the coin toss.
+BenchHero decided to go second.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Rare Candy, Arven, Basic Psychic Energy, Ultra Ball, Switch, Basic Psychic Energy, Ultra Ball
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero took a mulligan.
+- Cards revealed from Mulligan 1
+   • Rare Candy, Arven, Basic Psychic Energy, Ultra Ball, Switch, Basic Psychic Energy, Ultra Ball
+BenchHero took 2 mulligans.
+- Cards revealed from Mulligan 2
+   • Basic Psychic Energy, Basic Darkness Energy, Technical Machine: Devolution, Night Stretcher, Kirlia, Ultra Ball, Basic Darkness Energy
+BenchRival drew 2 more cards because BenchHero took at least 1 mulligan.
+- BenchRival drew 2 cards.
+BenchHero played Munkidori to the Active Spot.
+BenchRival played Bloodmoon Ursaluna ex to the Active Spot.
+
+Turn # 1 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Buddy-Buddy Poffin.
+- BenchRival drew 2 cards and played them to the Bench.
+   • Snorunt, Marnie's Impidimp
+- BenchRival shuffled their deck.
+BenchRival played Spikemuth Gym to the Stadium spot.
+BenchRival played Spikemuth Gym.
+- BenchRival drew Marnie's Impidimp.
+- BenchRival shuffled their deck.
+BenchRival played Marnie's Impidimp to the Bench.
+BenchRival attached Basic Darkness Energy to Bloodmoon Ursaluna ex in the Active Spot.
+BenchRival ended their turn.
+
+Turn # 2 - BenchHero's Turn
+BenchHero drew Kirlia.
+BenchHero played Arven.
+- BenchHero drew 2 cards.
+   • Secret Box, Technical Machine: Evolution
+- BenchHero shuffled their deck.
+BenchHero attached Basic Darkness Energy to Munkidori in the Active Spot.
+BenchHero attached Technical Machine: Evolution to Munkidori in the Active Spot.
+BenchHero played Spikemuth Gym.
+- BenchHero shuffled their deck.
+BenchHero played Secret Box.
+- BenchHero discarded 3 cards.
+   • Kirlia, Basic Psychic Energy, Drifloon
+- BenchHero drew 4 cards.
+   • Earthen Vessel, Technical Machine: Devolution, Arven, Mystery Garden
+- BenchHero shuffled their deck.
+BenchHero played Mystery Garden to the Stadium spot.
+- BenchRival discarded Spikemuth Gym.
+BenchHero played Earthen Vessel.
+- BenchHero discarded Arven.
+- BenchHero drew 2 cards.
+   • Basic Psychic Energy, Basic Psychic Energy
+- BenchHero shuffled their deck.
+BenchHero ended their turn.
+Technical Machine: Evolution was activated.
+- Technical Machine: Evolution was discarded from BenchHero's Munkidori.
+
+Turn # 3 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Arven.
+- BenchRival drew 2 cards.
+   • Secret Box, Air Balloon
+- BenchRival shuffled their deck.
+BenchRival played Secret Box.
+- BenchRival discarded 3 cards.
+   • Shaymin, Artazon, Enhanced Hammer
+- BenchRival drew 4 cards.
+   • Rare Candy, Technical Machine: Evolution, Arven, Spikemuth Gym
+- BenchRival shuffled their deck.
+BenchRival attached Air Balloon to Bloodmoon Ursaluna ex in the Active Spot.
+BenchRival played Spikemuth Gym to the Stadium spot.
+- BenchHero discarded Mystery Garden.
+BenchRival played Spikemuth Gym.
+- BenchRival drew Marnie's Grimmsnarl ex.
+- BenchRival shuffled their deck.
+BenchRival played Rare Candy.
+- BenchRival evolved Marnie's Impidimp to Marnie's Grimmsnarl ex on the Bench.
+BenchRival's Marnie's Grimmsnarl ex used Punk Up.
+- BenchRival attached Basic Darkness Energy to Marnie's Grimmsnarl ex on the Bench.
+- BenchRival attached Basic Darkness Energy to Marnie's Grimmsnarl ex on the Bench.
+- BenchRival shuffled their deck.
+BenchRival retreated Bloodmoon Ursaluna ex to the Bench.
+- Basic Darkness Energy was discarded from BenchRival's Bloodmoon Ursaluna ex.
+BenchRival's Marnie's Grimmsnarl ex is now in the Active Spot.
+BenchRival evolved Marnie's Impidimp to Marnie's Morgrem on the Bench.
+BenchRival's Marnie's Grimmsnarl ex used Shadow Bullet on BenchHero’s Munkidori for 360 damage. BenchHero's Munkidori took 180 more damage because of Darkness Weakness.
+- Damage breakdown:
+   • Base damage: 180 damage
+   • Weakness to Darkness: 180 damage
+   • Total damage: 360 damage
+
+BenchHero's Munkidori was Knocked Out!
+Basic Darkness Energy was discarded from BenchHero's Munkidori.
+BenchRival took a Prize card.
+A card was added to BenchRival's hand.
+Knocked Out with no Benched Pokémon. BenchRival wins.
+

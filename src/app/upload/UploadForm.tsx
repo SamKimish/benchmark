@@ -6,7 +6,7 @@ import { deckLabel, prettyArch } from '@/lib/format'
 import Icon from '@/components/Icon'
 import Pokeball from '@/components/Pokeball'
 import type { Deck } from '@/lib/types'
-import { isTcExport, tcDeckSpec, type TcLog } from '@/lib/training-court'
+import { isTcExport, tcDeckPlan, type TcLog } from '@/lib/training-court'
 import { ensureTrainingCourtDecks, saveGames, type UploadItem } from './actions'
 
 interface Pending extends UploadItem { key: string; name: string; stats?: GameStats; error?: string }
@@ -27,7 +27,7 @@ export default function UploadForm({ decks: initialDecks, hideNames = false }: {
   const [paste, setPaste] = useState('')
   const [over, setOver] = useState(false)
   const [busy, setBusy] = useState<string | null>(null)
-  const [done, setDone] = useState<Awaited<ReturnType<typeof saveGames>> | null>(null)
+  const [done, setDone] = useState<Omit<Awaited<ReturnType<typeof saveGames>>, 'ids'> | null>(null)
   const fileInput = useRef<HTMLInputElement>(null)
 
   function add(logs: { log: string; name: string; at: number }[]) {
@@ -46,10 +46,10 @@ export default function UploadForm({ decks: initialDecks, hideNames = false }: {
     ])
   }
 
-  /** A Training Court export: keeps its hand-set result and opponent deck, and files games under the matching deck. */
+  /** A Training Court export: keeps its hand-set result and opponent deck, and files games under decks made from its labels. */
   async function addTrainingCourt(rows: TcLog[]) {
-    const used = [...new Set(rows.map((r) => tcDeckSpec(r)).filter((d) => d).map((d) => `${d!.name}|${d!.version}`))]
-    const all = await ensureTrainingCourtDecks(used)
+    const plan = tcDeckPlan(rows)
+    const all = await ensureTrainingCourtDecks(plan.decks)
     setDecks(all)
     setDone(null)
     setItems((prev) => [
@@ -59,7 +59,7 @@ export default function UploadForm({ decks: initialDecks, hideNames = false }: {
         const base = { key: `tc-${r.id ?? i}`, name: `Training Court game ${i + 1}`, log: r.log, playedAt: localInput(at), source: 'training-court' as const, sourceId: r.id }
         try {
           const s = gameStats(r.log)
-          const spec = tcDeckSpec(r)
+          const spec = plan.deckOf(r)
           const deck = spec ? all.find((d) => d.name === spec.name && d.version === spec.version) : undefined
           return { ...base, stats: s, deckId: deck?.id ?? pickDeck(all, s.my_archetype), oppArchetype: r.opp_archetype || s.opp_archetype, result: r.result ?? s.result }
         } catch (e) {

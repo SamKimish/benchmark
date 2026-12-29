@@ -1,0 +1,324 @@
+Setup
+BenchHero chose tails for the opening coin flip.
+BenchRival won the coin toss.
+BenchRival decided to go first.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Crushing Hammer, Munkidori, Dreepy, Boss's Orders, Boss's Orders, Lillie's Determination, Poké Pad
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero played Dreepy to the Active Spot.
+BenchRival played Lillie's Clefairy ex to the Active Spot.
+BenchRival played Slowpoke to the Bench.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival attached Boomerang Energy to Slowpoke on the Bench.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Buddy-Buddy Poffin.
+BenchHero played Buddy-Buddy Poffin.
+- BenchHero drew 2 cards and played them to the Bench.
+   • Dreepy, Dreepy
+- BenchHero shuffled their deck.
+BenchHero played Crushing Hammer.
+- BenchHero flipped a coin and it landed on tails.
+BenchHero played Poké Pad.
+- BenchHero drew Dreepy.
+- BenchHero shuffled their deck.
+BenchHero played Dreepy to the Bench.
+BenchHero played Lillie's Determination.
+- BenchHero shuffled 3 cards into their deck.
+   • Munkidori, Boss's Orders, Boss's Orders
+- BenchHero drew 8 cards.
+   • Poké Pad, Munkidori, Duskull, Ultra Ball, Night Stretcher, Crushing Hammer, Jamming Tower, Special Red Card
+BenchHero played Crushing Hammer.
+- BenchHero flipped a coin and it landed on heads.
+- Boomerang Energy was discarded from BenchHero's Slowpoke.
+BenchHero played Duskull to the Bench.
+BenchHero played Poké Pad.
+- BenchHero drew Drakloak.
+- BenchHero shuffled their deck.
+BenchHero ended their turn.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival attached Basic Psychic Energy to Slowpoke on the Bench.
+BenchRival played Poké Pad.
+- BenchRival drew Slowking.
+- BenchRival shuffled their deck.
+BenchRival evolved Slowpoke to Slowking on the Bench.
+BenchRival played Lillie's Determination.
+- BenchRival shuffled 3 cards into their deck.
+- BenchRival drew 8 cards.
+BenchRival played Mega Kangaskhan ex to the Bench.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Budew.
+BenchHero evolved Dreepy to Drakloak on the Bench.
+BenchHero's Drakloak used Recon Directive.
+- BenchHero drew Hilda.
+BenchHero played Hilda.
+- BenchHero drew 2 cards.
+   • Drakloak, Basic Fire Energy
+- BenchHero shuffled their deck.
+BenchHero evolved Dreepy to Drakloak on the Bench.
+BenchHero's Drakloak used Recon Directive.
+- BenchHero drew Crispin.
+BenchHero attached Basic Fire Energy to Dreepy in the Active Spot.
+BenchHero played Budew to the Bench.
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Munkidori, Night Stretcher
+- BenchHero drew Drakloak.
+- BenchHero shuffled their deck.
+BenchHero evolved Dreepy to Drakloak in the Active Spot.
+BenchHero's Drakloak used Recon Directive.
+- BenchHero drew Basic Psychic Energy.
+BenchHero retreated Drakloak to the Bench.
+- Basic Fire Energy was discarded from BenchHero's Drakloak.
+BenchHero's Budew is now in the Active Spot.
+BenchHero's Budew used Itchy Pollen on BenchRival’s Lillie's Clefairy ex for 10 damage.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival attached Telepathic Psychic Energy to Slowking on the Bench.
+Telepathic Psychic Energy was activated.
+- BenchRival drew 2 cards and played them to the Bench.
+   • Latias ex, Slowpoke
+- BenchRival shuffled their deck.
+BenchRival retreated Lillie's Clefairy ex to the Bench.
+BenchRival's Slowking is now in the Active Spot.
+BenchRival played Ciphermaniac's Codebreaking.
+- BenchRival shuffled their deck.
+BenchRival's Slowking used Seek Inspiration.
+- BenchRival discarded Kyurem.
+- BenchRival chose Trifrost
+- 2 cards were discarded from BenchRival's Slowking.
+   • Basic Psychic Energy, Telepathic Psychic Energy
+- BenchHero's Drakloak took 110 damage.
+- BenchHero's Drakloak took 110 damage.
+- BenchHero's Drakloak took 110 damage.
+A card was added to BenchRival's hand.
+BenchRival took 3 Prize cards.
+Dreepy was discarded from BenchHero's Drakloak.
+BenchHero's Drakloak was Knocked Out!
+Dreepy was discarded from BenchHero's Drakloak.
+BenchHero's Drakloak was Knocked Out!
+A card was added to BenchRival's hand.
+Dreepy was discarded from BenchHero's Drakloak.
+BenchHero's Drakloak was Knocked Out!
+A card was added to BenchRival's hand.
+
+BenchHero's Turn
+BenchHero drew Buddy-Buddy Poffin.
+BenchHero played Buddy-Buddy Poffin.
+- BenchHero drew Duskull and played it to the Bench.
+- BenchHero shuffled their deck.
+BenchHero played Special Red Card.
+- BenchRival shuffled their hand.
+- BenchHero put 9 cards on the bottom of their deck.
+- BenchHero drew 3 cards.
+BenchHero played Crispin.
+- BenchHero drew Basic Psychic Energy.
+- BenchHero attached Basic Fire Energy to Dreepy on the Bench.
+- BenchHero shuffled their deck.
+BenchHero attached Basic Psychic Energy to Dreepy on the Bench.
+BenchHero's Budew used Itchy Pollen on BenchRival’s Slowking for 10 damage.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival evolved Slowpoke to Slowking on the Bench.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Lillie's Determination.
+BenchHero played Lillie's Determination.
+- BenchHero shuffled 2 cards into their deck.
+   • Jamming Tower, Basic Psychic Energy
+- BenchHero drew 8 cards.
+   • Buddy-Buddy Poffin, Team Rocket's Watchtower, Basic Psychic Energy, Fezandipiti ex, Crushing Hammer, Dragapult ex, Boss's Orders, Dusclops
+BenchHero evolved Duskull to Dusclops on the Bench.
+BenchHero played Fezandipiti ex to the Bench.
+BenchHero's Budew used Itchy Pollen on BenchRival’s Slowking for 10 damage.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Lillie's Determination.
+- BenchRival shuffled 3 cards into their deck.
+- BenchRival drew 6 cards.
+BenchRival attached Basic Psychic Energy to Slowking in the Active Spot.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Meowth ex.
+BenchHero played Crushing Hammer.
+- BenchHero flipped a coin and it landed on heads.
+- Basic Psychic Energy was discarded from BenchHero's Slowking.
+BenchHero played Meowth ex to the Bench.
+BenchHero's Meowth ex used Last-Ditch Catch.
+- BenchHero drew Lillie's Determination.
+- BenchHero shuffled their deck.
+BenchHero played Team Rocket's Watchtower to the Stadium spot.
+BenchHero attached Basic Psychic Energy to Dusclops on the Bench.
+BenchHero played Lillie's Determination.
+- BenchHero shuffled 3 cards into their deck.
+   • Buddy-Buddy Poffin, Dragapult ex, Boss's Orders
+- BenchHero drew 8 cards.
+   • Basic Psychic Energy, Jamming Tower, Ultra Ball, Crispin, Buddy-Buddy Poffin, Ultra Ball, Rosa's Encouragement, Buddy-Buddy Poffin
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Buddy-Buddy Poffin, Buddy-Buddy Poffin
+- BenchHero drew Dusknoir.
+- BenchHero shuffled their deck.
+BenchHero evolved Dusclops to Dusknoir on the Bench.
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Rosa's Encouragement, Basic Psychic Energy
+- BenchHero drew Dusclops.
+- BenchHero shuffled their deck.
+BenchHero evolved Duskull to Dusclops on the Bench.
+BenchHero's Budew used Itchy Pollen on BenchRival’s Slowking for 10 damage.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Boss's Orders.
+- BenchHero's Dusclops was switched with BenchHero's Budew to become the Active Pokémon.
+BenchHero's Dusclops is now in the Active Spot.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Boss's Orders.
+BenchHero played Crispin.
+- BenchHero drew Basic Fire Energy.
+- BenchHero attached Basic Psychic Energy to Dusclops in the Active Spot.
+- BenchHero shuffled their deck.
+BenchHero attached Basic Fire Energy to Dusclops in the Active Spot.
+BenchHero retreated Dusclops to the Bench.
+- 2 cards were discarded from BenchHero's Dusclops.
+   • Basic Psychic Energy, Basic Fire Energy
+BenchHero's Budew is now in the Active Spot.
+BenchHero's Budew used Itchy Pollen on BenchRival’s Slowking for 10 damage.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival attached Telepathic Psychic Energy to Slowking in the Active Spot.
+Telepathic Psychic Energy was activated.
+- BenchRival shuffled their deck.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Poké Pad.
+BenchHero's Dusknoir used Cursed Blast.
+- BenchHero put 13 damage counters on BenchHero's Slowking.
+BenchRival's Slowking was Knocked Out!
+- 2 cards were discarded from BenchRival's Slowking.
+   • Telepathic Psychic Energy, Slowpoke
+BenchHero's Dusknoir was Knocked Out!
+- 3 cards were discarded from BenchHero's Dusknoir.
+   • Basic Psychic Energy, Dusclops, Duskull
+BenchRival took a Prize card.
+A card was added to BenchRival's hand.
+BenchHero took a Prize card.
+Budew was added to BenchHero's hand.
+BenchRival's Mega Kangaskhan ex is now in the Active Spot.
+BenchHero played Poké Pad.
+- BenchHero shuffled their deck.
+BenchHero played Boss's Orders.
+- BenchRival's Slowking was switched with BenchRival's Mega Kangaskhan ex to become the Active Pokémon.
+BenchRival's Slowking is now in the Active Spot.
+BenchHero's Budew used Itchy Pollen on BenchRival’s Slowking for 10 damage.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Meowth ex to the Bench.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Dragapult ex.
+BenchHero's Budew used Itchy Pollen on BenchRival’s Slowking for 10 damage.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival attached Basic Psychic Energy to Slowking in the Active Spot.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Unfair Stamp.
+BenchHero played Budew to the Bench.
+BenchHero's Budew used Itchy Pollen on BenchRival’s Slowking for 10 damage.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Ciphermaniac's Codebreaking.
+- BenchRival shuffled their deck.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Boss's Orders.
+BenchHero's Budew used Itchy Pollen on BenchRival’s Slowking for 10 damage.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival attached Telepathic Psychic Energy to Slowking in the Active Spot.
+Telepathic Psychic Energy was activated.
+- BenchRival shuffled their deck.
+BenchRival's Slowking used Seek Inspiration.
+- BenchRival discarded Basic Psychic Energy.
+
+BenchHero's Turn
+BenchHero drew Ultra Ball.
+BenchHero's Budew used Itchy Pollen on BenchRival’s Slowking for 10 damage.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival's Slowking used Seek Inspiration.
+- BenchRival discarded Ciphermaniac's Codebreaking.
+
+BenchHero's Turn
+BenchHero drew Night Stretcher.
+BenchHero played Night Stretcher.
+- BenchHero moved BenchHero's Drakloak to their hand.
+BenchHero evolved Dreepy to Drakloak on the Bench.
+BenchHero retreated Budew to the Bench.
+BenchHero's Drakloak is now in the Active Spot.
+BenchHero's Drakloak used Dragon Headbutt on BenchRival’s Slowking for 70 damage.
+BenchRival's Slowking was Knocked Out!
+- 3 cards were discarded from BenchRival's Slowking.
+   • Basic Psychic Energy, Telepathic Psychic Energy, Slowpoke
+BenchHero took a Prize card.
+Lillie's Determination was added to BenchHero's hand.
+BenchRival's Mega Kangaskhan ex is now in the Active Spot.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Night Stretcher.
+- BenchRival moved BenchRival's Basic Psychic Energy to their hand.
+BenchRival attached Basic Psychic Energy to Lillie's Clefairy ex on the Bench.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Dragapult ex.
+BenchHero evolved Drakloak to Dragapult ex in the Active Spot.
+BenchHero played Boss's Orders.
+- BenchRival's Lillie's Clefairy ex was switched with BenchRival's Mega Kangaskhan ex to become the Active Pokémon.
+BenchRival's Lillie's Clefairy ex is now in the Active Spot.
+BenchHero's Dragapult ex used Phantom Dive on BenchRival’s Lillie's Clefairy ex for 200 damage.
+- BenchHero put 6 damage counters on BenchHero's Mega Kangaskhan ex.
+BenchRival's Lillie's Clefairy ex was Knocked Out!
+Basic Psychic Energy was discarded from BenchRival's Lillie's Clefairy ex.
+BenchHero took 2 Prize cards.
+Crushing Hammer was added to BenchHero's hand.
+Poké Pad was added to BenchHero's hand.
+BenchRival's Mega Kangaskhan ex is now in the Active Spot.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival attached Boomerang Energy to Latias ex on the Bench.
+BenchRival ended their turn.
+
+BenchHero's Turn
+Your deck ran out of cards. BenchRival wins.
+

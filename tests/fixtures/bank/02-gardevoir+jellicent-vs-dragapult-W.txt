@@ -1,0 +1,215 @@
+Setup
+BenchHero chose tails for the opening coin flip.
+BenchRival won the coin toss.
+BenchRival decided to go second.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Ultra Ball, Technical Machine: Evolution, Rare Candy, Munkidori, Basic Psychic Energy, Earthen Vessel, Iono
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero played Munkidori to the Active Spot.
+BenchRival played Latias ex to the Active Spot.
+
+Turn # 1 - BenchHero's Turn
+BenchHero drew Drifloon.
+BenchHero played Earthen Vessel.
+- BenchHero discarded Basic Psychic Energy.
+- BenchHero drew 2 cards.
+   • Basic Psychic Energy, Basic Psychic Energy
+- BenchHero shuffled their deck.
+BenchHero attached Basic Psychic Energy to Munkidori in the Active Spot.
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Drifloon, Basic Psychic Energy
+- BenchHero drew Ralts.
+- BenchHero shuffled their deck.
+BenchHero played Ralts to the Bench.
+BenchHero ended their turn.
+
+Turn # 2 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Fezandipiti ex to the Bench.
+BenchRival played Nest Ball.
+- BenchRival drew Budew and played it to the Bench.
+- BenchRival shuffled their deck.
+BenchRival played Lillie's Determination.
+- BenchRival shuffled 4 cards into their deck.
+- BenchRival drew 8 cards.
+BenchRival played Dreepy to the Bench.
+BenchRival played Duskull to the Bench.
+BenchRival attached Basic Psychic Energy to Dreepy on the Bench.
+BenchRival played Buddy-Buddy Poffin.
+- BenchRival drew Dreepy and played it to the Bench.
+- BenchRival shuffled their deck.
+BenchRival retreated Latias ex to the Bench.
+BenchRival's Budew is now in the Active Spot.
+BenchRival's Budew used Itchy Pollen on BenchHero’s Munkidori for 10 damage.
+
+Turn # 3 - BenchHero's Turn
+BenchHero drew Kirlia.
+BenchHero evolved Ralts to Kirlia on the Bench.
+BenchHero attached Technical Machine: Evolution to Munkidori in the Active Spot.
+BenchHero played Iono.
+- BenchHero shuffled their hand.
+- BenchHero put Rare Candy on the bottom of their deck.
+- BenchRival shuffled their hand.
+- BenchHero moved BenchHero's 4 cards to their deck.
+- BenchHero drew 6 cards.
+   • Fezandipiti ex, Arven, Basic Darkness Energy, Basic Psychic Energy, Ultra Ball, Technical Machine: Evolution
+- BenchHero drew 6 cards.
+BenchHero played Fezandipiti ex to the Bench.
+BenchHero attached Basic Darkness Energy to Munkidori in the Active Spot.
+BenchHero's Munkidori used Adrena-Brain.
+- BenchHero moved a damage counter from BenchHero's Munkidori to BenchHero's Budew.
+BenchHero's Munkidori used Evolution.
+- BenchHero evolved Kirlia to Gardevoir ex on the Bench.
+- BenchHero shuffled their deck.
+Technical Machine: Evolution was activated.
+- Technical Machine: Evolution was discarded from BenchHero's Munkidori.
+
+Turn # 4 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival attached Basic Fire Energy to Dreepy on the Bench.
+BenchRival played Lillie's Determination.
+- BenchRival shuffled 5 cards into their deck.
+- BenchRival drew 8 cards.
+BenchRival evolved Dreepy to Drakloak on the Bench.
+BenchRival's Drakloak used Recon Directive.
+- BenchRival drew a card.
+BenchRival played Jamming Tower to the Stadium spot.
+BenchRival's Budew used Itchy Pollen on BenchHero’s Munkidori for 10 damage.
+
+Turn # 5 - BenchHero's Turn
+BenchHero drew Mew ex.
+BenchHero played Arven.
+- BenchHero drew 2 cards.
+   • Secret Box, Bravery Charm
+- BenchHero shuffled their deck.
+BenchHero's Gardevoir ex used Psychic Embrace.
+- BenchHero attached Basic Psychic Energy to Munkidori in the Active Spot.
+- BenchHero put 2 damage counters on BenchHero's Munkidori.
+BenchHero's Munkidori used Adrena-Brain.
+- BenchHero moved 3 damage counters from BenchHero's Munkidori to BenchHero's Budew.
+BenchRival's Budew was Knocked Out!
+BenchHero took a Prize card.
+Ultra Ball was added to BenchHero's hand.
+BenchRival's Latias ex is now in the Active Spot.
+BenchHero attached Basic Psychic Energy to Gardevoir ex on the Bench.
+BenchHero played Mew ex to the Bench.
+BenchHero's Munkidori used Mind Bend on BenchRival’s Latias ex for 60 damage.
+- BenchRival's Latias ex is now Confused.
+
+Turn # 6 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival's Fezandipiti ex used Flip the Script.
+- BenchRival drew 3 cards.
+BenchRival's Drakloak used Recon Directive.
+- BenchRival drew a card.
+BenchRival played Hawlucha to the Bench.
+BenchRival's Hawlucha used Flying Entry.
+- BenchRival put a damage counter on BenchRival's Fezandipiti ex.
+- BenchRival put a damage counter on BenchRival's Gardevoir ex.
+BenchRival played Ultra Ball.
+- BenchRival discarded 2 cards.
+   • Buddy-Buddy Poffin, Hilda
+- BenchRival drew Dragapult ex.
+- BenchRival shuffled their deck.
+BenchRival evolved Drakloak to Dragapult ex on the Bench.
+BenchRival attached Luminous Energy to Dreepy on the Bench.
+BenchRival played Boss's Orders.
+- BenchHero's Fezandipiti ex was switched with BenchHero's Munkidori to become the Active Pokémon.
+BenchHero's Fezandipiti ex is now in the Active Spot.
+BenchRival retreated Latias ex to the Bench.
+BenchRival's Dragapult ex is now in the Active Spot.
+BenchRival's Dragapult ex used Phantom Dive on BenchHero’s Fezandipiti ex for 200 damage.
+- BenchRival put 6 damage counters on BenchRival's Munkidori.
+BenchHero's Fezandipiti ex was Knocked Out!
+BenchRival took 2 Prize cards.
+A card was added to BenchRival's hand.
+A card was added to BenchRival's hand.
+BenchHero's Munkidori is now in the Active Spot.
+
+Turn # 7 - BenchHero's Turn
+BenchHero drew Frillish.
+BenchHero played Secret Box.
+- BenchHero discarded 3 cards.
+   • Ultra Ball, Technical Machine: Evolution, Frillish
+- BenchHero drew 4 cards.
+   • Earthen Vessel, Technical Machine: Devolution, Professor's Research, Artazon
+- BenchHero shuffled their deck.
+BenchHero played Earthen Vessel.
+- BenchHero discarded Technical Machine: Devolution.
+- BenchHero drew 2 cards.
+   • Basic Psychic Energy, Basic Psychic Energy
+- BenchHero shuffled their deck.
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Basic Psychic Energy, Basic Psychic Energy
+- BenchHero drew Lillie's Clefairy ex.
+- BenchHero shuffled their deck.
+BenchHero played Lillie's Clefairy ex to the Bench.
+BenchHero played Artazon to the Stadium spot.
+- BenchRival discarded Jamming Tower.
+BenchHero played Artazon.
+- BenchHero drew Scream Tail and played it to the Bench.
+- BenchHero shuffled their deck.
+BenchHero attached Bravery Charm to Mew ex on the Bench.
+BenchHero played Professor's Research.
+- BenchHero drew 7 cards.
+   • Professor's Research, Counter Catcher, Munkidori, Ultra Ball, Bravery Charm, Rare Candy, Iono
+BenchHero retreated Munkidori to the Bench.
+- Basic Psychic Energy was discarded from BenchHero's Munkidori.
+BenchHero's Mew ex is now in the Active Spot.
+BenchHero's Gardevoir ex used Psychic Embrace.
+- BenchHero attached Basic Psychic Energy to Mew ex in the Active Spot.
+- BenchHero put 2 damage counters on BenchHero's Mew ex.
+- BenchHero attached Basic Psychic Energy to Mew ex in the Active Spot.
+- BenchHero put 2 damage counters on BenchHero's Mew ex.
+- BenchHero attached Basic Psychic Energy to Mew ex in the Active Spot.
+- BenchHero put 2 damage counters on BenchHero's Mew ex.
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Iono, Rare Candy
+- BenchHero drew Ralts.
+- BenchHero shuffled their deck.
+BenchHero attached Bravery Charm to Lillie's Clefairy ex on the Bench.
+BenchHero played Ralts to the Bench.
+BenchHero's Munkidori used Adrena-Brain.
+- BenchHero moved 3 damage counters from BenchHero's Munkidori to BenchHero's Dreepy.
+BenchHero's Mew ex used Genome Hacking on BenchRival’s Dragapult ex for 400 damage. BenchRival's Dragapult ex took 200 more damage because of Psychic Weakness.
+- Damage breakdown:
+   • Base damage: 200 damage
+   • Weakness to Psychic: 200 damage
+   • Total damage: 400 damage
+
+- BenchHero chose Phantom Dive
+- BenchHero put 4 damage counters on BenchHero's Dreepy.
+- BenchHero put 2 damage counters on BenchHero's Hawlucha.
+BenchRival's Dragapult ex was Knocked Out!
+- 4 cards were discarded from BenchRival's Dragapult ex.
+   • Basic Psychic Energy, Basic Fire Energy, Drakloak, Dreepy
+BenchRival's Dreepy was Knocked Out!
+Luminous Energy was discarded from BenchRival's Dreepy.
+BenchHero took 3 Prize cards.
+Boss's Orders was added to BenchHero's hand.
+Basic Psychic Energy was added to BenchHero's hand.
+Ralts was added to BenchHero's hand.
+BenchRival's Fezandipiti ex is now in the Active Spot.
+
+Turn # 8 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival didn't take an action in time.
+
+Turn # 9 - BenchHero's Turn
+BenchHero drew Night Stretcher.
+BenchHero played Boss's Orders.
+- BenchRival's Latias ex was switched with BenchRival's Fezandipiti ex to become the Active Pokémon.
+BenchRival's Latias ex is now in the Active Spot.
+BenchHero's Mew ex used Genome Hacking on BenchRival’s Latias ex for 200 damage.
+- BenchHero chose Eon Blade
+BenchRival's Latias ex was Knocked Out!
+BenchHero took 2 Prize cards.
+Earthen Vessel was added to BenchHero's hand.
+Mystery Garden was added to BenchHero's hand.
+All Prize cards taken. BenchHero wins.
+

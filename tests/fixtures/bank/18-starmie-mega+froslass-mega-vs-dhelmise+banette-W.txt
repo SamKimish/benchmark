@@ -1,0 +1,40 @@
+Setup
+BenchRival chose heads for the opening coin flip.
+BenchRival won the coin toss.
+BenchRival decided to go first.
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Salvatore, Mega Starmie ex, Lillie's Determination, Air Balloon, Snorunt, Legacy Energy, Poké Pad
+BenchRival played Shuppet to the Active Spot.
+BenchHero played Snorunt to the Active Spot.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Poltchageist to the Bench.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Risky Ruins.
+BenchHero played Poké Pad.
+- BenchHero drew Staryu.
+- BenchHero shuffled their deck.
+BenchHero played Staryu to the Bench.
+BenchHero played Salvatore.
+- BenchHero evolved Staryu to Mega Starmie ex on the Bench.
+- BenchHero shuffled their deck.
+BenchHero attached Legacy Energy to Mega Starmie ex on the Bench.
+BenchHero attached Air Balloon to Snorunt in the Active Spot.
+BenchHero retreated Snorunt to the Bench.
+BenchHero's Mega Starmie ex is now in the Active Spot.
+BenchHero played Risky Ruins to the Stadium spot.
+BenchHero's Mega Starmie ex used Jetting Blow on BenchRival’s Shuppet for 120 damage.
+- BenchRival's Poltchageist took 50 damage.
+BenchRival's Shuppet was Knocked Out!
+BenchRival's Poltchageist was Knocked Out!
+BenchHero took 2 Prize cards.
+Boss's Orders was added to BenchHero's hand.
+Staryu was added to BenchHero's hand.
+No Benched Pokémon for backup. BenchHero wins.
+

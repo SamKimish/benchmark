@@ -1,0 +1,182 @@
+Setup
+BenchRival chose tails for the opening coin flip.
+BenchHero won the coin toss.
+BenchHero decided to go second.
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Snorunt, Buddy-Buddy Poffin, Snorunt, Night Stretcher, Basic Darkness Energy, Poké Pad, Staryu
+BenchRival played Beldum to the Active Spot.
+BenchHero played Staryu to the Active Spot.
+BenchHero played Snorunt to the Bench.
+BenchHero played Snorunt to the Bench.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Buddy-Buddy Poffin.
+- BenchRival drew 2 cards and played them to the Bench.
+   • Drilbur, Beldum
+- BenchRival shuffled their deck.
+BenchRival attached Basic Metal Energy to Drilbur on the Bench.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Buddy-Buddy Poffin.
+BenchHero played Buddy-Buddy Poffin.
+- BenchHero drew 2 cards and played them to the Bench.
+   • Snorunt, Budew
+- BenchHero shuffled their deck.
+BenchHero attached Basic Darkness Energy to Staryu in the Active Spot.
+BenchHero retreated Staryu to the Bench.
+- Basic Darkness Energy was discarded from BenchHero's Staryu.
+BenchHero's Budew is now in the Active Spot.
+BenchHero played Buddy-Buddy Poffin.
+- BenchHero drew Staryu and played it to the Bench.
+- BenchHero shuffled their deck.
+BenchHero played Poké Pad.
+- BenchHero drew Froslass.
+- BenchHero shuffled their deck.
+BenchHero's Budew used Itchy Pollen on BenchRival’s Beldum for 0 damage. BenchRival's Beldum took -10 less damage because of Grass Resistance.
+- Damage breakdown:
+   • Base damage: 10 damage
+   • Resistance to Grass: -10 damage
+   • Total damage: 0 damage
+
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival attached Air Balloon to Beldum in the Active Spot.
+BenchRival evolved Beldum to Metang in the Active Spot.
+BenchRival's Metang used Metal Maker.
+- BenchRival attached Basic Metal Energy to Drilbur on the Bench.
+- BenchRival attached Basic Metal Energy to Drilbur on the Bench.
+- BenchHero shuffled their cards.
+BenchRival retreated Metang to the Bench.
+BenchRival's Drilbur is now in the Active Spot.
+BenchRival played Boss's Orders.
+- BenchHero's Snorunt was switched with BenchHero's Budew to become the Active Pokémon.
+BenchHero's Snorunt is now in the Active Spot.
+BenchRival's Drilbur used Call for Family.
+- BenchRival drew 2 cards and played them to the Bench.
+   • Drilbur, Genesect ex
+- BenchRival shuffled their deck.
+
+BenchHero's Turn
+BenchHero drew Crispin.
+BenchHero played Crispin.
+- BenchHero drew Basic Water Energy.
+- BenchHero attached Basic Darkness Energy to Snorunt in the Active Spot.
+- BenchHero shuffled their deck.
+BenchHero attached Basic Water Energy to Staryu on the Bench.
+BenchHero retreated Snorunt to the Bench.
+- Basic Darkness Energy was discarded from BenchHero's Snorunt.
+BenchHero's Budew is now in the Active Spot.
+BenchHero evolved Snorunt to Froslass on the Bench.
+BenchHero's Budew used Itchy Pollen on BenchRival’s Drilbur for 20 damage. BenchRival's Drilbur took 10 more damage because of Grass Weakness.
+- Damage breakdown:
+   • Base damage: 10 damage
+   • Weakness to Grass: 10 damage
+   • Total damage: 20 damage
+
+
+Pokémon Checkup
+BenchHero's Froslass used Freezing Shroud.
+- BenchHero put a damage counter on BenchHero's Metang.
+- BenchHero put a damage counter on BenchHero's Genesect ex.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival's Genesect ex used Metallic Signal.
+- BenchRival drew 2 cards.
+   • Mega Excadrill ex, Metang
+- BenchRival shuffled their deck.
+BenchRival evolved Drilbur to Mega Excadrill ex in the Active Spot.
+BenchRival's Metang used Metal Maker.
+- BenchRival attached Basic Metal Energy to Mega Excadrill ex in the Active Spot.
+- BenchHero shuffled their cards.
+BenchRival attached Basic Metal Energy to Mega Excadrill ex in the Active Spot.
+BenchRival's Mega Excadrill ex used Undermine on BenchHero’s Budew for 90 damage.
+- BenchRival moved BenchHero's 2 cards to the discard pile.
+   • Mega Froslass ex, Night Stretcher
+BenchHero's Budew was Knocked Out!
+BenchRival took a Prize card.
+A card was added to BenchRival's hand.
+BenchHero's Staryu is now in the Active Spot.
+
+Pokémon Checkup
+BenchHero's Froslass used Freezing Shroud.
+- BenchRival put a damage counter on BenchHero's Metang.
+- BenchRival put a damage counter on BenchHero's Genesect ex.
+
+BenchHero's Turn
+BenchHero drew Hilda.
+BenchHero played Hilda.
+- BenchHero drew 2 cards.
+   • Mega Starmie ex, Legacy Energy
+- BenchHero shuffled their deck.
+BenchHero evolved Staryu to Mega Starmie ex in the Active Spot.
+BenchHero played Night Stretcher.
+- BenchHero moved BenchHero's Mega Froslass ex to their hand.
+BenchHero evolved Snorunt to Mega Froslass ex on the Bench.
+BenchHero attached Legacy Energy to Mega Froslass ex on the Bench.
+BenchHero's Mega Starmie ex used Jetting Blow on BenchRival’s Mega Excadrill ex for 120 damage.
+- BenchRival's Metang took 50 damage.
+
+Pokémon Checkup
+BenchHero's Froslass used Freezing Shroud.
+- BenchHero put a damage counter on BenchHero's Metang.
+- BenchHero put a damage counter on BenchHero's Genesect ex.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Team Rocket's Transceiver.
+- BenchRival drew Team Rocket's Petrel.
+- BenchRival shuffled their deck.
+BenchRival played Gravity Mountain to the Stadium spot.
+BenchRival played Team Rocket's Transceiver.
+- BenchRival shuffled their deck.
+BenchRival attached Basic Metal Energy to Drilbur on the Bench.
+BenchRival evolved Beldum to Metang on the Bench.
+BenchRival's Metang used Metal Maker.
+- BenchRival attached Basic Metal Energy to Drilbur on the Bench.
+- BenchHero shuffled their cards.
+BenchRival's Metang used Metal Maker.
+- BenchRival attached Basic Metal Energy to Drilbur on the Bench.
+- BenchHero shuffled their cards.
+BenchRival's Genesect ex used Metallic Signal.
+- BenchRival drew Metagross.
+- BenchRival shuffled their deck.
+BenchRival played Team Rocket's Petrel.
+- BenchRival drew Ultra Ball.
+- BenchRival shuffled their deck.
+BenchRival played Ultra Ball.
+- BenchRival discarded 2 cards.
+   • Basic Metal Energy, Metagross
+- BenchRival drew Metagross.
+- BenchRival shuffled their deck.
+BenchRival evolved Metang to Metagross on the Bench.
+BenchRival's Mega Excadrill ex used Maximum Drilling on BenchHero’s Mega Starmie ex for 330 damage.
+- Damage breakdown:
+   • Base damage: 200 damage
+   • Damage: 130 damage
+   • Total damage: 330 damage
+
+BenchHero's Mega Starmie ex was Knocked Out!
+- 2 cards were discarded from BenchHero's Mega Starmie ex.
+   • Basic Water Energy, Staryu
+BenchRival took 3 Prize cards.
+A card was added to BenchRival's hand.
+A card was added to BenchRival's hand.
+A card was added to BenchRival's hand.
+BenchHero's Mega Froslass ex is now in the Active Spot.
+
+Pokémon Checkup
+BenchHero's Froslass used Freezing Shroud.
+- BenchRival put a damage counter on BenchHero's Genesect ex.
+- BenchRival put a damage counter on BenchHero's Metang.
+
+BenchHero's Turn
+BenchHero drew Mega Froslass ex.
+You conceded. BenchRival wins.
+

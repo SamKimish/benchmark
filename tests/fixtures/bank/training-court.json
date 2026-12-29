@@ -1,0 +1,163 @@
+{
+ "01-starmie-mega+froslass-mega-vs-lucario-mega-W.txt": {
+  "tc": {
+   "result": "W",
+   "my_deck": "starmie-mega,froslass-mega",
+   "opp_deck": "lucario-mega"
+  }
+ },
+ "02-gardevoir+jellicent-vs-dragapult-W.txt": {
+  "tc": {
+   "result": "W",
+   "my_deck": "gardevoir,jellicent",
+   "opp_deck": "dragapult"
+  }
+ },
+ "03-dragapult+dusknoir-vs-trumbeak-W.txt": {
+  "tc": {
+   "result": "W",
+   "my_deck": "dragapult,dusknoir",
+   "opp_deck": "trumbeak"
+  }
+ },
+ "04-dragapult+dusknoir-vs-slowking-L.txt": {
+  "tc": {
+   "result": "L",
+   "my_deck": "dragapult,dusknoir",
+   "opp_deck": "slowking"
+  }
+ },
+ "05-dragapult-vs-zoroark-W.txt": {
+  "tc": {
+   "result": "W",
+   "my_deck": "dragapult",
+   "opp_deck": "zoroark"
+  }
+ },
+ "06-dragapult-vs-absol-mega+kangaskhan-mega-L.txt": {
+  "tc": {
+   "result": "L",
+   "my_deck": "dragapult",
+   "opp_deck": "absol-mega,kangaskhan-mega"
+  }
+ },
+ "07-gardevoir+jellicent-vs-grimmsnarl+froslass-L.txt": {
+  "tc": {
+   "result": "L",
+   "my_deck": "gardevoir,jellicent",
+   "opp_deck": "grimmsnarl,froslass"
+  }
+ },
+ "08-flareon+noctowl-vs-zoroark+absol-mega-W.txt": {
+  "tc": {
+   "result": "W",
+   "my_deck": "flareon,noctowl",
+   "opp_deck": "zoroark,absol-mega"
+  }
+ },
+ "09-bronzong-vs-alakazam-W.txt": {
+  "tc": {
+   "result": "W",
+   "my_deck": "bronzong",
+   "opp_deck": "alakazam"
+  }
+ },
+ "10-mewtwo+spidops-vs-charizard+pidgeot-W.txt": {
+  "tc": {
+   "result": "W",
+   "my_deck": "mewtwo,spidops",
+   "opp_deck": "charizard,pidgeot"
+  }
+ },
+ "11-starmie-mega+froslass-mega-vs-excadrill-mega-L.txt": {
+  "tc": {
+   "result": "L",
+   "my_deck": "starmie-mega,froslass-mega",
+   "opp_deck": "excadrill-mega"
+  }
+ },
+ "12-gardevoir+frillish-vs-dragapult+dusknoir-L.txt": {
+  "tc": {
+   "result": "L",
+   "my_deck": "gardevoir,frillish",
+   "opp_deck": "dragapult,dusknoir"
+  }
+ },
+ "13-hydreigon-vs-ceruledge-W.txt": {
+  "tc": {
+   "result": "W",
+   "my_deck": "hydreigon",
+   "opp_deck": "ceruledge"
+  }
+ },
+ "14-gardevoir+frillish-vs-mewtwo+spidops-W.txt": {
+  "tc": {
+   "result": "W",
+   "my_deck": "gardevoir,frillish",
+   "opp_deck": "mewtwo,spidops"
+  }
+ },
+ "15-lucario-mega-vs-venusaur-mega-W.txt": {
+  "tc": {
+   "result": "W",
+   "my_deck": "lucario-mega",
+   "opp_deck": "venusaur-mega"
+  }
+ },
+ "16-flareon+noctowl-vs-dipplin+thwackey-L.txt": {
+  "tc": {
+   "result": "L",
+   "my_deck": "flareon,noctowl",
+   "opp_deck": "dipplin,thwackey"
+  }
+ },
+ "17-hydreigon+pidgeot-vs-gholdengo+lunatone-W.txt": {
+  "tc": {
+   "result": "W",
+   "my_deck": "hydreigon,pidgeot",
+   "opp_deck": "gholdengo,lunatone"
+  }
+ },
+ "18-starmie-mega+froslass-mega-vs-dhelmise+banette-W.txt": {
+  "tc": {
+   "result": "W",
+   "my_deck": "starmie-mega,froslass-mega",
+   "opp_deck": "dhelmise,banette"
+  }
+ },
+ "19-hydreigon-vs-gholdengo-L.txt": {
+  "tc": {
+   "result": "L",
+   "my_deck": "hydreigon",
+   "opp_deck": "gholdengo"
+  }
+ },
+ "20-mewtwo+spidops-vs-charizard+pidgeot-L.txt": {
+  "tc": {
+   "result": "L",
+   "my_deck": "mewtwo,spidops",
+   "opp_deck": "charizard,pidgeot"
+  }
+ },
+ "21-hydreigon+pidgeot-vs-charizard+pidgeot-L.txt": {
+  "tc": {
+   "result": "L",
+   "my_deck": "hydreigon,pidgeot",
+   "opp_deck": "charizard,pidgeot"
+  }
+ },
+ "22-bronzong-vs-dhelmise-L.txt": {
+  "tc": {
+   "result": "L",
+   "my_deck": "bronzong",
+   "opp_deck": "dhelmise"
+  }
+ },
+ "23-lucario-mega-vs-dragapult+blaziken-L.txt": {
+  "tc": {
+   "result": "L",
+   "my_deck": "lucario-mega",
+   "opp_deck": "dragapult,blaziken"
+  }
+ }
+}

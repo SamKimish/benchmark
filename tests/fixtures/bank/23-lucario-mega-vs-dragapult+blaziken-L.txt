@@ -1,0 +1,155 @@
+Setup
+BenchHero chose tails for the opening coin flip.
+BenchRival won the coin toss.
+BenchRival decided to go first.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Lillie's Determination, Judge, Lunatone, Basic Fighting Energy, Riolu, Riolu, Air Balloon
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero played Lunatone to the Active Spot.
+BenchHero played Riolu to the Bench.
+BenchHero played Riolu to the Bench.
+BenchRival played Dreepy to the Active Spot.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival attached Basic Darkness Energy to Dreepy in the Active Spot.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Judge.
+BenchHero attached Air Balloon to Lunatone in the Active Spot.
+BenchHero played Lillie's Determination.
+- BenchHero shuffled 3 cards into their deck.
+   • Judge, Basic Fighting Energy, Judge
+- BenchHero drew 8 cards.
+   • Basic Fighting Energy, Gravity Mountain, Switch, Lillie's Determination, Tool Scrapper, Basic Fighting Energy, Meowth ex, Lillie's Determination
+BenchHero attached Basic Fighting Energy to Riolu on the Bench.
+BenchHero retreated Lunatone to the Bench.
+BenchHero's Riolu is now in the Active Spot.
+BenchHero ended their turn.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Lillie's Determination.
+- BenchRival shuffled 6 cards into their deck.
+- BenchRival drew 8 cards.
+BenchRival played Munkidori to the Bench.
+BenchRival evolved Dreepy to Drakloak in the Active Spot.
+BenchRival's Drakloak used Recon Directive.
+- BenchRival drew a card.
+BenchRival retreated Drakloak to the Bench.
+- Basic Darkness Energy was discarded from BenchRival's Drakloak.
+BenchRival's Munkidori is now in the Active Spot.
+BenchRival attached Basic Fire Energy to Drakloak on the Bench.
+BenchRival played Fezandipiti ex to the Bench.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Basic Fighting Energy.
+BenchHero played Switch.
+- BenchHero's Lunatone was switched with BenchHero's Riolu to become the Active Pokémon.
+BenchHero's Lunatone is now in the Active Spot.
+BenchHero played Gravity Mountain to the Stadium spot.
+BenchHero played Lillie's Determination.
+- BenchHero shuffled 5 cards into their deck.
+   • Basic Fighting Energy, Tool Scrapper, Meowth ex, Lillie's Determination, Basic Fighting Energy
+- BenchHero drew 8 cards.
+   • Poké Pad, Mega Lucario ex, Poké Pad, Poké Pad, Premium Power Pro, Mega Lucario ex, Hariyama, Makuhita
+BenchHero played Poké Pad.
+- BenchHero drew Solrock.
+- BenchHero shuffled their deck.
+BenchHero played Solrock to the Bench.
+BenchHero evolved Riolu to Mega Lucario ex on the Bench.
+BenchHero played Makuhita to the Bench.
+BenchHero played Poké Pad.
+- BenchHero drew Shaymin.
+- BenchHero shuffled their deck.
+BenchHero played Shaymin to the Bench.
+BenchHero retreated Lunatone to the Bench.
+BenchHero's Mega Lucario ex is now in the Active Spot.
+BenchHero played Premium Power Pro.
+BenchHero evolved Riolu to Mega Lucario ex on the Bench.
+BenchHero's Mega Lucario ex used Aura Jab on BenchRival’s Munkidori for 130 damage. BenchRival's Munkidori took -30 less damage because of Fighting Resistance.
+- Damage breakdown:
+   • Base damage: 130 damage
+   • (Item) Premium Power Pro: 30 damage
+   • Resistance to Fighting: -30 damage
+   • Total damage: 130 damage
+
+BenchRival's Munkidori was Knocked Out!
+BenchHero took a Prize card.
+Mega Lucario ex was added to BenchHero's hand.
+BenchRival's Drakloak is now in the Active Spot.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival's Fezandipiti ex used Flip the Script.
+- BenchRival drew 3 cards.
+BenchRival's Drakloak used Recon Directive.
+- BenchRival drew a card.
+BenchRival played Crispin.
+- BenchRival drew Basic Darkness Energy.
+- BenchRival attached Basic Psychic Energy to Drakloak in the Active Spot.
+- BenchRival shuffled their deck.
+BenchRival played Buddy-Buddy Poffin.
+- BenchRival drew 2 cards and played them to the Bench.
+   • Dreepy, Torchic
+- BenchRival shuffled their deck.
+BenchRival played Dreepy to the Bench.
+BenchRival evolved Drakloak to Dragapult ex in the Active Spot.
+BenchRival played Risky Ruins to the Stadium spot.
+- BenchHero discarded Gravity Mountain.
+BenchRival played Night Stretcher.
+- BenchRival moved BenchRival's Munkidori to their hand.
+BenchRival played Munkidori to the Bench.
+Risky Ruins was activated.
+- BenchRival put 2 damage counters on BenchRival's Munkidori.
+BenchRival attached Basic Darkness Energy to Munkidori on the Bench.
+BenchRival's Munkidori used Adrena-Brain.
+- BenchRival moved 2 damage counters from BenchRival's Munkidori to BenchRival's Makuhita.
+BenchRival's Dragapult ex used Phantom Dive on BenchHero’s Mega Lucario ex for 200 damage.
+- BenchRival put 6 damage counters on BenchRival's Makuhita.
+BenchHero's Makuhita was Knocked Out!
+BenchRival took a Prize card.
+A card was added to BenchRival's hand.
+
+BenchHero's Turn
+BenchHero drew Premium Power Pro.
+BenchHero played Poké Pad.
+- BenchHero drew Makuhita.
+- BenchHero shuffled their deck.
+BenchHero's Mega Lucario ex used Aura Jab on BenchRival’s Dragapult ex for 130 damage.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Rare Candy.
+- BenchRival evolved Torchic to Blaziken ex on the Bench.
+BenchRival attached Basic Fire Energy to Dreepy on the Bench.
+BenchRival played Lillie's Determination.
+- BenchRival shuffled 2 cards into their deck.
+- BenchRival drew 6 cards.
+BenchRival's Blaziken ex used Seething Spirit.
+- BenchRival attached Basic Darkness Energy to Blaziken ex on the Bench.
+BenchRival's Munkidori used Adrena-Brain.
+- BenchRival moved 3 damage counters from BenchRival's Dragapult ex to BenchRival's Solrock.
+BenchRival's Dragapult ex used Phantom Dive on BenchHero’s Mega Lucario ex for 200 damage.
+- BenchRival put 6 damage counters on BenchRival's Solrock.
+BenchHero's Mega Lucario ex was Knocked Out!
+- 2 cards were discarded from BenchHero's Mega Lucario ex.
+   • Basic Fighting Energy, Riolu
+BenchRival took 3 Prize cards.
+A card was added to BenchRival's hand.
+A card was added to BenchRival's hand.
+A card was added to BenchRival's hand.
+BenchHero's Lunatone is now in the Active Spot.
+
+BenchHero's Turn
+BenchHero drew Team Rocket's Watchtower.
+BenchHero played Team Rocket's Watchtower to the Stadium spot.
+- BenchRival discarded Risky Ruins.
+BenchHero retreated Lunatone to the Bench.
+BenchHero's Shaymin is now in the Active Spot.
+You conceded. BenchRival wins.
+

@@ -82,5 +82,15 @@ record it asks for at your DNS provider.
 
 Drop a JSON export of Training Court's `logs` rows (an array with `log`, `created_at`, `archetype`,
 `opp_archetype`, `result`, `decklist_id`) on the upload page. Games keep Training Court's hand-set result and
-opponent deck, and are filed under the decks in `src/lib/training-court-decks.json`, which are created when
-missing. `scripts/import-training-court.ts` does the same from the command line with the service role key.
+opponent deck, and are filed under decks made from the export's own labels (`tcDeckPlan` in
+`src/lib/training-court.ts`): one deck per Limitless archetype, one version per Training Court decklist, created
+when missing. Sam's own export keeps his hand-made deck names from `src/lib/training-court-decks.json`.
+`scripts/import-training-court.ts` imports Sam's export from the command line with the service role key.
+
+### Game plans
+
+Loss tags such as "Slow start" and "Line KO'd early" need to know each deck's main attackers and the Basics
+behind them. `src/lib/parser/plan.ts` works these out for any deck: hand-tuned overrides for the most played
+decks, else the Pokémon that took most of the deck's prizes in its saved games, else the Pokémon the archetype is
+named after. The lines behind the attackers come from the card data (`src/lib/parser/evolves-from.json`,
+refreshed weekly with the rest of the card data).

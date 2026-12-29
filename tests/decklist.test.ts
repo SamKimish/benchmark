@@ -91,10 +91,10 @@ describe('Hammer decks', () => {
   it('are named and drawn as the hammer version', async () => {
     const { prettyArch } = await import('@/lib/format')
     const { deckSprites, matchArchetypes } = await import('@/lib/archetypes')
-    expect(prettyArch('dragapult,crushing-hammer')).toBe('Hammer Pult')
+    expect(prettyArch('dragapult,crushing-hammer')).toBe('Dragapult + Hammers')
     expect(prettyArch('dragapult')).toBe('Dragapult')
     expect(deckSprites('dragapult,crushing-hammer')).toEqual(['dragapult', 'crushing-hammer'])
-    expect(matchArchetypes(['Dreepy', 'Drakloak', 'Dragapult ex'], 6, true)[0].name).toBe('Hammer Pult')
+    expect(matchArchetypes(['Dreepy', 'Drakloak', 'Dragapult ex'], 6, true)[0].name).toBe('Dragapult + Hammers')
   })
 })
 

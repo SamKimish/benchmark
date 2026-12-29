@@ -1,0 +1,185 @@
+Setup
+BenchHero chose tails for the opening coin flip.
+BenchHero won the coin toss.
+BenchHero decided to go second.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Fighting Gong, Basic Fighting Energy, Ultra Ball, Mega Lucario ex, Team Rocket's Watchtower, Riolu, Switch
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero played Riolu to the Active Spot.
+BenchRival played Chikorita to the Active Spot.
+BenchRival played Chikorita to the Bench.
+
+[playerName]'s Turn
+BenchRival drew a card.
+BenchRival attached Basic Grass Energy to Chikorita in the Active Spot.
+BenchRival ended their turn.
+
+[playerName]'s Turn
+BenchHero drew Fighting Gong.
+BenchHero played Fighting Gong.
+- BenchHero drew Lunatone.
+- BenchHero shuffled their deck.
+BenchHero played Lunatone to the Bench.
+BenchHero played Fighting Gong.
+- BenchHero drew Solrock.
+- BenchHero shuffled their deck.
+BenchHero played Solrock to the Bench.
+BenchHero's Lunatone used Lunar Cycle.
+- BenchHero discarded Basic Fighting Energy.
+- BenchHero drew 3 cards.
+   • Poké Pad, Riolu, Lillie's Determination
+BenchHero played Riolu to the Bench.
+BenchHero played Poké Pad.
+- BenchHero drew Makuhita.
+- BenchHero shuffled their deck.
+BenchHero played Makuhita to the Bench.
+BenchHero played Switch.
+- BenchHero's Solrock was switched with BenchHero's Riolu to become the Active Pokémon.
+BenchHero's Solrock is now in the Active Spot.
+BenchHero played Team Rocket's Watchtower to the Stadium spot.
+BenchHero played Lillie's Determination.
+- BenchHero shuffled 2 cards into their deck.
+   • Ultra Ball, Mega Lucario ex
+- BenchHero drew 8 cards.
+   • Night Stretcher, Lillie's Determination, Lillie's Determination, Makuhita, Professor's Research, Mega Lucario ex, Hariyama, Fighting Gong
+BenchHero played Fighting Gong.
+- BenchHero drew Basic Fighting Energy.
+- BenchHero shuffled their deck.
+BenchHero attached Basic Fighting Energy to Solrock in the Active Spot.
+BenchHero played Makuhita to the Bench.
+BenchHero's Solrock used Cosmic Beam on BenchRival’s Chikorita for 70 damage.
+BenchRival's Chikorita was Knocked Out!
+Basic Grass Energy was discarded from BenchRival's Chikorita.
+BenchHero took a Prize card.
+Air Balloon was added to BenchHero's hand.
+BenchRival's Chikorita is now in the Active Spot.
+
+[playerName]'s Turn
+BenchRival drew a card.
+BenchRival played Buddy-Buddy Poffin.
+- BenchRival drew 2 cards and played them to the Bench.
+   • Pineco, Chikorita
+- BenchRival shuffled their deck.
+BenchRival played Forest of Vitality to the Stadium spot.
+- BenchHero discarded Team Rocket's Watchtower.
+BenchRival played Poké Pad.
+- BenchRival drew Meganium.
+- BenchRival shuffled their deck.
+BenchRival played Super Rod.
+- BenchRival shuffled 2 cards into their deck.
+   • Basic Grass Energy, Chikorita
+BenchRival evolved Chikorita to Bayleef on the Bench.
+BenchRival evolved Bayleef to Meganium on the Bench.
+BenchRival played Lillie's Determination.
+- BenchRival drew 8 cards.
+BenchRival evolved Pineco to Forretress ex on the Bench.
+BenchRival played Ultra Ball.
+- BenchRival discarded 2 cards.
+   • Pineco, Buddy-Buddy Poffin
+- BenchRival drew Bayleef.
+- BenchRival shuffled their deck.
+BenchRival evolved Chikorita to Bayleef in the Active Spot.
+BenchRival attached Basic Grass Energy to Bayleef in the Active Spot.
+BenchRival retreated Bayleef to the Bench.
+- Basic Grass Energy was discarded from BenchRival's Bayleef.
+BenchRival's Meganium is now in the Active Spot.
+BenchRival's Forretress ex used Exploding Energy.
+- BenchRival attached Basic Grass Energy to Bayleef on the Bench.
+- BenchRival attached Basic Grass Energy to Meganium in the Active Spot.
+- BenchRival attached Basic Grass Energy to Meganium in the Active Spot.
+- BenchRival shuffled their deck.
+BenchRival's Forretress ex was Knocked Out!
+Pineco was discarded from BenchRival's Forretress ex.
+BenchHero took 2 Prize cards.
+Professor's Research was added to BenchHero's hand.
+Premium Power Pro was added to BenchHero's hand.
+BenchRival's Meganium used Solar Beam on BenchHero’s Solrock for 280 damage. BenchHero's Solrock took 140 more damage because of Grass Weakness.
+- Damage breakdown:
+   • Base damage: 140 damage
+   • Weakness to Grass: 140 damage
+   • Total damage: 280 damage
+
+BenchHero's Solrock was Knocked Out!
+Basic Fighting Energy was discarded from BenchHero's Solrock.
+BenchRival took a Prize card.
+A card was added to BenchRival's hand.
+BenchHero's Riolu is now in the Active Spot.
+
+[playerName]'s Turn
+BenchHero drew Reversal Energy.
+BenchHero evolved Riolu to Mega Lucario ex in the Active Spot.
+BenchHero played Premium Power Pro.
+BenchHero played Night Stretcher.
+- BenchHero moved BenchHero's Solrock to their hand.
+BenchHero played Solrock to the Bench.
+BenchHero attached Air Balloon to Solrock on the Bench.
+BenchHero played Lillie's Determination.
+- BenchHero shuffled 5 cards into their deck.
+   • Lillie's Determination, Professor's Research, Hariyama, Professor's Research, Reversal Energy
+- BenchHero drew 6 cards.
+   • Hariyama, Reversal Energy, Premium Power Pro, Mega Lucario ex, Poké Pad, Night Stretcher
+BenchHero played Night Stretcher.
+- BenchHero moved BenchHero's Basic Fighting Energy to their hand.
+BenchHero's Lunatone used Lunar Cycle.
+- BenchHero discarded Basic Fighting Energy.
+- BenchHero drew 3 cards.
+   • Basic Fighting Energy, Premium Power Pro, Makuhita
+BenchHero attached Basic Fighting Energy to Mega Lucario ex in the Active Spot.
+BenchHero's Mega Lucario ex used Aura Jab on BenchRival’s Meganium for 160 damage.
+- Damage breakdown:
+   • Base damage: 130 damage
+   • (Item) Premium Power Pro: 30 damage
+   • Total damage: 160 damage
+
+- BenchHero attached Basic Fighting Energy to Solrock on the Bench.
+- BenchHero attached Basic Fighting Energy to Riolu on the Bench.
+BenchRival's Meganium was Knocked Out!
+- 4 cards were discarded from BenchRival's Meganium.
+   • Basic Grass Energy, Basic Grass Energy, Bayleef, Chikorita
+BenchHero took a Prize card.
+Lunatone was added to BenchHero's hand.
+BenchRival's Bayleef is now in the Active Spot.
+
+[playerName]'s Turn
+BenchRival drew a card.
+BenchRival attached Basic Grass Energy to Bayleef in the Active Spot.
+BenchRival played Ultra Ball.
+- BenchRival discarded 2 cards.
+   • Forest of Vitality, Forest of Vitality
+- BenchRival drew Fezandipiti ex.
+- BenchRival shuffled their deck.
+BenchRival played Fezandipiti ex to the Bench.
+BenchRival's Fezandipiti ex used Flip the Script.
+- BenchRival drew 3 cards.
+BenchRival's Bayleef used Leaf Step on BenchHero’s Mega Lucario ex for 60 damage.
+
+[playerName]'s Turn
+BenchHero drew Iono.
+BenchHero evolved Riolu to Mega Lucario ex on the Bench.
+BenchHero evolved Makuhita to Hariyama on the Bench.
+BenchHero's Hariyama used Heave-Ho Catcher.
+- BenchRival's Fezandipiti ex was switched with BenchRival's Bayleef to become the Active Pokémon.
+BenchRival's Fezandipiti ex is now in the Active Spot.
+BenchHero played Iono.
+- BenchHero shuffled their hand.
+- BenchHero put 6 cards on the bottom of their deck.
+   • Reversal Energy, Premium Power Pro, Premium Power Pro, Makuhita, Poké Pad, Lunatone
+- BenchRival shuffled their hand.
+- BenchHero put 4 cards on the bottom of their deck.
+- BenchHero drew 2 cards.
+   • Reversal Energy, Air Balloon
+- BenchHero drew 5 cards.
+BenchHero's Mega Lucario ex used Aura Jab on BenchRival’s Fezandipiti ex for 260 damage. BenchRival's Fezandipiti ex took 130 more damage because of Fighting Weakness.
+- Damage breakdown:
+   • Base damage: 130 damage
+   • Weakness to Fighting: 130 damage
+   • Total damage: 260 damage
+
+BenchRival's Fezandipiti ex was Knocked Out!
+BenchHero took 2 Prize cards.
+Hariyama was added to BenchHero's hand.
+Switch was added to BenchHero's hand.
+All Prize cards taken. BenchHero wins.
+

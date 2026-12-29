@@ -4,6 +4,8 @@ import { requireUser } from '@/lib/supabase/server'
 import { dayKey, dayParts, pct, prettyArch } from '@/lib/format'
 import Sprites from '@/components/Sprites'
 import QuickPaste from '@/components/QuickPaste'
+import Headline from '@/components/Headline'
+import { CopyLogSteps } from '@/components/CopyLogHelp'
 import { MatchEditor } from '@/components/MatchEditor'
 import Reanalyse from '@/components/Reanalyse'
 import Stat from '@/components/Stat'
@@ -138,9 +140,20 @@ export default async function MatchLog({ searchParams }: { searchParams: Promise
       </form>
 
       {!rows.length ? (
-        <p className="panel">No games yet. Copy a game log in TCG Live and press <strong>Paste game</strong>, or <Link href="/upload">upload log files</Link>.</p>
+        q.deck ? <p className="panel">No games with this deck yet.</p> : (
+          <section className="panel first-run">
+            <h2 className="first-run-title">Paste your first game</h2>
+            <p className="muted">Benchmark reads a TCG Live game log and shows you why you won or lost: the turn your attacker came online, every knockout, and what went wrong. No deck to set up first.</p>
+            <CopyLogSteps />
+            <div className="row first-run-actions">
+              <Link href="/sample" className="button secondary">See a sample game first</Link>
+              <span className="muted small">Got old logs saved as files? <Link href="/upload">Upload them</Link>.</span>
+            </div>
+          </section>
+        )
       ) : (
         <>
+          <Headline games={rows} book={book} />
           <div className="tiles">
             <Stat label="Games" value={String(rows.length)} sub={`${wins(done)} W · ${done.length - wins(done)} L`} />
             <Stat label="Win rate" w={wins(done)} n={done.length} />

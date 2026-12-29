@@ -1,0 +1,272 @@
+Setup
+BenchHero chose tails for the opening coin flip.
+BenchHero won the coin toss.
+BenchHero decided to go first.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Night Stretcher, Crispin, Night Stretcher, Basic Water Energy, Basic Fire Energy, Basic Water Energy, Basic Grass Energy
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero took a mulligan.
+- Cards revealed from Mulligan 1
+   • Night Stretcher, Crispin, Night Stretcher, Basic Water Energy, Basic Fire Energy, Basic Water Energy, Basic Grass Energy
+BenchRival drew 1 more card because BenchHero took at least 1 mulligan.
+- BenchRival drew a card.
+BenchHero played Hoothoot to the Active Spot.
+BenchRival played Yveltal to the Active Spot.
+
+Turn # 1 - BenchHero's Turn
+BenchHero drew Basic Lightning Energy.
+BenchHero played Nest Ball.
+- BenchHero drew Fan Rotom and played it to the Bench.
+- BenchHero shuffled their deck.
+BenchHero's Fan Rotom used Fan Call.
+- BenchHero drew 3 cards.
+   • Hoothoot, Pidgey, Noctowl
+- BenchHero shuffled their deck.
+BenchHero played Hoothoot to the Bench.
+BenchHero played Pidgey to the Bench.
+BenchHero attached Jet Energy to Fan Rotom on the Bench.
+Jet Energy was activated.
+- BenchHero's Fan Rotom was switched with BenchHero's Hoothoot to become the Active Pokémon.
+BenchHero's Fan Rotom is now in the Active Spot.
+BenchHero ended their turn.
+
+Turn # 2 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival played N's Zorua to the Bench.
+BenchRival played N's Reshiram to the Bench.
+BenchRival played Pecharunt ex to the Bench.
+BenchRival played Iono.
+- BenchRival shuffled their hand.
+- BenchRival put 4 cards on the bottom of their deck.
+- BenchHero shuffled their hand.
+- BenchRival moved BenchRival's 6 cards to their deck.
+   • Sparkling Crystal, Basic Fire Energy, Boss's Orders, Noctowl, Briar, Basic Lightning Energy
+- BenchRival drew 6 cards.
+- BenchRival drew 6 cards.
+   • Counter Catcher, Flareon ex, Pidgeot ex, Glass Trumpet, Energy Switch, Fan Rotom
+BenchRival attached Basic Darkness Energy to Yveltal in the Active Spot.
+BenchRival played Nest Ball.
+- BenchRival drew Munkidori and played it to the Bench.
+- BenchRival shuffled their deck.
+BenchRival played Buddy-Buddy Poffin.
+- BenchRival shuffled their deck.
+BenchRival's Yveltal used Clutch on BenchHero’s Fan Rotom for 20 damage.
+
+Turn # 3 - BenchHero's Turn
+BenchHero drew Noctowl.
+BenchHero ended their turn.
+
+Turn # 4 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival's Yveltal used Clutch on BenchHero’s Fan Rotom for 20 damage.
+
+Turn # 5 - BenchHero's Turn
+BenchHero drew Noctowl.
+BenchHero ended their turn.
+
+Turn # 6 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival attached Basic Darkness Energy to Munkidori on the Bench.
+BenchRival's Yveltal used Clutch on BenchHero’s Fan Rotom for 20 damage.
+
+Turn # 7 - BenchHero's Turn
+BenchHero drew Nest Ball.
+BenchHero played Nest Ball.
+- BenchHero drew Eevee ex and played it to the Bench.
+- BenchHero shuffled their deck.
+BenchHero evolved Hoothoot to Noctowl on the Bench.
+BenchHero's Noctowl used Jewel Seeker.
+- BenchHero drew 2 cards.
+   • Rare Candy, Sparkling Crystal
+- BenchHero shuffled their deck.
+BenchHero played Rare Candy.
+- BenchHero evolved Pidgey to Pidgeot ex on the Bench.
+BenchHero evolved Hoothoot to Noctowl on the Bench.
+BenchHero's Noctowl used Jewel Seeker.
+- BenchHero drew 2 cards.
+   • Boss's Orders, Area Zero Underdepths
+- BenchHero shuffled their deck.
+BenchHero played Area Zero Underdepths to the Stadium spot.
+BenchHero played Boss's Orders.
+- BenchRival's N's Zorua was switched with BenchRival's Yveltal to become the Active Pokémon.
+BenchRival's N's Zorua is now in the Active Spot.
+BenchHero's Pidgeot ex used Quick Search.
+- BenchHero drew Buddy-Buddy Poffin.
+- BenchHero shuffled their deck.
+BenchHero played Buddy-Buddy Poffin.
+- BenchHero drew 2 cards and played them to the Bench.
+   • Hoothoot, Hoothoot
+- BenchHero shuffled their deck.
+BenchHero's Fan Rotom used Assault Landing on BenchRival’s N's Zorua for 70 damage.
+- Damage breakdown:
+   • Base damage: 70 damage
+   • Damage: 70 damage
+   • Total damage: 70 damage
+
+BenchRival's N's Zorua was Knocked Out!
+BenchHero took a Prize card.
+Terapagos ex was added to BenchHero's hand.
+BenchRival's Yveltal is now in the Active Spot.
+
+Turn # 8 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Fezandipiti ex to the Bench.
+BenchRival's Fezandipiti ex used Flip the Script.
+- BenchRival drew 3 cards.
+BenchRival played Buddy-Buddy Poffin.
+- BenchRival drew N's Zorua and played it to the Bench.
+- BenchRival shuffled their deck.
+BenchRival played Iono.
+- BenchRival shuffled their hand.
+- BenchRival put 5 cards on the bottom of their deck.
+- BenchHero shuffled their hand.
+- BenchRival moved BenchRival's 7 cards to their deck.
+   • Counter Catcher, Terapagos ex, Energy Switch, Fan Rotom, Flareon ex, Sparkling Crystal, Glass Trumpet
+- BenchRival drew 6 cards.
+- BenchRival drew 5 cards.
+   • Bloodmoon Ursaluna ex, Ultra Ball, Tera Orb, Basic Grass Energy, Cyrano
+BenchRival played Team Rocket's Watchtower to the Stadium spot.
+- BenchHero discarded Area Zero Underdepths.
+BenchRival played a card.
+- BenchHero discarded Noctowl.
+- Hoothoot was discarded from BenchHero's Noctowl.
+BenchRival attached Basic Darkness Energy to N's Zorua on the Bench.
+BenchRival's Yveltal used Clutch on BenchHero’s Fan Rotom for 20 damage.
+BenchHero's Fan Rotom was Knocked Out!
+Jet Energy was discarded from BenchHero's Fan Rotom.
+BenchRival took a Prize card.
+A card was added to BenchRival's hand.
+BenchHero's Noctowl is now in the Active Spot.
+
+Turn # 9 - BenchHero's Turn
+BenchHero drew Basic Lightning Energy.
+BenchHero played Cyrano.
+- BenchHero drew 3 cards.
+   • Fezandipiti ex, Flareon ex, Latias ex
+- BenchHero shuffled their deck.
+BenchHero played Fezandipiti ex to the Bench.
+BenchHero's Fezandipiti ex used Flip the Script.
+- BenchHero drew 3 cards.
+   • Buddy-Buddy Poffin, Leafeon ex, Crispin
+BenchHero played Tera Orb.
+- BenchHero drew Wellspring Mask Ogerpon ex.
+- BenchHero shuffled their deck.
+BenchHero attached Basic Grass Energy to Eevee ex on the Bench.
+BenchHero ended their turn.
+
+Turn # 10 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival evolved N's Zorua to N's Zoroark ex on the Bench.
+BenchRival attached Basic Darkness Energy to N's Zoroark ex on the Bench.
+BenchRival played Lillie's Determination.
+- BenchRival shuffled 3 cards into their deck.
+- BenchRival drew 6 cards.
+BenchRival's N's Zoroark ex used Trade.
+- BenchRival discarded Buddy-Buddy Poffin.
+- BenchRival drew 2 cards.
+BenchRival's Yveltal used Clutch on BenchHero’s Noctowl for 20 damage.
+
+Turn # 11 - BenchHero's Turn
+BenchHero drew Glass Trumpet.
+BenchHero played Crispin.
+- BenchHero drew Basic Fire Energy.
+- BenchHero attached Basic Water Energy to Noctowl in the Active Spot.
+- BenchHero shuffled their deck.
+BenchHero attached Basic Lightning Energy to Noctowl in the Active Spot.
+BenchHero's Noctowl used Speed Wing on BenchRival’s Yveltal for 60 damage.
+
+Turn # 12 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival's Munkidori used Adrena-Brain.
+- BenchRival moved 3 damage counters from BenchRival's Yveltal to BenchRival's Fezandipiti ex.
+BenchRival's N's Zoroark ex used Trade.
+- BenchRival discarded Technical Machine: Evolution.
+- BenchRival drew 2 cards.
+BenchRival attached Hero's Cape to N's Zoroark ex on the Bench.
+BenchRival played Janine's Secret Art.
+- BenchRival attached Basic Darkness Energy to Yveltal in the Active Spot.
+- BenchRival shuffled their deck.
+- BenchRival's Yveltal is now Poisoned.
+BenchRival's Yveltal used Clutch on BenchHero’s Noctowl for 20 damage.
+
+Pokémon Checkup
+1 damage counter was placed on BenchRival's Yveltal for the Special Condition Poisoned.
+
+Turn # 13 - BenchHero's Turn
+BenchHero drew Basic Water Energy.
+BenchHero attached Basic Water Energy to Eevee ex on the Bench.
+BenchHero's Noctowl used Speed Wing on BenchRival’s Yveltal for 60 damage.
+
+Pokémon Checkup
+1 damage counter was placed on BenchRival's Yveltal for the Special Condition Poisoned.
+BenchRival's Yveltal was Knocked Out!
+- 2 cards were discarded from BenchRival's Yveltal.
+   • Basic Darkness Energy, Basic Darkness Energy
+BenchHero took a Prize card.
+Eevee was added to BenchHero's hand.
+BenchRival's N's Zoroark ex is now in the Active Spot.
+
+Turn # 14 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Nest Ball.
+- BenchRival drew Mega Absol ex and played it to the Bench.
+- BenchRival shuffled their deck.
+BenchRival's N's Zoroark ex used Trade.
+- BenchRival discarded Budew.
+- BenchRival drew 2 cards.
+BenchRival played Counter Catcher.
+- BenchHero's Fezandipiti ex was switched with BenchHero's Noctowl to become the Active Pokémon.
+BenchHero's Fezandipiti ex is now in the Active Spot.
+BenchRival's N's Zoroark ex used Night Joker on BenchHero’s Fezandipiti ex for 170 damage.
+- BenchRival chose Virtuous Flame
+
+Turn # 15 - BenchHero's Turn
+BenchHero drew Gravity Mountain.
+BenchHero played Gravity Mountain to the Stadium spot.
+- BenchRival discarded Team Rocket's Watchtower.
+BenchHero evolved Eevee ex to Leafeon ex on the Bench.
+BenchHero's Pidgeot ex used Quick Search.
+- BenchHero drew Noctowl.
+- BenchHero shuffled their deck.
+BenchHero evolved Hoothoot to Noctowl on the Bench.
+BenchHero's Noctowl used Jewel Seeker.
+- BenchHero drew 2 cards.
+   • Sparkling Crystal, Area Zero Underdepths
+- BenchHero shuffled their deck.
+BenchHero attached Basic Fire Energy to Fezandipiti ex in the Active Spot.
+BenchHero retreated Fezandipiti ex to the Bench.
+- Basic Fire Energy was discarded from BenchHero's Fezandipiti ex.
+BenchHero's Leafeon ex is now in the Active Spot.
+BenchHero attached Sparkling Crystal to Leafeon ex in the Active Spot.
+BenchHero's Leafeon ex used Moss Agate on BenchRival’s N's Zoroark ex for 460 damage. BenchRival's N's Zoroark ex took 230 more damage because of Grass Weakness.
+- Damage breakdown:
+   • Base damage: 230 damage
+   • Weakness to Grass: 230 damage
+   • Total damage: 460 damage
+
+- BenchHero's Noctowl healed 100 damage.
+- BenchHero's Fezandipiti ex healed 100 damage.
+BenchRival's N's Zoroark ex was Knocked Out!
+- 4 cards were discarded from BenchRival's N's Zoroark ex.
+   • Basic Darkness Energy, Basic Darkness Energy, N's Zorua, Hero's Cape
+BenchHero took 2 Prize cards.
+Hilda was added to BenchHero's hand.
+Noctowl was added to BenchHero's hand.
+BenchRival's Mega Absol ex is now in the Active Spot.
+
+Turn # 16 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival played N's Zorua to the Bench.
+BenchRival played Lillie's Determination.
+- BenchRival shuffled 6 cards into their deck.
+- BenchRival drew 6 cards.
+BenchRival played Pal Pad.
+- BenchRival shuffled 2 cards into their deck.
+   • Iono, Janine's Secret Art
+BenchRival's Fezandipiti ex used Flip the Script.
+- BenchRival drew 3 cards.
+BenchRival attached Basic Darkness Energy to Mega Absol ex in the Active Spot.
+Opponent conceded. BenchHero wins.
+

@@ -1,0 +1,227 @@
+Setup
+BenchRival chose tails for the opening coin flip.
+BenchHero won the coin toss.
+BenchHero decided to go first.
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Pidgey, Pidgeot ex, Jet Energy, Basic Lightning Energy, Boss's Orders, Jet Energy, Latias ex
+BenchRival played Togepi to the Active Spot.
+BenchRival played Applin to the Bench.
+BenchRival played Grookey to the Bench.
+BenchHero played Pidgey to the Active Spot.
+
+Turn # 1 - BenchHero's Turn
+BenchHero drew Area Zero Underdepths.
+BenchHero played Latias ex to the Bench.
+BenchHero retreated Pidgey to the Bench.
+BenchHero's Latias ex is now in the Active Spot.
+BenchHero ended their turn.
+
+Turn # 2 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Secret Box.
+- BenchRival discarded 3 cards.
+   • Iono, Vitality Band, Brave Bangle
+- BenchRival drew 4 cards.
+   • Buddy-Buddy Poffin, Technical Machine: Evolution, Lillie's Determination, Festival Grounds
+- BenchRival shuffled their deck.
+BenchRival played Festival Grounds to the Stadium spot.
+BenchRival attached Technical Machine: Evolution to Togepi in the Active Spot.
+BenchRival played Buddy-Buddy Poffin.
+- BenchRival drew 2 cards and played them to the Bench.
+   • Grookey, Goldeen
+- BenchRival shuffled their deck.
+BenchRival played Lillie's Determination.
+- BenchRival shuffled a card into their deck.
+- BenchRival drew 8 cards.
+BenchRival attached Basic Grass Energy to Togepi in the Active Spot.
+BenchRival's Togepi used Evolution.
+- BenchRival evolved Goldeen to Seaking on the Bench.
+- BenchRival evolved Grookey to Thwackey on the Bench.
+- BenchRival shuffled their deck.
+Technical Machine: Evolution was activated.
+- Technical Machine: Evolution was discarded from BenchRival's Togepi.
+
+Turn # 3 - BenchHero's Turn
+BenchHero drew Basic Grass Energy.
+BenchHero played Boss's Orders.
+- BenchRival's Thwackey was switched with BenchRival's Togepi to become the Active Pokémon.
+BenchRival's Thwackey is now in the Active Spot.
+BenchHero attached Jet Energy to Pidgey on the Bench.
+Jet Energy was activated.
+- BenchHero's Pidgey was switched with BenchHero's Latias ex to become the Active Pokémon.
+BenchHero's Pidgey is now in the Active Spot.
+BenchHero played Area Zero Underdepths to the Stadium spot.
+- BenchRival discarded Festival Grounds.
+BenchHero's Pidgey used Call for Family.
+- BenchHero drew 2 cards and played them to the Bench.
+   • Eevee ex, Hoothoot
+- BenchHero shuffled their deck.
+
+Turn # 4 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Switch.
+- BenchRival's Applin was switched with BenchRival's Thwackey to become the Active Pokémon.
+BenchRival's Applin is now in the Active Spot.
+BenchRival evolved Applin to Dipplin in the Active Spot.
+BenchRival attached Basic Grass Energy to Dipplin in the Active Spot.
+BenchRival's Thwackey used Boom Boom Groove.
+- BenchRival drew a card.
+- BenchRival shuffled their deck.
+BenchRival played Buddy-Buddy Poffin.
+- BenchRival drew Applin and played it to the Bench.
+- BenchRival shuffled their deck.
+BenchRival played Arven.
+- BenchRival drew 2 cards.
+   • Switch, Brave Bangle
+- BenchRival shuffled their deck.
+BenchRival's Dipplin used Do the Wave on BenchHero’s Pidgey for 100 damage.
+- Damage breakdown:
+   • 5 Benched Pokémon: 100 damage
+
+BenchHero's Pidgey was Knocked Out!
+Jet Energy was discarded from BenchHero's Pidgey.
+BenchRival took a Prize card.
+A card was added to BenchRival's hand.
+BenchHero's Eevee ex is now in the Active Spot.
+
+Turn # 5 - BenchHero's Turn
+BenchHero drew Nest Ball.
+BenchHero played Nest Ball.
+- BenchHero drew Fezandipiti ex and played it to the Bench.
+- BenchHero shuffled their deck.
+BenchHero's Fezandipiti ex used Flip the Script.
+- BenchHero drew 3 cards.
+   • Ultra Ball, Night Stretcher, Nest Ball
+BenchHero played Nest Ball.
+- BenchHero drew Eevee and played it to the Bench.
+- BenchHero shuffled their deck.
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Basic Grass Energy, Basic Lightning Energy
+- BenchHero drew Noctowl.
+- BenchHero shuffled their deck.
+BenchHero evolved Hoothoot to Noctowl on the Bench.
+BenchHero's Noctowl used Jewel Seeker.
+- BenchHero drew 2 cards.
+   • Sparkling Crystal, Rare Candy
+- BenchHero shuffled their deck.
+BenchHero played Night Stretcher.
+- BenchHero moved BenchHero's Pidgey to their hand.
+BenchHero played Pidgey to the Bench.
+BenchHero retreated Eevee ex to the Bench.
+BenchHero's Noctowl is now in the Active Spot.
+BenchHero ended their turn.
+
+Turn # 6 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival evolved Applin to Dipplin on the Bench.
+BenchRival played Rare Candy.
+- BenchRival evolved Togepi to Togekiss on the Bench.
+BenchRival attached Brave Bangle to Dipplin on the Bench.
+BenchRival's Thwackey used Boom Boom Groove.
+- BenchRival drew a card.
+- BenchRival shuffled their deck.
+BenchRival played Festival Grounds to the Stadium spot.
+- BenchHero discarded Area Zero Underdepths.
+BenchRival played Boss's Orders.
+- BenchHero's Eevee ex was switched with BenchHero's Noctowl to become the Active Pokémon.
+BenchHero's Eevee ex is now in the Active Spot.
+BenchRival's Dipplin used Do the Wave on BenchHero’s Eevee ex for 100 damage.
+- Damage breakdown:
+   • 5 Benched Pokémon: 100 damage
+
+BenchRival's Dipplin used Festival Lead.
+- Damage breakdown:
+   • 5 Benched Pokémon: 100 damage
+
+- BenchRival's Dipplin used Do the Wave on BenchHero’s Eevee ex for 100 damage.
+- BenchRival chose Do the Wave
+BenchHero's Eevee ex was Knocked Out!
+BenchRival's Togekiss used Wonder Kiss.
+- BenchRival flipped a coin and it landed on heads.
+BenchRival took 3 Prize cards.
+A card was added to BenchRival's hand.
+A card was added to BenchRival's hand.
+A card was added to BenchRival's hand.
+BenchHero's Eevee is now in the Active Spot.
+
+Turn # 7 - BenchHero's Turn
+BenchHero drew Crispin.
+BenchHero played Rare Candy.
+- BenchHero evolved Pidgey to Pidgeot ex on the Bench.
+BenchHero's Fezandipiti ex used Flip the Script.
+- BenchHero drew 3 cards.
+   • Ultra Ball, Ultra Ball, Hoothoot
+BenchHero played Hoothoot to the Bench.
+BenchHero's Pidgeot ex used Quick Search.
+- BenchHero drew Area Zero Underdepths.
+- BenchHero shuffled their deck.
+BenchHero played Area Zero Underdepths to the Stadium spot.
+- BenchRival discarded Festival Grounds.
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Ultra Ball, Jet Energy
+- BenchHero drew Flareon ex.
+- BenchHero shuffled their deck.
+BenchHero evolved Eevee to Flareon ex in the Active Spot.
+BenchHero attached Sparkling Crystal to Flareon ex in the Active Spot.
+BenchHero played Crispin.
+- BenchHero drew Basic Water Energy.
+- BenchHero attached Basic Fire Energy to Flareon ex in the Active Spot.
+- BenchHero shuffled their deck.
+BenchHero attached Basic Water Energy to Flareon ex in the Active Spot.
+BenchHero's Flareon ex used Burning Charge on BenchRival’s Dipplin for 260 damage. BenchRival's Dipplin took 130 more damage because of Fire Weakness.
+- Damage breakdown:
+   • Base damage: 130 damage
+   • Weakness to Fire: 130 damage
+   • Total damage: 260 damage
+
+- BenchHero shuffled their deck.
+BenchRival's Dipplin was Knocked Out!
+- 2 cards were discarded from BenchRival's Dipplin.
+   • Basic Grass Energy, Applin
+BenchHero took a Prize card.
+Buddy-Buddy Poffin was added to BenchHero's hand.
+BenchRival's Dipplin is now in the Active Spot.
+
+Turn # 8 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival evolved Grookey to Thwackey on the Bench.
+BenchRival attached Basic Grass Energy to Dipplin in the Active Spot.
+BenchRival's Thwackey used Boom Boom Groove.
+- BenchRival drew a card.
+- BenchRival shuffled their deck.
+BenchRival played Festival Grounds to the Stadium spot.
+- BenchHero discarded Area Zero Underdepths.
+BenchRival played Night Stretcher.
+- BenchRival moved BenchRival's Applin to their hand.
+BenchRival played Applin to the Bench.
+BenchRival's Thwackey used Boom Boom Groove.
+- BenchRival drew a card.
+- BenchRival shuffled their deck.
+BenchRival played Boss's Orders.
+- BenchHero's Latias ex was switched with BenchHero's Flareon ex to become the Active Pokémon.
+BenchHero's Latias ex is now in the Active Spot.
+BenchRival's Dipplin used Do the Wave on BenchHero’s Latias ex for 130 damage.
+- Damage breakdown:
+   • (Pokémon Tool) Brave Bangle: 30 damage
+   • 5 Benched Pokémon: 100 damage
+
+BenchRival's Dipplin used Festival Lead.
+- Damage breakdown:
+   • (Pokémon Tool) Brave Bangle: 30 damage
+   • 5 Benched Pokémon: 100 damage
+
+- BenchRival's Dipplin used Do the Wave on BenchHero’s Latias ex for 130 damage.
+- BenchRival chose Do the Wave
+BenchHero's Latias ex was Knocked Out!
+BenchRival took 2 Prize cards.
+A card was added to BenchRival's hand.
+A card was added to BenchRival's hand.
+Opponent took all of their Prize cards. BenchRival wins.
+BenchRival's Togekiss used Wonder Kiss.
+- BenchRival flipped a coin and it landed on tails.
+

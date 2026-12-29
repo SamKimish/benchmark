@@ -1,0 +1,79 @@
+Setup
+BenchRival chose heads for the opening coin flip.
+BenchRival won the coin toss.
+BenchRival decided to go first.
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Ultra Ball, Basic Darkness Energy, Deino, Deino, Deino, Basic Grass Energy, Rare Candy
+BenchRival played Gimmighoul to the Active Spot.
+BenchHero played Deino to the Active Spot.
+
+Turn # 1 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Genesect ex to the Bench.
+BenchRival's Genesect ex used Metallic Signal.
+- BenchRival drew 2 cards.
+   • Gholdengo ex, Gholdengo ex
+- BenchRival shuffled their deck.
+BenchRival played Nest Ball.
+- BenchRival drew Gimmighoul and played it to the Bench.
+- BenchRival shuffled their deck.
+BenchRival ended their turn.
+
+Turn # 2 - BenchHero's Turn
+BenchHero drew Neo Upper Energy.
+BenchHero attached Basic Darkness Energy to Deino in the Active Spot.
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Deino, Deino
+- BenchHero drew Teal Mask Ogerpon ex.
+- BenchHero shuffled their deck.
+BenchHero played Teal Mask Ogerpon ex to the Bench.
+BenchHero's Teal Mask Ogerpon ex used Teal Dance.
+- BenchHero attached Basic Grass Energy to Teal Mask Ogerpon ex on the Bench.
+- BenchHero drew Ultra Ball.
+BenchHero ended their turn.
+
+Turn # 3 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival's Genesect ex used Metallic Signal.
+- BenchRival drew 2 cards.
+   • Gholdengo ex, Gholdengo ex
+- BenchRival shuffled their deck.
+BenchRival played Buddy-Buddy Poffin.
+- BenchRival drew 2 cards and played them to the Bench.
+   • Toedscool, Gimmighoul
+- BenchRival shuffled their deck.
+BenchRival evolved Gimmighoul to Gholdengo ex in the Active Spot.
+BenchRival's Gholdengo ex used Coin Bonus.
+- BenchRival drew a card.
+- BenchRival drew a card.
+BenchRival evolved Gimmighoul to Gholdengo ex on the Bench.
+BenchRival played Energy Search Pro.
+- BenchRival drew 5 cards.
+   • Basic Metal Energy, Basic Grass Energy, Basic Lightning Energy, Basic Fire Energy, Basic Darkness Energy
+- BenchRival shuffled their deck.
+BenchRival's Gholdengo ex used Coin Bonus.
+- BenchRival drew a card.
+BenchRival attached Basic Metal Energy to Gholdengo ex in the Active Spot.
+BenchRival played Nest Ball.
+- BenchRival drew Gimmighoul and played it to the Bench.
+- BenchRival shuffled their deck.
+BenchRival's Gholdengo ex used Make It Rain on BenchHero’s Deino for 200 damage.
+- Damage breakdown:
+   • 4 selected Energy: 200 damage
+
+- BenchRival discarded 4 cards.
+   • Basic Grass Energy, Basic Fire Energy, Basic Lightning Energy, Basic Water Energy
+BenchHero's Deino was Knocked Out!
+Basic Darkness Energy was discarded from BenchHero's Deino.
+BenchRival took a Prize card.
+A card was added to BenchRival's hand.
+BenchHero's Teal Mask Ogerpon ex is now in the Active Spot.
+
+Turn # 4 - BenchHero's Turn
+BenchHero drew Teal Mask Ogerpon ex.
+You conceded. BenchRival wins.
+

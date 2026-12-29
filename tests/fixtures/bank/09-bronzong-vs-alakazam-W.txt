@@ -1,0 +1,85 @@
+Setup
+BenchRival chose tails for the opening coin flip.
+BenchHero won the coin toss.
+BenchHero decided to go first.
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Lillie's Determination, Ultra Ball, Poké Pad, Telepathic Psychic Energy, Latias ex, Poké Pad, Lillie's Determination
+BenchRival played Abra to the Active Spot.
+BenchHero played Latias ex to the Active Spot.
+
+BenchHero's Turn
+BenchHero drew Enriching Energy.
+BenchHero played Poké Pad.
+- BenchHero drew Buneary.
+- BenchHero shuffled their deck.
+BenchHero played Buneary to the Bench.
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Poké Pad, Lillie's Determination
+- BenchHero drew Mew ex.
+- BenchHero shuffled their deck.
+BenchHero played Mew ex to the Bench.
+BenchHero attached Telepathic Psychic Energy to Mew ex on the Bench.
+Telepathic Psychic Energy was activated.
+- BenchHero drew 2 cards and played them to the Bench.
+   • Bronzor, Duskull
+- BenchHero shuffled their deck.
+BenchHero ended their turn.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Ultra Ball.
+- BenchRival discarded 2 cards.
+   • Shuppet, Poltchageist
+- BenchRival drew Dhelmise.
+- BenchRival shuffled their deck.
+BenchRival played Dhelmise to the Bench.
+BenchRival played Eri.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Telepathic Psychic Energy.
+BenchHero attached Enriching Energy to Buneary on the Bench.
+Enriching Energy was activated.
+- BenchHero drew 4 cards.
+   • Ultra Ball, Lillie's Determination, Mew ex, Mega Kangaskhan ex
+BenchHero played Mega Kangaskhan ex to the Bench.
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Mew ex, Lillie's Determination
+- BenchHero drew Bronzong.
+- BenchHero shuffled their deck.
+BenchHero evolved Bronzor to Bronzong on the Bench.
+BenchHero played Lillie's Determination.
+- BenchHero shuffled Telepathic Psychic Energy into their deck.
+- BenchHero drew 8 cards.
+   • Telepathic Psychic Energy, Ultra Ball, Dusclops, Budew, Rare Candy, Mega Lopunny ex, Hilda, Hilda
+BenchHero evolved Duskull to Dusclops on the Bench.
+BenchHero evolved Buneary to Mega Lopunny ex on the Bench.
+BenchHero's Dusclops used Cursed Blast.
+- BenchHero put 5 damage counters on BenchHero's Abra.
+BenchRival's Abra was Knocked Out!
+BenchHero's Dusclops was Knocked Out!
+Duskull was discarded from BenchHero's Dusclops.
+BenchRival took a Prize card.
+A card was added to BenchRival's hand.
+BenchHero took a Prize card.
+Hilda was added to BenchHero's hand.
+BenchRival's Dhelmise is now in the Active Spot.
+BenchHero retreated Latias ex to the Bench.
+BenchHero's Mega Lopunny ex is now in the Active Spot.
+BenchHero's Mega Lopunny ex used Gale Thrust on BenchRival’s Dhelmise for 230 damage.
+- Damage breakdown:
+   • Base damage: 60 damage
+   • Damage: 170 damage
+   • Damage: 170 damage
+   • Total damage: 230 damage
+
+BenchRival's Dhelmise was Knocked Out!
+BenchHero took a Prize card.
+Meowth ex was added to BenchHero's hand.
+No Benched Pokémon for backup. BenchHero wins.
+
