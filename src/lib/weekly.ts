@@ -39,7 +39,7 @@ export interface WeekSummary {
   /** the last day of the week (inclusive) */
   end: string
   record: Record3
-  /** the same over the BASELINE_WEEKS weeks before */
+  /** the same over the stretch just before (see `baselineStart`) */
   before: Record3
   lossTags: TagRow[]
   byOpp: { opp: string | null; w: number; l: number; topTag: string | null }[]
@@ -51,10 +51,10 @@ export interface WeekSummary {
   untagged: number
 }
 
-/** How many weeks before this one the "usual" numbers come from. */
-export const BASELINE_WEEKS = 4
+/** The "usual" numbers come from at least this many days just before the period (or the period's own length, if longer). */
+export const BASELINE_DAYS = 28
 
-const addDays = (key: string, n: number) => {
+export const addDays = (key: string, n: number) => {
   const d = new Date(`${key}T12:00:00Z`)
   d.setUTCDate(d.getUTCDate() + n)
   return d.toISOString().slice(0, 10)
@@ -68,6 +68,20 @@ export function weekStart(iso: string): string {
 }
 
 export const shiftWeek = (start: string, weeks: number) => addDays(start, 7 * weeks)
+
+/** Days from one YYYY-MM-DD to another, both counted. */
+export const daysIn = (start: string, end: string) => Math.round((Date.parse(`${end}T12:00:00Z`) - Date.parse(`${start}T12:00:00Z`)) / 864e5) + 1
+
+/** Where the comparison stretch before a period starts: BASELINE_DAYS back, or the period's length if longer. */
+export const baselineStart = (start: string, end: string) => addDays(start, -Math.max(BASELINE_DAYS, daysIn(start, end)))
+
+/** The first and last day of the month a YYYY-MM-DD falls in. */
+export function monthOf(key: string): { start: string; end: string } {
+  const [y, m] = key.split('-').map(Number)
+  const last = new Date(Date.UTC(y, m, 0)).getUTCDate()
+  const mm = String(m).padStart(2, '0')
+  return { start: `${y}-${mm}-01`, end: `${y}-${mm}-${String(last).padStart(2, '0')}` }
+}
 
 const record = (xs: WeekGame[]): Record3 => ({ w: xs.filter((g) => g.result === 'W').length, l: xs.filter((g) => g.result === 'L').length })
 
@@ -102,8 +116,12 @@ function rising(losses: WeekGame[], opp: string | null, window: number, min: num
  * losses vs Gardevoir: Ability locked"). A pattern is only reported when one of its losses is in this week.
  */
 export function weekSummary(games: WeekGame[], start: string, deckName: (id: string | null | undefined) => string | null = () => null): WeekSummary {
-  const end = addDays(start, 6)
-  const from = shiftWeek(start, -BASELINE_WEEKS)
+  return periodSummary(games, start, addDays(start, 6), deckName)
+}
+
+/** The same for any stretch of days, `start` to `end` (UK days, both counted). */
+export function periodSummary(games: WeekGame[], start: string, end: string, deckName: (id: string | null | undefined) => string | null = () => null,
+  from = baselineStart(start, end)): WeekSummary {
   const inWeek = (iso: string) => { const k = dayKey(iso); return k >= start && k <= end }
   const week = games.filter((g) => inWeek(g.played_at))
   const prior = games.filter((g) => { const k = dayKey(g.played_at); return k >= from && k < start })

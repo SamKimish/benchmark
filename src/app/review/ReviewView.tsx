@@ -5,13 +5,11 @@ import Stat from '@/components/Stat'
 import TagPill from '@/components/TagPill'
 import { dayParts, pct, prettyArch } from '@/lib/format'
 import { tagInfo, type TagBook, type TagInfo } from '@/lib/tags'
-import { BASELINE_WEEKS, shiftWeek, type Pattern, type WeekSummary } from '@/lib/weekly'
+import type { Pattern, WeekSummary } from '@/lib/weekly'
+import type { Period } from '@/lib/period'
+import PeriodPicker from './PeriodPicker'
 
-
-/** '21 Dec – 27 Dec' */
-const range = (start: string, end: string) => `${dayParts(start).date} – ${dayParts(end).date}`
-
-/** "+12 pts" against the weeks before, or "new" for a reason that wasn't there. */
+/** "+12 pts" against the stretch before, or "new" for a reason that wasn't there. */
 function Change({ share, baseline }: { share: number; baseline: number | null }) {
   if (baseline === null) return <span className="muted">–</span>
   if (!baseline) return <span className="week-change up">new</span>
@@ -36,37 +34,47 @@ function PatternCard({ p, tag }: { p: Pattern; tag: TagInfo }) {
   )
 }
 
-/** The weekly summary: the week's record against the weeks before, new loss patterns, and where losses came from. */
-export default function WeekView({ s, book, isThisWeek }: { s: WeekSummary; book: TagBook; isThisWeek: boolean }) {
-  const start = s.start
+/**
+ * Where a period's losses came from: its record against the stretch before, new loss patterns, loss reasons and
+ * how usual they are, and the record by opponent deck and by your deck. Any period, all decks or one.
+ */
+export default function ReviewView({ s, period, book, decks, deck }: { s: WeekSummary; period: Period; book: TagBook; decks: string[]; deck: string }) {
   const tag = (ref: string) => tagInfo('loss', ref, book)
   const done = s.record.w + s.record.l
   const beforeN = s.before.w + s.before.l
   const changeRate = done && beforeN ? Math.round(100 * (s.record.w / done - s.before.w / beforeN)) : null
+  const page = (at: string) => `/review?p=${period.kind}&at=${at}${deck ? `&deck=${encodeURIComponent(deck)}` : ''}`
+  const unit = period.kind === 'month' ? 'Month' : 'Week'
+  const here = period.current ? 'so far' : 'in this period'
 
   return (
     <>
       <div className="page-head">
         <div>
-          <h1>{isThisWeek ? 'This week' : `Week of ${dayParts(start).date}`}</h1>
-          <p className="muted small week-range">{range(s.start, s.end)}{isThisWeek ? ' (so far)' : ''}</p>
+          <h1>{period.title}{deck && <span className="review-deck"> · {deck}</span>}</h1>
+          <p className="muted small week-range">{period.dates}{period.current && period.kind !== 'all' ? ' (so far)' : ''}</p>
         </div>
-        <div className="page-actions">
-          <Link href={`/week?w=${shiftWeek(start, -1)}`} className="button secondary"><Icon name="back" /> Week before</Link>
-          {!isThisWeek && <Link href={`/week?w=${shiftWeek(start, 1)}`} className="button secondary">Week after</Link>}
-        </div>
+        {(period.prev || period.next) && (
+          <div className="page-actions">
+            {period.prev && <Link href={page(period.prev)} className="button secondary"><Icon name="back" /> {unit} before</Link>}
+            {period.next && <Link href={page(period.next)} className="button secondary">{unit} after</Link>}
+          </div>
+        )}
       </div>
+      <PeriodPicker period={period} decks={decks} deck={deck} />
 
       {!done ? (
-        <p className="panel">No finished games {isThisWeek ? 'yet this week' : 'that week'}. {isThisWeek && <>Paste a game on the <Link href="/">Match log</Link> and it shows up here.</>}</p>
+        <p className="panel">No finished games {deck ? `with ${deck} ` : ''}in this period. {period.current && <>Paste a game on the <Link href="/">Match log</Link> and it shows up here.</>}</p>
       ) : (
         <>
           <div className="tiles">
             <Stat label="Record" w={s.record.w} n={done} value={`${s.record.w}–${s.record.l}`} sub={`${pct(s.record.w, done)} win rate`} />
-            <Stat label={`The ${BASELINE_WEEKS} weeks before`} w={s.before.w} n={beforeN}
-              sub={changeRate === null ? 'no games' : `${s.before.w}–${s.before.l} · ${changeRate >= 0 ? 'up' : 'down'} ${Math.abs(changeRate)} pts this week`} />
+            {period.beforeLabel && (
+              <Stat label={period.beforeLabel} w={s.before.w} n={beforeN}
+                sub={changeRate === null ? 'no games' : `${s.before.w}–${s.before.l} · ${changeRate >= 0 ? 'up' : 'down'} ${Math.abs(changeRate)} pts now`} />
+            )}
             <Stat label="Losses" value={String(s.record.l)} sub={s.untagged ? `${s.untagged} with no reason yet` : 'all have a reason'} />
-            <Stat label="Games pasted" value={String(s.pasted)} sub={isThisWeek ? 'this week' : 'that week'} />
+            <Stat label="Games pasted" value={String(s.pasted)} sub={here} />
           </div>
 
           {s.patterns.length > 0 && (
@@ -84,22 +92,22 @@ export default function WeekView({ s, book, isThisWeek }: { s: WeekSummary; book
               {s.lossTags.length ? (
                 <div className="table-wrap">
                   <table className="data">
-                    <thead><tr><th>Reason</th><th className="num">Losses</th><th className="num">Share</th><th className="num">vs before</th></tr></thead>
+                    <thead><tr><th>Reason</th><th className="num">Losses</th><th className="num">Share</th>{period.beforeLabel && <th className="num">vs before</th>}</tr></thead>
                     <tbody>
                       {s.lossTags.map((r) => {
                         const t = tag(r.tag)
                         return t ? (
                           <tr key={r.tag}>
                             <td><TagPill tag={t} kind="loss" /></td><td className="num">{r.n}</td>
-                            <td className="num muted">{Math.round(100 * r.share)}%</td><td className="num"><Change share={r.share} baseline={r.baseline} /></td>
+                            <td className="num muted">{Math.round(100 * r.share)}%</td>{period.beforeLabel && <td className="num"><Change share={r.share} baseline={r.baseline} /></td>}
                           </tr>
                         ) : null
                       })}
                     </tbody>
                   </table>
                 </div>
-              ) : <p className="panel muted">No loss reasons {s.record.l ? 'on these losses yet' : 'this week, as there were no losses'}.</p>}
-              <p className="muted small">“vs before” compares each reason’s share of losses with the {BASELINE_WEEKS} weeks before.</p>
+              ) : <p className="panel muted">No loss reasons {s.record.l ? 'on these losses yet' : 'here, as there were no losses'}.</p>}
+              {period.beforeLabel && <p className="muted small">“vs before” compares each reason’s share of losses with {period.beforeLabel.replace(/^The/, 'the').toLowerCase()}.</p>}
             </div>
             <div>
               <h2 className="section-head">By opponent deck</h2>
@@ -120,7 +128,7 @@ export default function WeekView({ s, book, isThisWeek }: { s: WeekSummary; book
                   </tbody>
                 </table>
               </div>
-              {s.byDeck.length > 1 && (
+              {!deck && s.byDeck.length > 1 && (
                 <>
                   <h2 className="section-head">By your deck</h2>
                   <div className="table-wrap">

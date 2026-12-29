@@ -422,7 +422,7 @@ button.danger { background: var(--loss); color: #fff; }
 
 /* ---- tournaments ---- */
 .nav-tournaments .nav-label { color: #b7791f; }
-.nav-week .nav-label { color: #3f8f3a; }
+.nav-review .nav-label { color: #7b4fb0; }
 :root { --tie-row: #fdf3c4; --tie: #a8740a; }
 @media (prefers-color-scheme: dark) { :root { --tie-row: #3a3317; --tie: #f0c95a; } }
 .t-pill { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 99px;
@@ -902,3 +902,5 @@ details.deck-archive[open] .archive-grid > .deck-tile { animation: shelf-in .6s 
 .share-check input { width: auto; }
 .shared-note { margin: 0 0 12px; }
 .shared-cta .button { display: inline-block; margin-top: 4px; }
+.review-deck { color: var(--muted); font-weight: 500; }
+.review-filters { margin-bottom: 18px; }

@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation'
 
 const ITEMS = [
   { href: '/', label: 'Matches', art: 'matches', match: (p: string) => p === '/' || p.startsWith('/games') || p.startsWith('/upload') },
-  { href: '/week', label: 'Week', art: 'week.svg', match: (p: string) => p.startsWith('/week') },
+  { href: '/review', label: 'Review', art: 'review.png', match: (p: string) => p.startsWith('/review') || p.startsWith('/week') },
   { href: '/decks', label: 'Decks', art: 'decks', match: (p: string) => p.startsWith('/decks') },
   { href: '/tournaments', label: 'Tournaments', art: 'tournaments.svg', match: (p: string) => p.startsWith('/tournaments') },
   { href: '/settings', label: 'Settings', art: 'settings', match: (p: string) => p.startsWith('/settings') },
