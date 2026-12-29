@@ -269,6 +269,8 @@ export interface GameStats {
   }
   /** signs the log may have been misread: no result, no deck, lines the parser doesn't know */
   warnings: ParseWarning[]
+  /** set by the app, not the parser: the opponent's deck was renamed from what the player taught it (learnedDecks) */
+  opp_learned?: boolean
 }
 
 /**

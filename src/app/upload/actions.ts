@@ -10,6 +10,7 @@ import { storeTagRefs } from '@/lib/tag-store'
 import { attackersByDeck } from '@/lib/deck-plans'
 import { allow, LIMITS } from '@/lib/rate-limit'
 import { reportFailure, reportWarnings } from '@/lib/parse-report'
+import { loadLearnedDecks } from '@/lib/feedback-store'
 
 export interface UploadItem {
   log: string
@@ -65,7 +66,7 @@ export async function saveGames(items: UploadItem[]): Promise<{ saved: number; d
   if (!(await allow(supabase, LIMITS.upload, { cost: Math.max(1, items.length) }))) {
     return { saved: 0, duplicates: 0, errors: ["That's a lot of games in one hour. Wait a while and try again."], ids: [] }
   }
-  const { data: decks } = await supabase.from('decks').select('id, archetype, sprites')
+  const [{ data: decks }, learned] = await Promise.all([supabase.from('decks').select('id, archetype, sprites'), loadLearnedDecks(supabase)])
   const arch = new Map((decks ?? []).map((d) => [d.id, d.archetype as string | null]))
   // each game keeps the sprites its deck had when it was saved
   const sprites = new Map((decks ?? []).map((d) => [d.id, spritesOf(d as Pick<Deck, 'archetype' | 'sprites'>)]))
@@ -77,13 +78,17 @@ export async function saveGames(items: UploadItem[]): Promise<{ saved: number; d
       // parsed again here: the browser's preview is only a preview
       const r = gameRow(it.log, it.deckId ? arch.get(it.deckId) : undefined, it.deckId ? attackers.get(it.deckId) : undefined)
       reportWarnings('upload', r.stats)
+      // a deck the parser guessed that this player has corrected the same way before takes their correction
+      const given = it.oppArchetype?.trim()
+      const taught = (!given || given === r.opp_archetype) && r.opp_archetype ? learned.get(r.opp_archetype) : undefined
       rows.push({
         ...r,
+        ...(taught ? { stats: { ...r.stats, opp_learned: true } } : {}),
         deck_id: it.deckId && arch.has(it.deckId) ? it.deckId : null,
         my_sprites: (it.deckId && sprites.get(it.deckId)) || [],
         played_at: new Date(it.playedAt).toISOString(),
         result: it.result ?? r.result,
-        opp_archetype: it.oppArchetype?.trim() || r.opp_archetype,
+        opp_archetype: taught ?? (given || r.opp_archetype),
         ...(it.tags ? { tags: it.tags } : {}),
         ...(it.winTags ? { win_tags: it.winTags } : {}),
         source: it.source ?? 'upload',

@@ -32,3 +32,29 @@ describe('parser feedback', () => {
     expect([...r.win]).toEqual(['Fast setup'])
   })
 })
+
+describe('learned decks', () => {
+  const fix = (guess: string, correction: string) => ({ kind: 'opp_deck' as const, guess, correction })
+  it('learns a guess corrected the same way twice', async () => {
+    const { learnedDecks } = await import('@/lib/feedback')
+    expect(learnedDecks([fix('zoroark', 'zoroark,absol-mega')])).toEqual(new Map())
+    expect(learnedDecks([fix('zoroark', 'zoroark,absol-mega'), fix('zoroark', 'zoroark,absol-mega')])).toEqual(new Map([['zoroark', 'zoroark,absol-mega']]))
+  })
+
+  it('leaves a guess alone when corrections disagree', async () => {
+    const { learnedDecks } = await import('@/lib/feedback')
+    expect(learnedDecks([fix('dragapult', 'dragapult,dusknoir'), fix('dragapult', 'dragapult,dusknoir'), fix('dragapult', 'dragapult,blaziken'), fix('dragapult', 'dragapult,blaziken')])).toEqual(new Map())
+    // tags removed and empty corrections don't teach a deck
+    expect(learnedDecks([{ kind: 'loss_tag', guess: 'Outpaced', correction: null }, { kind: 'opp_deck', guess: 'x', correction: null }])).toEqual(new Map())
+  })
+
+  it("counts a change to a learned deck as a correction, so it can be unlearned", async () => {
+    const learnedStats = { ...stats, opp_learned: true }
+    const now = { ...before, opp_archetype: 'zoroark,absol-mega' }
+    expect(feedbackFor('g1', now, { ...now, opp_archetype: 'zoroark' }, learnedStats, 7).map((r) => r.correction)).toEqual(['zoroark'])
+    const { learnedDecks } = await import('@/lib/feedback')
+    const taught = [fix('zoroark', 'zoroark,absol-mega'), fix('zoroark', 'zoroark,absol-mega')]
+    expect(learnedDecks([...taught, fix('zoroark', 'zoroark')]).size).toBe(1)
+    expect(learnedDecks([...taught, fix('zoroark', 'zoroark'), fix('zoroark', 'zoroark')]).size).toBe(0)
+  })
+})

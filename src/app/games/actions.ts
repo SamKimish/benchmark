@@ -10,6 +10,7 @@ import { isAutoTag } from '@/lib/tags'
 import { attackersByDeck } from '@/lib/deck-plans'
 import { reportFailure, reportWarnings } from '@/lib/parse-report'
 import { feedbackFor, rejected, type Feedback } from '@/lib/feedback'
+import { loadLearnedDecks } from '@/lib/feedback-store'
 import type { SupabaseClient } from '@supabase/supabase-js'
 
 /** Saved best-effort: a missing table (migration not run yet) must not stop the edit itself. */
@@ -45,6 +46,9 @@ export async function updateGame(id: string, edit: GameEdit): Promise<{ error?: 
     // and the game takes the new deck's sprites
     Object.assign(patch, { stats: r.stats, my_archetype: r.my_archetype, my_sprites: deck ? spritesOf(deck) : [] })
   }
+  // a deck picked by hand is no longer one the parser learned
+  if (game?.stats?.opp_learned && patch.opp_archetype !== game.opp_archetype)
+    patch.stats = { ...((patch.stats as object | undefined) ?? game.stats), opp_learned: false }
   const { error } = await supabase.from('games').update(patch).eq('id', id)
   if (error) return { error: error.message }
   if (game) await saveFeedback(supabase, feedbackFor(id, game, { tags, win_tags: winTags, opp_archetype: patch.opp_archetype as string | null }, game.stats ?? {}, PARSER_VERSION))
@@ -105,6 +109,7 @@ export async function reanalyseGames(): Promise<{ done: number; left: number; er
   // auto tags the user said were wrong stay off (no rows when the feedback table isn't there yet)
   const ids = (games ?? []).map((g) => g.id)
   const { data: fb } = ids.length ? await supabase.from('parser_feedback').select('game_id, kind, guess').in('game_id', ids) : { data: [] }
+  const learned = await loadLearnedDecks(supabase)
   const wrong = (gameId: string) => rejected((fb ?? []).filter((f) => f.game_id === gameId))
   const failed: string[] = []
   for (let i = 0; i < (games ?? []).length; i += 20) {
@@ -117,21 +122,24 @@ export async function reanalyseGames(): Promise<{ done: number; left: number; er
         return
       }
       reportWarnings('reanalyse', r.stats)
-      const old = (g.stats ?? {}) as { tags?: string[]; opp_archetype?: string | null }
+      const old = (g.stats ?? {}) as { tags?: string[]; opp_archetype?: string | null; opp_learned?: boolean }
       const no = wrong(g.id)
       r.tags = r.tags.filter((t) => !no.loss.has(t))
       r.win_tags = r.win_tags.filter((t) => !no.win.has(t))
       const handTagged = g.result === 'L' && !sameSet(g.tags ?? [], old.tags ?? [])
       const opp = g.opp_archetype as string | null
       const hammerOf = isHammer(r.opp_archetype) && !isHammer(opp) && prettyArch(baseArchetype(r.opp_archetype)) === prettyArch(opp)
+      // the parser's guess (or one it learned) is replaced; a deck the user picked is kept
+      const guessed = hammerOf || !opp || opp === old.opp_archetype || !!old.opp_learned
+      const taught = r.opp_archetype ? learned.get(r.opp_archetype) : undefined
       const { error } = await supabase.from('games').update({
         my_archetype: r.my_archetype,
-        opp_archetype: hammerOf || !opp || opp === old.opp_archetype ? r.opp_archetype : opp,
+        opp_archetype: guessed ? taught ?? r.opp_archetype : opp,
         tags: handTagged ? g.tags : r.tags,
         // the parser's win reasons, and any custom ones the user added
         win_tags: [...r.win_tags, ...((g.win_tags ?? []) as string[]).filter((t) => !isAutoTag('win', t))],
         end_reason: r.end_reason,
-        stats: r.stats,
+        stats: taught && guessed ? { ...r.stats, opp_learned: true } : r.stats,
         parser_version: PARSER_VERSION,
       }).eq('id', g.id)
       if (error) failed.push(error.message)

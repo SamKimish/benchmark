@@ -55,6 +55,7 @@ export default function GameView({ game, decks, knownTags, book, sample = false 
   // the opponent's deck as the parser guessed it (not one the user picked), unless it was sure
   const oppConf = s.confidence?.opp_archetype
   const oppGuess = game.opp_archetype && game.opp_archetype === s.opp_archetype && oppConf && oppConf !== 'high' ? oppConf : null
+  const oppLearned = !!s.opp_learned && !!game.opp_archetype
   const editRow = {
     id: game.id, deck_id: game.deck_id, opp_archetype: game.opp_archetype, result: game.result, tags: game.tags, win_tags: game.win_tags,
     went_first: game.went_first, opponent: game.opponent, prizes_taken: s.prizes_taken, prizes_given: s.prizes_given,
@@ -89,6 +90,7 @@ export default function GameView({ game, decks, knownTags, book, sample = false 
           <span className="hero-deck">
             {prettyArch(game.opp_archetype)}<span className="ver">{game.opponent ?? 'Unknown player'}</span>
             {oppGuess && <span className={`deck-guess conf-${oppGuess}`}>{SURE[oppGuess]} · <OppDeckWrong row={editRow} /></span>}
+            {oppLearned && <span className="deck-guess" title="You changed this guess to this deck before, so it was named the same way">Learned from your fixes · <OppDeckWrong row={editRow} /></span>}
           </span>
         </div>
         {!sample && <RowActions row={editRow} />}
