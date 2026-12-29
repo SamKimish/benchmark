@@ -901,3 +901,9 @@ button.link.help-link { color: var(--accent); text-decoration: underline; text-u
 .headline-loss { display: inline-flex; align-items: center; gap: 8px; font-size: 1.05rem; }
 .headline-loss .pill { margin: 0; height: 26px; font-size: .84rem; }
 .headline-loss .muted { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: .85rem; }
+/* TCG Live's own buttons, drawn inline in the copy-a-log steps */
+.live-btn { display: inline-flex; align-items: center; gap: 6px; vertical-align: middle; height: 26px; padding: 0 10px; margin: 0 2px;
+  background: #1d1f24; color: #fff; border-radius: 3px; font-weight: 700; font-size: .78rem; letter-spacing: .04em; text-transform: uppercase;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12); }
+.live-btn.icon-only { padding: 0 5px; }
+.live-icon { flex: none; }
