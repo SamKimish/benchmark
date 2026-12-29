@@ -2,6 +2,14 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 
+/**
+ * Where the square tablet behind each scene starts and ends, in pixels of its 200px-high artwork, so every
+ * tablet is drawn the same height and sits on the red line (whatever pokes out above or below it).
+ */
+const TABLET: Record<string, [number, number]> = {
+  matches: [47, 200], review: [20, 198], decks: [20, 200], tournaments: [50, 198], settings: [27, 200], logout: [18, 178],
+}
+
 const ITEMS = [
   { href: '/', label: 'Matches', art: 'matches', match: (p: string) => p === '/' || p.startsWith('/games') || p.startsWith('/upload') },
   { href: '/review', label: 'Review', art: 'review', match: (p: string) => p.startsWith('/review') || p.startsWith('/week') },
@@ -11,7 +19,8 @@ const ITEMS = [
 ]
 
 function Art({ name }: { name: string }) {
-  return <img className="nav-art" src={`/header/${name.includes('.') ? name : `${name}.png`}`} alt="" />
+  const [top, bottom] = TABLET[name] ?? [0, 200]
+  return <img className="nav-art" src={`/header/${name}.png`} alt="" style={{ '--top': top, '--bottom': bottom } as React.CSSProperties} />
 }
 
 /** The illustrated nav: each item's artwork sits on the red line with its label underneath. */
@@ -20,7 +29,7 @@ export default function SiteNav() {
   return (
     <nav className="site-nav" aria-label="Main">
       {ITEMS.map((it) => (
-        <Link key={it.href} href={it.href} className={`nav-item nav-${it.art.replace(/\..*/, '')}${it.match(path) ? ' active' : ''}`}
+        <Link key={it.href} href={it.href} className={`nav-item nav-${it.art}${it.match(path) ? ' active' : ''}`}
           aria-current={it.match(path) ? 'page' : undefined}>
           <Art name={it.art} />
           <span className="nav-label">{it.label}</span>

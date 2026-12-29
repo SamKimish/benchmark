@@ -31,7 +31,11 @@ h2 { font-size: 1.15rem; margin: 28px 0 10px; }
 .site-nav { display: flex; gap: clamp(12px, 3vw, 44px); align-items: flex-end; }
 .nav-item { position: relative; display: block; text-decoration: none; }
 .nav-item button { all: unset; cursor: pointer; display: block; }
-.nav-art { display: block; height: 96px; width: auto; transition: transform .2s ease; transform-origin: 50% 100%; }
+.site-nav { --tablet: 72px; }
+/* every scene scaled so its tablet is --tablet high, and lowered so the tablet's bottom edge meets the line */
+.nav-art { display: block; width: auto; transition: transform .2s ease; transform-origin: 50% 100%;
+  height: calc(var(--tablet) * 200 / (var(--bottom) - var(--top)));
+  margin-bottom: calc(-1 * var(--tablet) * (200 - var(--bottom)) / (var(--bottom) - var(--top))); }
 .nav-item:hover .nav-art, .nav-item:focus-visible .nav-art { transform: translateY(-4px) rotate(-2deg); }
 .nav-label { position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%); white-space: nowrap;
   font-family: var(--font-display), system-ui, sans-serif; font-weight: 600; font-size: 1.35rem; text-transform: uppercase;
@@ -41,17 +45,15 @@ h2 { font-size: 1.15rem; margin: 28px 0 10px; }
 .nav-decks .nav-label { color: #1f7fb5; }
 .nav-settings .nav-label { color: #e8964a; }
 .nav-logout .nav-label { color: #11806a; }
-/* Snorlax's arm hangs over the line */
-.nav-logout .nav-art { margin-bottom: -10px; }
 @media (max-width: 760px) {
   .brand-name { display: none; }
   .brand-ball { height: 30px; }
   .brand { padding-bottom: 10px; }
   .site-bar { gap: 6px; padding: 8px 8px 0; }
   .site-nav { gap: 4px; flex: 1; justify-content: space-between; min-width: 0; }
-  .nav-art { height: auto; width: 100%; max-height: 48px; object-fit: contain; }
+  .site-nav { --tablet: 30px; }
+  .nav-art { margin-inline: auto; }
   .nav-item { flex: 1 1 0; min-width: 0; }
-  .nav-logout .nav-art { margin-bottom: -5px; }
   .nav-label { font-size: .62rem; top: calc(100% + 8px); }
   .site-header { margin-bottom: 44px; }
 }
