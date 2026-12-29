@@ -77,6 +77,11 @@ const rotated = Object.fromEntries(old.filter((c) => !legalCards.has(c.same)).ma
 writeFileSync(new URL('../src/lib/rotated.json', import.meta.url), JSON.stringify(rotated, null, 1) + '\n')
 console.log('Rotated printings:', Object.keys(rotated).length, 'of', old.length, 'with an old mark')
 writeFileSync(new URL('../src/lib/parser/retreat-locks.json', import.meta.url), JSON.stringify([...locks].sort(), null, 1) + '\n')
+// Pokémon name -> the names it evolves from, so the parser can work out any deck's evolution lines
+const evolvesFrom = {}
+for (const c of cards) if (c.t === 'P' && c.ef) (evolvesFrom[c.n] ??= new Set()).add(c.ef)
+writeFileSync(new URL('../src/lib/parser/evolves-from.json', import.meta.url),
+  JSON.stringify(Object.fromEntries(Object.keys(evolvesFrom).sort().map((k) => [k, [...evolvesFrom[k]].sort()])), null, 1) + '\n')
 const sorted = Object.fromEntries(Object.entries(abilityMons).sort(([a], [b]) => a.localeCompare(b)))
 writeFileSync(new URL('../src/lib/parser/ability-mons.json', import.meta.url), JSON.stringify(sorted, null, 1) + '\n')
 console.log('Ability locks in the card data:', [...lockCards].sort().join(', '))
