@@ -38,7 +38,7 @@ h2 { font-size: 1.15rem; margin: 28px 0 10px; }
   margin-bottom: calc(-1 * var(--tablet) * (200 - var(--bottom)) / (var(--bottom) - var(--top))); }
 /* Wide screens: all six scenes on the line. Narrower: four bigger scenes, with Settings and Log out as icons. */
 .nav-utility { display: none; position: absolute; right: var(--gutter); top: 14px; gap: 8px; }
-.util-btn { all: unset; box-sizing: border-box; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; cursor: pointer;
+.util-btn { all: unset; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 10px; cursor: pointer;
   border: 1px solid var(--line); background: var(--panel); color: var(--ink, #2b2f3a); transition: background .15s, color .15s; }
 .util-btn:hover, .util-btn:focus-visible, .util-btn.active { background: var(--tag); }
 @media (max-width: 1599px) {
