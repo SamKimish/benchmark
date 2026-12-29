@@ -57,18 +57,20 @@ h2 { font-size: 1.15rem; margin: 28px 0 10px; }
 .nav-settings .nav-label { color: #e8964a; }
 .nav-logout .nav-label { color: #11806a; }
 @media (max-width: 760px) {
-  .brand-name { display: none; }
-  .brand-ball { height: 30px; }
-  .brand { padding-bottom: 10px; }
-  .site-bar { gap: 6px; padding: 8px 8px 0; }
-  .site-nav { gap: 4px; flex: 1; justify-content: space-between; min-width: 0; }
-  .site-nav { --tablet: 30px; margin-right: 0; }
+  /* phones: the name and the two icons on a top row, the four scenes across the full width on the red line below */
+  .site-bar { flex-wrap: wrap; gap: 4px 6px; padding: 10px 12px 0; }
+  .brand { padding-bottom: 0; gap: 8px; }
+  .brand-ball { height: 36px; }
+  .brand-name { font-size: 1.6rem; }
+  .site-nav { flex: 1 0 100%; gap: 4px; justify-content: space-around; min-width: 0; }
+  .site-nav { --tablet: 46px; margin-right: 0; }
   .nav-art { margin-inline: auto; }
-  .nav-utility { position: static; gap: 4px; align-self: center; padding-bottom: 6px; }
-  .util-btn { width: 30px; height: 30px; border-radius: 8px; }
+  .nav-utility { position: absolute; top: 10px; right: 12px; gap: 6px; }
+  .util-btn { width: 40px; height: 40px; }
   .nav-item { flex: 1 1 0; min-width: 0; }
-  .nav-label { font-size: .62rem; top: calc(100% + 8px); }
-  .site-header { margin-bottom: 44px; }
+  .nav-label { font-size: .74rem; top: calc(100% + 8px); }
+  .site-header { margin-bottom: 48px; }
+  .site-header.signed-out .site-bar { padding-bottom: 10px; }
 }
 .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
 .muted { color: var(--muted); }
@@ -122,7 +124,7 @@ button.icon:hover { color: var(--loss); }
 .noimg { display: grid; place-content: center; gap: 2px; text-align: center; font-size: .65rem; background: var(--panel);
   border: 1px solid var(--line); border-radius: 4px; aspect-ratio: 63 / 88; padding: 4px; overflow: hidden; }
 .builder { display: grid; grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr); gap: 16px; align-items: start; }
-@media (max-width: 860px) { .builder { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .builder { grid-template-columns: minmax(0, 1fr); } }
 
 .builder-search { position: sticky; top: 12px; max-height: calc(100vh - 24px); overflow: auto; display: grid; gap: 12px; }
 .builder-search input[type=search] { width: 100%; }
@@ -252,8 +254,17 @@ details.day:not([open]) .chevron { transform: rotate(-90deg); }
 .match-order { width: 40px; text-align: center; color: var(--muted); font-size: .9rem; }
 .match > .sprites:last-child { justify-content: flex-end; }
 @media (max-width: 760px) {
-  .match { grid-template-columns: minmax(0, 1fr) 34px 76px 64px; height: auto; min-height: 64px; padding: 8px 12px; gap: 8px; }
-  .match > .sprites:first-child, .match-tags { display: none; }
+  /* phones: the reasons move to a second line instead of disappearing, and the deck name wraps rather than being cut */
+  .match { grid-template-columns: minmax(0, 1fr) 34px 76px; grid-template-areas: "main order opp" "tags tags .";
+    height: auto; min-height: 64px; padding: 10px 12px; gap: 6px 8px; }
+  .match > .sprites:first-child { display: none; }
+  .match-main { grid-area: main; }
+  .match-order { grid-area: order; }
+  .match > .sprites:last-child { grid-area: opp; }
+  .match-tags { grid-area: tags; justify-content: flex-start; max-height: none; min-height: 28px; align-content: center; }
+  .match-meta { flex-wrap: wrap; row-gap: 0; white-space: normal; overflow: visible; }
+  .match-meta > * { white-space: nowrap; }
+  .match-row .row-actions { top: auto; bottom: 6px; transform: none; }
   .day-decks { display: none; }
 }
 /* page head: title + main actions, then filters */
@@ -623,6 +634,17 @@ table.data td.bad { color: var(--loss); }
 table.data td.rate strong { font-weight: 700; }
 .opp-cell { display: flex; align-items: center; gap: 10px; font-weight: 500; }
 table.data th.share-col { width: 40%; }
+@media (max-width: 760px) {
+  /* tables fit the screen: names wrap and the padding tightens, so no column hides off the right edge */
+  table.data { font-size: .84rem; }
+  table.data td, table.data th { padding-left: 5px; padding-right: 5px; }
+  table.data th { letter-spacing: .02em; font-size: .66rem; white-space: normal; }
+  table.data td:first-child { white-space: normal; }
+  table.data .pill { white-space: normal; height: auto; min-height: 22px; padding: 3px 8px; line-height: 1.2; }
+  .opp-cell { gap: 8px; }
+  .opp-cell .sprites { flex-direction: column; min-width: 38px; flex-shrink: 0; }
+  table.data th.share-col { width: 30%; }
+}
 .share { display: flex; align-items: center; gap: 10px; }
 .share-bar { flex: 1; height: 6px; border-radius: 99px; background: var(--tag); overflow: hidden; min-width: 40px; }
 .share-bar span { display: block; height: 100%; border-radius: 99px; }
@@ -638,6 +660,10 @@ table.data th.share-col { width: 40%; }
   border: 1px solid var(--line); display: grid; gap: 14px; overflow: hidden; }
 .lx-dock::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 5px; background: var(--line-red); }
 .lx-intro { display: flex; gap: 14px; align-items: flex-start; }
+.lx-intro > div { min-width: 0; }
+.lx-intro strong { overflow-wrap: anywhere; }
+.lx-dock { grid-template-columns: minmax(0, 1fr); }
+.lx-dock, .t-editor > * { min-width: 0; }
 .lx-glyph { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--tag); color: var(--accent); }
 .lx-title { margin: 0 0 2px; font-family: var(--font-display), system-ui, sans-serif; font-weight: 600; font-size: 1.3rem; letter-spacing: -.01em; }
 .lx-intro p { margin: 0; max-width: 62ch; }
@@ -967,3 +993,63 @@ button.link.help-link { color: var(--accent); text-decoration: underline; text-u
 .link-btn { padding: 0; border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
 .parse-warnings { max-width: 640px; margin: -8px auto 16px; padding: 8px 12px; border: 1px dashed var(--line); border-radius: 10px; color: var(--muted); text-align: center; }
 .parse-warnings p { margin: 2px 0; }
+
+/* Everything clickable answers the mouse, a press and the keyboard alike; state changes ease in instead of jumping. */
+button, .button { transition: background-color .15s var(--ease), color .15s var(--ease), filter .15s var(--ease), transform .15s var(--ease), box-shadow .15s var(--ease); }
+button:not(:disabled):hover, .button:hover { filter: brightness(1.08); }
+button.secondary:not(:disabled):hover, .button.secondary:hover { filter: none; background: color-mix(in oklch, var(--tag), var(--ink) 8%); }
+button:not(:disabled):active, .button:active, .util-btn:active { transform: translateY(1px) scale(.97); filter: brightness(.95); }
+button.link:not(:disabled):hover { filter: none; color: var(--ink); }
+button.link:not(:disabled):active, .nav-item button:active { transform: none; filter: none; }
+.icon-btn:focus-visible { background: rgba(0, 0, 0, .07); color: var(--ink); }
+button.icon:focus-visible { color: var(--ink); }
+.match, .t-row { transition: filter .2s var(--ease), transform .15s var(--ease); }
+.match:focus-visible, .t-row:focus-visible { filter: brightness(.97); outline-offset: 2px; }
+.match:active, .t-row:active { transform: scale(.992); }
+.mosaic { transition: outline-color .2s var(--ease), transform .2s var(--ease); outline: 2px solid transparent; }
+.deck-tile:focus-within .mosaic { outline-color: var(--accent); }
+.deck-tile:active .mosaic { transform: scale(.99); }
+.picker-current, .sprite-slot { transition: border-color .15s var(--ease), transform .15s var(--ease); }
+.picker-current:focus-visible { border-color: var(--muted); }
+.picker-current:active, .sprite-slot:active { transform: scale(.98); }
+.nav-item:active .nav-art { transform: translateY(-2px) scale(.97); transition-duration: .1s; }
+details.day > summary:focus-visible { background: var(--panel); }
+/* touch screens: a tapped nav scene shouldn't stay lifted once the page has changed */
+@media (hover: none) {
+  .nav-item:hover .nav-art { transform: none; }
+  .nav-item:active .nav-art { transform: translateY(-3px) rotate(-2deg); }
+}
+/* a day group slides open, and its games fade in one after another */
+@supports (interpolate-size: allow-keywords) {
+  details.day { interpolate-size: allow-keywords; }
+  details.day::details-content { block-size: 0; overflow: clip; transition: block-size .4s var(--ease), content-visibility .4s allow-discrete; }
+  details.day[open]::details-content { block-size: auto; }
+}
+@keyframes row-in { from { opacity: 0; transform: translateY(6px); } }
+details.day[open] .match-row { animation: row-in .35s var(--ease) both; }
+details.day[open] .match-row:nth-child(2) { animation-delay: 40ms; }
+details.day[open] .match-row:nth-child(3) { animation-delay: 80ms; }
+details.day[open] .match-row:nth-child(4) { animation-delay: 120ms; }
+details.day[open] .match-row:nth-child(5) { animation-delay: 160ms; }
+details.day[open] .match-row:nth-child(n+6) { animation-delay: 200ms; }
+@media (prefers-reduced-motion: reduce) {
+  button, .button, .match, .t-row, .mosaic, .picker-current, .sprite-slot { transition: none; }
+  button:active, .button:active, .util-btn:active, .match:active, .t-row:active, .deck-tile:active .mosaic, .picker-current:active, .sprite-slot:active { transform: none; }
+  details.day::details-content { transition: none; }
+  details.day[open] .match-row { animation: none; }
+}
+
+/* dead ends (404, a page that failed to load): one of Clint's scenes standing on the red line, with a way back */
+.dead-end { display: grid; grid-template-columns: auto minmax(0, 520px); gap: 40px; align-items: end; justify-content: center; margin: 24px auto 40px; }
+.dead-end-art { height: 200px; width: auto; display: block; border-bottom: 5px solid var(--line-red); padding: 0 12px; animation: dead-end-in .6s var(--ease) both; }
+.dead-end-text { padding-bottom: 6px; animation: dead-end-in .6s var(--ease) 80ms both; }
+.dead-end-text h1 { margin-bottom: 8px; }
+.dead-end-text .row { margin-top: 18px; }
+.dead-end-code { margin: 0 0 6px; font-family: var(--font-display), system-ui, sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); }
+@keyframes dead-end-in { from { opacity: 0; transform: translateY(12px); } }
+@media (max-width: 640px) {
+  .dead-end { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 20px; }
+  .dead-end-art { height: 150px; }
+  .dead-end-text .row { justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { .dead-end-art, .dead-end-text { animation: none; } }
