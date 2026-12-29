@@ -18,6 +18,7 @@ import LimitlessDock, { type DeckNote } from './LimitlessDock'
 
 const today = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/London' })
 const NEW_LIST = '__new'
+const OPPONENTS = 'past-opponents'
 const num = (s: string) => (s.trim() ? Math.max(0, Math.floor(Number(s))) || null : null)
 
 /** One round: the opponent's deck, the games (tap W / L / T, or type 'WLW'), a bye or ID, and optional details. */
@@ -64,7 +65,7 @@ function RoundRow({ i, r, onChange, onRemove }: { i: number; r: Round; onChange:
       </span>
       {open && (
         <div className="round-more">
-          <label>Opponent<input value={r.opponent} maxLength={80} placeholder="Their name (optional)" onChange={(e) => onChange({ ...r, opponent: e.target.value })} /></label>
+          <label>Opponent<input value={r.opponent} maxLength={80} placeholder="Their name (optional)" list={OPPONENTS} autoComplete="off" onChange={(e) => onChange({ ...r, opponent: e.target.value })} /></label>
           <label className="grow">Notes<input value={r.notes} maxLength={500} placeholder="Prized Rare Candy game 2, went first every game…" onChange={(e) => onChange({ ...r, notes: e.target.value })} /></label>
         </div>
       )}
@@ -73,7 +74,9 @@ function RoundRow({ i, r, onChange, onRemove }: { i: number; r: Round; onChange:
 }
 
 /** Logging an in-person event, or changing one: what it was, the list you played, where you finished, and every round. */
-export default function TournamentEditor({ t, decks, limitless }: { t?: Tournament; decks: Deck[]; limitless?: { url?: string; focus?: boolean } }) {
+export default function TournamentEditor({ t, decks, opponents = [], limitless }: {
+  t?: Tournament; decks: Deck[]; opponents?: string[]; limitless?: { url?: string; focus?: boolean }
+}) {
   const router = useRouter()
   const [name, setName] = useState(t?.name ?? '')
   const [kind, setKind] = useState<string>(t?.kind ?? 'locals')
@@ -241,6 +244,7 @@ export default function TournamentEditor({ t, decks, limitless }: { t?: Tourname
           <h2>Rounds</h2>
           <span className="muted small">Tap W, L or T for each game, or type them: <strong>WLW</strong>. Byes count as wins, IDs as ties.</span>
         </div>
+        <datalist id={OPPONENTS}>{opponents.map((o) => <option key={o} value={o} />)}</datalist>
         <ol className="rounds-edit">
           {rounds.map((r, i) => {
             const day2 = startsDay2(rounds, i)

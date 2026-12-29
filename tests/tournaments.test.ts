@@ -61,3 +61,15 @@ describe('Championship Points', () => {
     expect(s.events.map((e) => e.id)).toEqual(['cup', 'gdansk'])
   })
 })
+
+describe('past opponents', () => {
+  it('lists everyone played, most-played first, one entry per person', async () => {
+    const { pastOpponents } = await import('../src/lib/tournaments')
+    const rd = (opponent: string) => ({ opp: null, games: 'W', special: null, opponent, notes: '' })
+    expect(pastOpponents([
+      { start_date: '2026-11-01', rounds: [rd('Benji Hutchings'), rd('Alex'), rd('')] },
+      { start_date: '2026-12-15', rounds: [rd('benji  hutchings'), rd('Sam P')] },
+      { start_date: '2026-10-01', rounds: null },
+    ])).toEqual(['benji hutchings', 'Sam P', 'Alex'])
+  })
+})
