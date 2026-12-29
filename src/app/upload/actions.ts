@@ -1,7 +1,7 @@
 'use server'
 import { revalidatePath } from 'next/cache'
 import { requireUser } from '@/lib/supabase/server'
-import { gameRow } from '@/lib/games'
+import { gameRow, logHash } from '@/lib/games'
 import { LogError } from '@/lib/parser'
 import { TC_DECKS } from '@/lib/training-court'
 import { deckSprites, spritesOf } from '@/lib/archetypes'
@@ -45,11 +45,12 @@ export async function ensureTrainingCourtDecks(used?: string[]): Promise<Deck[]>
   return [...(data ?? []), ...(all ?? [])] as Deck[]
 }
 
-export async function saveGames(items: UploadItem[]): Promise<{ saved: number; duplicates: number; errors: string[] }> {
+/** Saves games, skipping any already saved. `ids` are the newly saved games' ids. */
+export async function saveGames(items: UploadItem[]): Promise<{ saved: number; duplicates: number; errors: string[]; ids: string[] }> {
   const { supabase } = await requireUser()
-  if (items.length > 500) return { saved: 0, duplicates: 0, errors: ['Send at most 500 games at a time.'] }
+  if (items.length > 500) return { saved: 0, duplicates: 0, errors: ['Send at most 500 games at a time.'], ids: [] }
   if (!(await allow(supabase, LIMITS.upload, { cost: Math.max(1, items.length) }))) {
-    return { saved: 0, duplicates: 0, errors: ["That's a lot of games in one hour. Wait a while and try again."] }
+    return { saved: 0, duplicates: 0, errors: ["That's a lot of games in one hour. Wait a while and try again."], ids: [] }
   }
   const { data: decks } = await supabase.from('decks').select('id, archetype, sprites')
   const arch = new Map((decks ?? []).map((d) => [d.id, d.archetype as string | null]))
@@ -77,7 +78,7 @@ export async function saveGames(items: UploadItem[]): Promise<{ saved: number; d
       errors.push(`Game ${i + 1}: ${e instanceof LogError ? e.message : 'could not be read'}`)
     }
   }
-  if (!rows.length) return { saved: 0, duplicates: 0, errors }
+  if (!rows.length) return { saved: 0, duplicates: 0, errors, ids: [] }
   // tags typed or imported by name are stored as the auto or custom tag of that name
   const stored = await storeTagRefs(supabase, rows.flatMap((r) => [{ kind: 'loss' as const, refs: r.tags }, { kind: 'win' as const, refs: r.win_tags }]))
   rows.forEach((r, i) => { r.tags = stored[2 * i]; r.win_tags = stored[2 * i + 1] })
@@ -85,7 +86,17 @@ export async function saveGames(items: UploadItem[]): Promise<{ saved: number; d
     .from('games')
     .upsert(rows, { onConflict: 'user_id,log_hash', ignoreDuplicates: true })
     .select('id')
-  if (error) return { saved: 0, duplicates: 0, errors: [...errors, error.message] }
+  if (error) return { saved: 0, duplicates: 0, errors: [...errors, error.message], ids: [] }
   revalidatePath('/')
-  return { saved: data.length, duplicates: rows.length - data.length, errors }
+  return { saved: data.length, duplicates: rows.length - data.length, errors, ids: data.map((d) => d.id as string) }
+}
+
+/** Saves one pasted game and returns its id, or the id of the same game saved before. */
+export async function savePastedGame(item: UploadItem): Promise<{ id?: string; duplicate?: boolean; error?: string }> {
+  const r = await saveGames([item])
+  if (r.errors.length) return { error: r.errors[0] }
+  if (r.ids[0]) return { id: r.ids[0] }
+  const { supabase } = await requireUser()
+  const { data } = await supabase.from('games').select('id').eq('log_hash', logHash(item.log)).maybeSingle()
+  return { id: data?.id as string | undefined, duplicate: true }
 }

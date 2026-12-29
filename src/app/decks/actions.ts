@@ -3,6 +3,7 @@ import { revalidatePath } from 'next/cache'
 import { requireUser } from '@/lib/supabase/server'
 import { diffEntries, parseDecklist } from '@/lib/decklist'
 import { deckSprites, sameSprites, spritesOf } from '@/lib/archetypes'
+import { gameRow } from '@/lib/games'
 import type { Deck } from '@/lib/types'
 
 export interface DeckInput {
@@ -105,4 +106,34 @@ export async function deckHistory(lineId: string): Promise<Deck[]> {
   const { supabase } = await requireUser()
   const { data } = await supabase.from('decks').select('*').eq('line_id', lineId).order('version_order')
   return (data ?? []) as Deck[]
+}
+
+/**
+ * Files a game under a deck just made from it, along with the user's other games that have no deck
+ * and were read as the same archetype, so a new user's first games all land in their first deck.
+ * Each game's stats are worked out again with the deck's archetype, as when a game's deck is changed.
+ */
+export async function fileGamesUnderDeck(deckId: string, gameId: string): Promise<{ count: number; error?: string }> {
+  const { supabase } = await requireUser()
+  const [{ data: deck, error: e1 }, { data: game, error: e2 }] = await Promise.all([
+    supabase.from('decks').select('id, archetype, sprites').eq('id', deckId).single(),
+    supabase.from('games').select('id, my_archetype').eq('id', gameId).single(),
+  ])
+  if (e1 || e2 || !deck || !game) return { count: 0, error: (e1 ?? e2)?.message ?? 'Game or deck not found.' }
+  let q = supabase.from('games').select('id, log').is('deck_id', null).limit(500)
+  q = game.my_archetype ? q.eq('my_archetype', game.my_archetype) : q.eq('id', gameId)
+  const { data: games, error } = await q
+  if (error) return { count: 0, error: error.message }
+  const sprites = spritesOf(deck as Pick<Deck, 'archetype' | 'sprites'>)
+  let count = 0
+  for (const g of games ?? []) {
+    let r
+    try { r = gameRow(g.log, deck.archetype) } catch { continue }
+    const { error: e } = await supabase.from('games')
+      .update({ deck_id: deckId, stats: r.stats, my_archetype: r.my_archetype, my_sprites: sprites })
+      .eq('id', g.id).is('deck_id', null)
+    if (!e) count++
+  }
+  refresh()
+  return { count }
 }

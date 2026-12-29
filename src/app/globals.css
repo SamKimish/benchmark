@@ -873,6 +873,40 @@ details.deck-archive[open] .archive-grid > .deck-tile { animation: shelf-in .6s 
 .auto-list .pill { margin: 0; }
 .tag-row .error { margin: 6px 0 0; }
 
+/* First run: the empty Matches page, the copy-a-log steps, the sample game and "Save as deck" notes */
+.first-run { max-width: 720px; padding: 24px 28px; }
+.first-run-title { font-family: var(--font-display), system-ui, sans-serif; font-weight: 600; font-size: 1.6rem; letter-spacing: -.01em; margin: 0 0 6px; }
+.first-run > p { margin: 0 0 18px; line-height: 1.5; }
+.first-run-actions { margin-top: 20px; align-items: center; gap: 14px; }
+.copy-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.copy-steps li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 12px; align-items: start; line-height: 1.5; }
+.step-n { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: var(--accent-ink);
+  font-family: var(--font-display), system-ui, sans-serif; font-weight: 600; }
+.copy-help { width: min(520px, 100%); }
+.copy-help .copy-steps { margin: 14px 0; }
+button.link.help-link { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; font-size: inherit; }
+.first-run-note { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 0 0 18px; line-height: 1.5; border-left: 4px solid var(--accent); }
+.save-deck-note { justify-content: space-between; }
+.save-deck-note > span { flex: 1 1 320px; }
+.confirm.from-game { line-height: 1.5; }
+.modal.opening { width: auto; display: grid; place-items: center; padding: 28px 36px; }
+.toast-link { color: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; margin-left: 6px; }
+
+/* The one line at the top of Matches */
+.headline { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; margin: 0 0 16px;
+  font-family: var(--font-display), system-ui, sans-serif; font-size: 1.3rem; font-weight: 500; letter-spacing: -.01em; }
+.headline-record { font-weight: 600; font-size: 1.5rem; }
+.headline-record.good { color: var(--win); }
+.headline-record.bad { color: var(--loss); }
+.headline-loss { display: inline-flex; align-items: center; gap: 8px; font-size: 1.05rem; }
+.headline-loss .pill { margin: 0; height: 26px; font-size: .84rem; }
+.headline-loss .muted { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: .85rem; }
+/* TCG Live's own buttons, drawn inline in the copy-a-log steps */
+.live-btn { display: inline-flex; align-items: center; gap: 6px; vertical-align: middle; height: 26px; padding: 0 10px; margin: 0 2px;
+  background: #1d1f24; color: #fff; border-radius: 3px; font-weight: 700; font-size: .78rem; letter-spacing: .04em; text-transform: uppercase;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12); }
+.live-btn.icon-only { padding: 0 5px; }
+.live-icon { flex: none; }
 /* footer and policy pages */
 .site-footer { max-width: 1100px; margin: 40px auto 24px; padding: 0 16px; text-align: center; }
 .site-footer a { color: inherit; }

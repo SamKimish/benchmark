@@ -27,7 +27,7 @@ export default function UploadForm({ decks: initialDecks, hideNames = false }: {
   const [paste, setPaste] = useState('')
   const [over, setOver] = useState(false)
   const [busy, setBusy] = useState<string | null>(null)
-  const [done, setDone] = useState<Awaited<ReturnType<typeof saveGames>> | null>(null)
+  const [done, setDone] = useState<Omit<Awaited<ReturnType<typeof saveGames>>, 'ids'> | null>(null)
   const fileInput = useRef<HTMLInputElement>(null)
 
   function add(logs: { log: string; name: string; at: number }[]) {
