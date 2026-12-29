@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og'
 import { prettyArch } from '@/lib/format'
-import { ART, OG, OG_SIZE, ogArt, ogFonts } from '@/lib/og'
+import { OG, OG_SIZE, artFit, ogArt, ogFonts } from '@/lib/og'
 import { loadShare, myDeck } from './load'
 import { resultWord } from './SharedGameView'
 
@@ -19,8 +19,7 @@ export default async function Image({ params }: { params: Promise<{ token: strin
   const s = r?.snap
   const tone = s?.result === 'W' ? { row: OG.winRow, ink: OG.win } : s?.result === 'L' ? { row: OG.lossRow, ink: OG.loss } : { row: '#eef0f6', ink: OG.muted }
   const reasons = s ? (s.result === 'L' ? s.tags : s.win_tags).map((t) => t.name).slice(0, 3) : []
-  const art = ART.matches
-  const h = 200   // the artwork's own height, so it is never scaled
+  const art = artFit('matches', 153)   // Pikachu's tablet is 153px of its 200px picture: drawn at its own size
   return new ImageResponse(
     (
       <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', background: '#fff', fontFamily: 'Jost', color: OG.ink }}>
@@ -51,7 +50,7 @@ export default async function Image({ params }: { params: Promise<{ token: strin
             <img src={ball} width={56} height={57} alt="" />
             <div style={{ fontSize: 50, fontWeight: 700, letterSpacing: -1.5 }}>BenchMark</div>
           </div>
-          <img src={pikachu} alt="" width={art.w * h / 200} height={h} style={{ position: 'absolute', right: 72, bottom: 120 - (200 - art.bottom) * h / 200 }} />
+          <img src={pikachu} alt="" width={art.width} height={art.height} style={{ position: 'absolute', right: 72, bottom: 120 - art.sink }} />
         </div>
       </div>
     ),

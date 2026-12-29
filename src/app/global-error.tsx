@@ -8,7 +8,7 @@ export default function GlobalError({ reset }: { error: Error & { digest?: strin
       <body>
         <main>
           <div className="dead-end">
-            <img src="/header/settings.png" alt="" width={304} height={200} className="dead-end-art" />
+            <span className="dead-end-art"><img src="/header/settings.png" alt="" width={304} height={200} /></span>
             <div className="dead-end-text">
               <p className="dead-end-code">Something went wrong</p>
               <h1>BenchMark didn&apos;t load</h1>

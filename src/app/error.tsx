@@ -10,7 +10,7 @@ export default function ErrorPage({ error, reset }: { error: Error & { digest?: 
   useEffect(() => { console.error(error) }, [error])
   return (
     <div className="dead-end">
-      <img src="/header/settings.png" alt="" width={304} height={200} className="dead-end-art" />
+      <span className="dead-end-art"><img src="/header/settings.png" alt="" width={304} height={200} /></span>
       <div className="dead-end-text">
         <p className="dead-end-code">Something went wrong</p>
         <h1>This page didn&apos;t load</h1>

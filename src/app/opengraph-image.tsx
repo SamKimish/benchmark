@@ -1,5 +1,5 @@
 import { ImageResponse } from 'next/og'
-import { ART, OG, OG_SIZE, ogArt, ogFonts } from '@/lib/og'
+import { OG, OG_SIZE, artFit, ogArt, ogFonts } from '@/lib/og'
 
 export const alt = 'BenchMark: see where your Pokémon TCG Live games are won and lost'
 export const size = OG_SIZE
@@ -15,7 +15,7 @@ const TILES = [
 /** The site's preview card: the BenchMark name, what it does, and the four nav scenes standing on the red line. */
 export default async function Image() {
   const [fonts, ball, ...arts] = await Promise.all([ogFonts(), ogArt('ball'), ...TILES.map((t) => ogArt(t.art))])
-  const h = 200   // the artwork's own height, so it is never scaled
+  const tablet = 148   // every tablet this high, as in the nav; the tallest-tablet scene (Tournaments) stays at its own size
   return new ImageResponse(
     (
       <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', background: OG.bg, fontFamily: 'Jost', color: OG.ink }}>
@@ -29,11 +29,10 @@ export default async function Image() {
           </div>
           <div style={{ display: 'flex', alignItems: 'flex-end', marginTop: 36 }}>
             {TILES.map((t, i) => {
-              const a = ART[t.art]
-              const scale = h / 200
+              const f = artFit(t.art, tablet)
               return (
                 <div key={t.art} style={{ flex: 1, display: 'flex', justifyContent: 'center' }}>
-                  <img src={arts[i]} alt="" width={a.w * scale} height={h} style={{ marginBottom: -(200 - a.bottom) * scale }} />
+                  <img src={arts[i]} alt="" width={f.width} height={f.height} style={{ marginBottom: -f.sink }} />
                 </div>
               )
             })}

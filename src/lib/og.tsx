@@ -23,9 +23,20 @@ export async function ogArt(name: string) {
   return `data:image/png;base64,${buf.toString('base64')}`
 }
 
-/** Header art widths at their natural 200px height, and where each picture's tablet ends (see SiteNav's TABLET). */
-export const ART: Record<string, { w: number; bottom: number }> = {
-  matches: { w: 262, bottom: 200 }, review: { w: 304, bottom: 198 }, decks: { w: 376, bottom: 200 }, tournaments: { w: 255, bottom: 198 },
+/**
+ * Header art widths at their natural 200px height, and where each picture's tablet starts and ends (SiteNav's
+ * TABLET), so a card can draw every tablet the same height on the red line, as the nav does.
+ */
+export const ART: Record<string, { w: number; top: number; bottom: number }> = {
+  matches: { w: 262, top: 47, bottom: 200 }, review: { w: 304, top: 20, bottom: 198 },
+  decks: { w: 376, top: 20, bottom: 200 }, tournaments: { w: 255, top: 50, bottom: 198 },
+}
+
+/** Size and offset for a scene whose tablet should be `tablet` px high with its foot on the line. */
+export function artFit(name: string, tablet: number) {
+  const a = ART[name]
+  const scale = tablet / (a.bottom - a.top)
+  return { width: Math.round(a.w * scale), height: Math.round(200 * scale), sink: Math.round((200 - a.bottom) * scale) }
 }
 
 export const OG = { ink: '#1b1f2a', muted: '#5d6475', bg: '#f6f7fb', red: '#d6342c', win: '#1f8a4c', loss: '#b3261e', winRow: '#d3f5e2', lossRow: '#fbdcdc' }

@@ -1041,7 +1041,11 @@ details.day[open] .match-row:nth-child(n+6) { animation-delay: 200ms; }
 
 /* dead ends (404, a page that failed to load): one of Clint's scenes standing on the red line, with a way back */
 .dead-end { display: grid; grid-template-columns: auto minmax(0, 520px); gap: 40px; align-items: end; justify-content: center; margin: 24px auto 40px; }
-.dead-end-art { height: 200px; width: auto; display: block; border-bottom: 5px solid var(--line-red); padding: 0 12px; animation: dead-end-in .6s var(--ease) both; }
+/* --sink: how many of the picture's 200px hang below its tablet; the red line runs at the tablet's foot, behind the art */
+.dead-end-art { --h: 200px; position: relative; display: block; padding: 0 12px; animation: dead-end-in .6s var(--ease) both; }
+.dead-end-art::before { content: ''; position: absolute; left: 0; right: 0; height: 5px; background: var(--line-red);
+  bottom: calc(var(--h) * var(--sink, 0) / 200 - 5px); }
+.dead-end-art img { position: relative; display: block; height: var(--h); width: auto; }
 .dead-end-text { padding-bottom: 6px; animation: dead-end-in .6s var(--ease) 80ms both; }
 .dead-end-text h1 { margin-bottom: 8px; }
 .dead-end-text .row { margin-top: 18px; }
@@ -1049,7 +1053,7 @@ details.day[open] .match-row:nth-child(n+6) { animation-delay: 200ms; }
 @keyframes dead-end-in { from { opacity: 0; transform: translateY(12px); } }
 @media (max-width: 640px) {
   .dead-end { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 20px; }
-  .dead-end-art { height: 150px; }
+  .dead-end-art { --h: 150px; }
   .dead-end-text .row { justify-content: center; }
 }
 @media (prefers-reduced-motion: reduce) { .dead-end-art, .dead-end-text { animation: none; } }
