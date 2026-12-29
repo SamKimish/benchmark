@@ -20,8 +20,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
       - run: node scripts/build-cards.mjs
       - run: node scripts/build-archetypes.mjs
+      # New data must not break the parser or deck naming: if the tests fail, nothing is committed
+      - run: npm ci
+      - run: npm test
       - name: Commit if changed
         run: |
           git add public/cards.json src/lib/limitless-archetypes.json src/lib/parser/retreat-locks.json src/lib/parser/ability-mons.json src/lib/parser/evolves-from.json

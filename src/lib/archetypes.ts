@@ -78,9 +78,13 @@ export const fallbackSpriteUrl = (slug: string): string | null => {
  */
 export function matchArchetypes(pokemonNames: string[], limit = 6, hammer = false): Archetype[] {
   const seen = new Set(pokemonNames.flatMap((n) => [cardSlug(n), ownedSlug(n)]))
+  // Pokémon named after their trainer ('stevens-metagross'): an archetype naming the owned form beats the plain one,
+  // however the two rank on Limitless that week
+  const owned = new Set(pokemonNames.map(ownedSlug).filter((s, i) => s !== cardSlug(pokemonNames[i])))
+  const ownedHits = (a: Archetype) => a.key.split(',').filter((p) => owned.has(p)).length
   const hits = LIMITLESS
     .filter((a) => a.key.split(',').every((p) => seen.has(p)))
-    .sort((x, y) => y.key.split(',').length - x.key.split(',').length || y.count - x.count)
+    .sort((x, y) => y.key.split(',').length - x.key.split(',').length || ownedHits(y) - ownedHits(x) || y.count - x.count)
     .slice(0, limit)
   if (!hammer) return hits
   const hammered = hits.map((a) => ({ ...a, id: `${a.id}-hammer`, key: withHammer(a.key), name: `${a.name} + Hammers` }))
