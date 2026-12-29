@@ -1,0 +1,173 @@
+Setup
+BenchHero chose tails for the opening coin flip.
+BenchHero won the coin toss.
+BenchHero decided to go first.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Maximum Belt, Team Rocket's Tarountula, Team Rocket's Factory, Team Rocket's Mewtwo ex, Basic Grass Energy, Team Rocket's Ariana, Team Rocket's Energy
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero played Team Rocket's Mewtwo ex to the Active Spot.
+BenchHero played Team Rocket's Tarountula to the Bench.
+BenchRival played Pidgey to the Active Spot.
+BenchRival played Charmander to the Bench.
+
+Turn # 1 - BenchHero's Turn
+BenchHero drew Team Rocket's Ariana.
+BenchHero attached Team Rocket's Energy to Team Rocket's Mewtwo ex in the Active Spot.
+BenchHero ended their turn.
+
+Turn # 2 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Cleffa to the Bench.
+BenchRival played Charmander to the Bench.
+BenchRival attached Basic Fire Energy to Charmander on the Bench.
+BenchRival attached Technical Machine: Evolution to Pidgey in the Active Spot.
+BenchRival played Mew ex to the Bench.
+BenchRival ended their turn.
+Technical Machine: Evolution was activated.
+- Technical Machine: Evolution was discarded from BenchRival's Pidgey.
+
+Turn # 3 - BenchHero's Turn
+BenchHero drew Basic Grass Energy.
+BenchHero attached Basic Grass Energy to Team Rocket's Mewtwo ex in the Active Spot.
+BenchHero played Team Rocket's Factory to the Stadium spot.
+BenchHero attached Maximum Belt to Team Rocket's Mewtwo ex in the Active Spot.
+BenchHero played Team Rocket's Ariana.
+- BenchHero drew 6 cards.
+   • Team Rocket's Factory, Brave Bangle, Team Rocket's Spidops, Team Rocket's Sneasel, Ultra Ball, Basic Grass Energy
+BenchHero played Team Rocket's Factory.
+- BenchHero drew 2 cards.
+   • Earthen Vessel, Ultra Ball
+BenchHero played Earthen Vessel.
+- BenchHero discarded Basic Grass Energy.
+- BenchHero drew 2 cards.
+   • Basic Grass Energy, Basic Psychic Energy
+- BenchHero shuffled their deck.
+BenchHero evolved Team Rocket's Tarountula to Team Rocket's Spidops on the Bench.
+BenchHero played Team Rocket's Sneasel to the Bench.
+BenchHero's Team Rocket's Spidops used Charging Up.
+- BenchHero attached Basic Grass Energy to Team Rocket's Spidops on the Bench.
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Basic Grass Energy, Basic Grass Energy
+- BenchHero drew Team Rocket's Tarountula.
+- BenchHero shuffled their deck.
+BenchHero played Team Rocket's Tarountula to the Bench.
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Team Rocket's Factory, Basic Psychic Energy
+- BenchHero drew Team Rocket's Articuno.
+- BenchHero shuffled their deck.
+BenchHero played Team Rocket's Articuno to the Bench.
+BenchHero's Team Rocket's Mewtwo ex used Erasure Ball on BenchRival’s Pidgey for 160 damage.
+- Damage breakdown:
+   • Base damage: 160 damage
+   • 0 Pokémon: 0 damage
+   • Total damage: 160 damage
+
+BenchRival's Pidgey was Knocked Out!
+BenchHero took a Prize card.
+Earthen Vessel was added to BenchHero's hand.
+BenchRival's Mew ex is now in the Active Spot.
+
+Turn # 4 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival attached Basic Fire Energy to Mew ex in the Active Spot.
+BenchRival ended their turn.
+
+Turn # 5 - BenchHero's Turn
+BenchHero drew Team Rocket's Proton.
+BenchHero played Earthen Vessel.
+- BenchHero discarded Team Rocket's Proton.
+- BenchHero drew Basic Psychic Energy.
+- BenchHero shuffled their deck.
+BenchHero attached Brave Bangle to Team Rocket's Spidops on the Bench.
+BenchHero played Team Rocket's Ariana.
+- BenchHero drew 7 cards.
+   • Team Rocket's Energy, Super Rod, Team Rocket's Tarountula, Team Rocket's Energy, Team Rocket's Transceiver, Team Rocket's Proton, Team Rocket's Ariana
+BenchHero played Team Rocket's Factory.
+- BenchHero drew 2 cards.
+   • Earthen Vessel, Team Rocket's Ariana
+BenchHero played Team Rocket's Transceiver.
+- BenchHero drew Team Rocket's Giovanni.
+- BenchHero shuffled their deck.
+BenchHero's Team Rocket's Spidops used Charging Up.
+- BenchHero attached Basic Grass Energy to Team Rocket's Spidops on the Bench.
+BenchHero attached Basic Psychic Energy to Team Rocket's Spidops on the Bench.
+BenchHero played Team Rocket's Tarountula to the Bench.
+BenchHero's Team Rocket's Mewtwo ex used Erasure Ball on BenchRival’s Mew ex for 210 damage.
+- Damage breakdown:
+   • Base damage: 160 damage
+   • (Pokémon Tool) Maximum Belt: 50 damage
+   • 0 Pokémon: 0 damage
+   • Total damage: 210 damage
+
+BenchRival's Mew ex was Knocked Out!
+Basic Fire Energy was discarded from BenchRival's Mew ex.
+BenchHero took 2 Prize cards.
+Team Rocket's Archer was added to BenchHero's hand.
+Team Rocket's Factory was added to BenchHero's hand.
+BenchRival's Charmander is now in the Active Spot.
+
+Turn # 6 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival attached Basic Fire Energy to Charmander in the Active Spot.
+BenchRival's Charmander used Steady Firebreathing on BenchHero’s Team Rocket's Mewtwo ex for 30 damage.
+
+Turn # 7 - BenchHero's Turn
+BenchHero drew Team Rocket's Factory.
+BenchHero played Earthen Vessel.
+- BenchHero discarded Team Rocket's Proton.
+- BenchHero shuffled their deck.
+BenchHero played Super Rod.
+- BenchHero shuffled Basic Grass Energy into their deck.
+BenchHero attached Team Rocket's Energy to Team Rocket's Sneasel on the Bench.
+BenchHero played Team Rocket's Ariana.
+- BenchHero drew 2 cards.
+   • Team Rocket's Tarountula, Ultra Ball
+BenchHero played Team Rocket's Factory.
+- BenchHero drew 2 cards.
+   • Team Rocket's Wobbuffet, Team Rocket's Mewtwo ex
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Team Rocket's Factory, Team Rocket's Tarountula
+- BenchHero drew Team Rocket's Spidops.
+- BenchHero shuffled their deck.
+BenchHero evolved Team Rocket's Tarountula to Team Rocket's Spidops on the Bench.
+BenchHero's Team Rocket's Spidops used Charging Up.
+- BenchHero attached Basic Psychic Energy to Team Rocket's Spidops on the Bench.
+BenchHero's Team Rocket's Mewtwo ex used Erasure Ball on BenchRival’s Charmander for 160 damage.
+- Damage breakdown:
+   • Base damage: 160 damage
+   • 0 Pokémon: 0 damage
+   • Total damage: 160 damage
+
+BenchRival's Charmander was Knocked Out!
+- 2 cards were discarded from BenchRival's Charmander.
+   • Basic Fire Energy, Basic Fire Energy
+BenchHero took a Prize card.
+Team Rocket's Giovanni was added to BenchHero's hand.
+BenchRival's Charmander is now in the Active Spot.
+
+Turn # 8 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival didn't take an action in time.
+
+Turn # 9 - BenchHero's Turn
+BenchHero drew Basic Grass Energy.
+BenchHero's Team Rocket's Mewtwo ex used Erasure Ball on BenchRival’s Charmander for 160 damage.
+- Damage breakdown:
+   • Base damage: 160 damage
+   • 0 Pokémon: 0 damage
+   • Total damage: 160 damage
+
+BenchRival's Charmander was Knocked Out!
+BenchHero took a Prize card.
+Team Rocket's Giovanni was added to BenchHero's hand.
+BenchRival's Cleffa is now in the Active Spot.
+
+Turn # 10 - BenchRival's Turn
+BenchRival drew a card.
+Opponent was inactive for too long. BenchHero wins.
+

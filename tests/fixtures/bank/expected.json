@@ -1,0 +1,2350 @@
+{
+ "01-starmie-mega+froslass-mega-vs-lucario-mega-W.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "W",
+  "went_first": false,
+  "won_flip": false,
+  "my_archetype": "starmie-mega,froslass-mega",
+  "opp_archetype": "lucario-mega,crushing-hammer",
+  "opening_active": "Staryu",
+  "opening_hand": [
+   "Risky Ruins",
+   "Ignition Energy",
+   "Lillie's Determination",
+   "Basic Darkness Energy",
+   "Salvatore",
+   "Buddy-Buddy Poffin",
+   "Ultra Ball"
+  ],
+  "mulligans": 1,
+  "opp_mulligans": 2,
+  "line_basics_by_t1": 3,
+  "line_basics_by_t2": 4,
+  "first_attacker_turn": 2,
+  "my_turns": 7,
+  "opp_turns": 7,
+  "prizes_taken": 4,
+  "prizes_given": 4,
+  "first_prize": "Opponent",
+  "support_ex_benched": [
+   "Meowth ex"
+  ],
+  "support_ex_kod": [],
+  "early_line_kos": 1,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 3,
+  "end_reason": "Opponent conceded",
+  "tags": [
+   "Mulligan",
+   "Line KO'd early",
+   "Energy denied",
+   "Hand disrupted",
+   "Missed attacks"
+  ],
+  "win_tags": [
+   "Fast setup",
+   "Opp mulligan",
+   "Item locked them"
+  ],
+  "max_deficit": 3,
+  "first_given_prizes": 1,
+  "first_taken_prizes": 1,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    4,
+    4
+   ]
+  ],
+  "prize_takers": {
+   "Mega Starmie ex": 1,
+   "Mega Froslass ex": 3
+  },
+  "closer": null,
+  "opp_cards": [
+   "Boss's Orders",
+   "Buddy-Buddy Poffin",
+   "Crushing Hammer",
+   "Dudunsparce",
+   "Dunsparce",
+   "Fighting Gong",
+   "Gravity Mountain",
+   "Hilda",
+   "Jamming Tower",
+   "Lillie's Determination",
+   "Lunatone",
+   "Night Stretcher",
+   "Poké Pad",
+   "Premium Power Pro",
+   "Riolu",
+   "Rocky Fighting Energy",
+   "Solrock",
+   "Unfair Stamp"
+  ],
+  "opp_pokemon": [
+   "Dudunsparce",
+   "Dudunsparce ex",
+   "Dunsparce",
+   "Lunatone",
+   "Mega Lucario ex",
+   "Riolu",
+   "Solrock"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "medium",
+   "opp_archetype": "high",
+   "tags": {
+    "Mulligan": "high",
+    "Line KO'd early": "high",
+    "Energy denied": "high",
+    "Hand disrupted": "medium",
+    "Missed attacks": "high"
+   },
+   "win_tags": {
+    "Fast setup": "high",
+    "Opp mulligan": "high",
+    "Item locked them": "high"
+   }
+  },
+  "warnings": []
+ },
+ "02-gardevoir+jellicent-vs-dragapult-W.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "W",
+  "went_first": true,
+  "won_flip": false,
+  "my_archetype": "clefairy",
+  "opp_archetype": "dragapult,dusknoir",
+  "opening_active": "Munkidori",
+  "opening_hand": [
+   "Ultra Ball",
+   "Technical Machine: Evolution",
+   "Rare Candy",
+   "Munkidori",
+   "Basic Psychic Energy",
+   "Earthen Vessel",
+   "Iono"
+  ],
+  "mulligans": 0,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 0,
+  "line_basics_by_t2": 0,
+  "first_attacker_turn": null,
+  "my_turns": 5,
+  "opp_turns": 4,
+  "prizes_taken": 6,
+  "prizes_given": 2,
+  "first_prize": "Me",
+  "support_ex_benched": [
+   "Fezandipiti ex",
+   "Lillie's Clefairy ex"
+  ],
+  "support_ex_kod": [
+   "Fezandipiti ex"
+  ],
+  "early_line_kos": 0,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 0,
+  "end_reason": "Prizes",
+  "tags": [
+   "Slow start",
+   "Support ex KO'd",
+   "Item locked"
+  ],
+  "win_tags": [
+   "KO'd their support ex",
+   "Disrupted their hand"
+  ],
+  "max_deficit": 1,
+  "first_given_prizes": 2,
+  "first_taken_prizes": 1,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    6,
+    2
+   ]
+  ],
+  "prize_takers": {
+   "Munkidori": 1,
+   "Mew ex": 5
+  },
+  "closer": "Mew ex",
+  "opp_cards": [
+   "Boss's Orders",
+   "Buddy-Buddy Poffin",
+   "Dreepy",
+   "Duskull",
+   "Fezandipiti ex",
+   "Hawlucha",
+   "Jamming Tower",
+   "Latias ex",
+   "Lillie's Determination",
+   "Luminous Energy",
+   "Nest Ball",
+   "Ultra Ball"
+  ],
+  "opp_pokemon": [
+   "Budew",
+   "Dragapult ex",
+   "Drakloak",
+   "Dreepy",
+   "Duskull",
+   "Fezandipiti ex",
+   "Hawlucha",
+   "Latias ex"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "low",
+   "opp_archetype": "medium",
+   "tags": {
+    "Slow start": "medium",
+    "Support ex KO'd": "high",
+    "Item locked": "high"
+   },
+   "win_tags": {
+    "KO'd their support ex": "high",
+    "Disrupted their hand": "medium"
+   }
+  },
+  "warnings": []
+ },
+ "03-dragapult+dusknoir-vs-trumbeak-W.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "W",
+  "went_first": false,
+  "won_flip": true,
+  "my_archetype": "dragapult,dusknoir,crushing-hammer",
+  "opp_archetype": null,
+  "opening_active": "Budew",
+  "opening_hand": [
+   "Drakloak",
+   "Drakloak",
+   "Drakloak",
+   "Budew",
+   "Dreepy",
+   "Jamming Tower",
+   "Crispin"
+  ],
+  "mulligans": 0,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 3,
+  "line_basics_by_t2": 3,
+  "first_attacker_turn": 3,
+  "my_turns": 6,
+  "opp_turns": 6,
+  "prizes_taken": 6,
+  "prizes_given": 3,
+  "first_prize": "Me",
+  "support_ex_benched": [],
+  "support_ex_kod": [],
+  "early_line_kos": 0,
+  "dive_placements": 4,
+  "dive_converted": 4,
+  "idle_turns_after_online": 0,
+  "end_reason": "Prizes",
+  "tags": [],
+  "win_tags": [
+   "Budew open",
+   "Took first KO on ex",
+   "Item locked them",
+   "Ability locked them",
+   "Hammers hit"
+  ],
+  "max_deficit": 0,
+  "first_given_prizes": 2,
+  "first_taken_prizes": 2,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    6,
+    3
+   ]
+  ],
+  "prize_takers": {
+   "Dragapult ex": 5,
+   "Dusknoir": 1
+  },
+  "closer": "Dragapult ex",
+  "opp_cards": [
+   "Battle Cage",
+   "Buddy-Buddy Poffin",
+   "Dawn",
+   "Fan Rotom",
+   "Fighting Gong",
+   "Lillie's Determination",
+   "Lunatone",
+   "Pikipek",
+   "Poké Pad",
+   "Psyduck",
+   "Sacred Ash",
+   "Solrock"
+  ],
+  "opp_pokemon": [
+   "Fan Rotom",
+   "Lunatone",
+   "Pikipek",
+   "Psyduck",
+   "Solrock",
+   "Toucannon",
+   "Trumbeak"
+  ],
+  "hammers_played": 2,
+  "hammer_heads": 2,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "high",
+   "opp_archetype": "low",
+   "tags": {},
+   "win_tags": {
+    "Budew open": "medium",
+    "Took first KO on ex": "medium",
+    "Item locked them": "high",
+    "Ability locked them": "high",
+    "Hammers hit": "high"
+   }
+  },
+  "warnings": [
+   {
+    "code": "no_opp_archetype"
+   }
+  ]
+ },
+ "04-dragapult+dusknoir-vs-slowking-L.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "L",
+  "went_first": false,
+  "won_flip": false,
+  "my_archetype": "dragapult,dusknoir,crushing-hammer",
+  "opp_archetype": "slowking",
+  "opening_active": "Dreepy",
+  "opening_hand": [
+   "Crushing Hammer",
+   "Munkidori",
+   "Dreepy",
+   "Boss's Orders",
+   "Boss's Orders",
+   "Lillie's Determination",
+   "Poké Pad"
+  ],
+  "mulligans": 0,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 4,
+  "line_basics_by_t2": 4,
+  "first_attacker_turn": 13,
+  "my_turns": 14,
+  "opp_turns": 14,
+  "prizes_taken": 4,
+  "prizes_given": 4,
+  "first_prize": "Opponent",
+  "support_ex_benched": [
+   "Fezandipiti ex",
+   "Meowth ex"
+  ],
+  "support_ex_kod": [],
+  "early_line_kos": 3,
+  "dive_placements": 1,
+  "dive_converted": 0,
+  "idle_turns_after_online": 1,
+  "end_reason": "Deck out",
+  "tags": [
+   "Slow start",
+   "Line KO'd early",
+   "Gave up first KO on ex",
+   "Decked out"
+  ],
+  "win_tags": [
+   "KO'd their support ex",
+   "Item locked them",
+   "Ability locked them",
+   "Hammers hit",
+   "Disrupted their hand"
+  ],
+  "max_deficit": 4,
+  "first_given_prizes": 3,
+  "first_taken_prizes": 1,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    4,
+    4
+   ]
+  ],
+  "prize_takers": {
+   "Dusknoir": 1,
+   "Drakloak": 1,
+   "Dragapult ex": 2
+  },
+  "closer": null,
+  "opp_cards": [
+   "Boomerang Energy",
+   "Boss's Orders",
+   "Ciphermaniac's Codebreaking",
+   "Lillie's Clefairy ex",
+   "Lillie's Determination",
+   "Mega Kangaskhan ex",
+   "Meowth ex",
+   "Night Stretcher",
+   "Poké Pad",
+   "Slowpoke",
+   "Telepathic Psychic Energy"
+  ],
+  "opp_pokemon": [
+   "Latias ex",
+   "Lillie's Clefairy ex",
+   "Mega Kangaskhan ex",
+   "Meowth ex",
+   "Slowking",
+   "Slowpoke"
+  ],
+  "hammers_played": 3,
+  "hammer_heads": 2,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "high",
+   "opp_archetype": "high",
+   "tags": {
+    "Slow start": "high",
+    "Line KO'd early": "high",
+    "Gave up first KO on ex": "medium",
+    "Decked out": "high"
+   },
+   "win_tags": {
+    "KO'd their support ex": "high",
+    "Item locked them": "high",
+    "Ability locked them": "high",
+    "Hammers hit": "high",
+    "Disrupted their hand": "medium"
+   }
+  },
+  "warnings": []
+ },
+ "05-dragapult-vs-zoroark-W.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "W",
+  "went_first": false,
+  "won_flip": true,
+  "my_archetype": "dragapult,crushing-hammer",
+  "opp_archetype": "zoroark",
+  "opening_active": "Fezandipiti ex",
+  "opening_hand": [
+   "Basic Fire Energy",
+   "Risky Ruins",
+   "Boss's Orders",
+   "Ultra Ball",
+   "Dragapult ex",
+   "Dragapult ex",
+   "Fezandipiti ex"
+  ],
+  "mulligans": 0,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 2,
+  "line_basics_by_t2": 2,
+  "first_attacker_turn": null,
+  "my_turns": 2,
+  "opp_turns": 2,
+  "prizes_taken": 0,
+  "prizes_given": 0,
+  "first_prize": "None",
+  "support_ex_benched": [
+   "Fezandipiti ex",
+   "Meowth ex"
+  ],
+  "support_ex_kod": [],
+  "early_line_kos": 0,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 0,
+  "end_reason": "Opponent conceded",
+  "tags": [],
+  "win_tags": [
+   "Energy denied them",
+   "Opp early concede"
+  ],
+  "max_deficit": 0,
+  "first_given_prizes": null,
+  "first_taken_prizes": null,
+  "prize_states": [
+   [
+    0,
+    0
+   ]
+  ],
+  "prize_takers": {},
+  "closer": null,
+  "opp_cards": [
+   "N's Zekrom",
+   "N's Zorua"
+  ],
+  "opp_pokemon": [
+   "N's Zekrom",
+   "N's Zorua"
+  ],
+  "hammers_played": 1,
+  "hammer_heads": 1,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "medium",
+   "opp_archetype": "medium",
+   "tags": {},
+   "win_tags": {
+    "Energy denied them": "high",
+    "Opp early concede": "high"
+   }
+  },
+  "warnings": []
+ },
+ "06-dragapult-vs-absol-mega+kangaskhan-mega-L.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "L",
+  "went_first": false,
+  "won_flip": false,
+  "my_archetype": "dragapult",
+  "opp_archetype": "absol-mega,kangaskhan-mega",
+  "opening_active": "Dreepy",
+  "opening_hand": [
+   "Rosa's Encouragement",
+   "Munkidori",
+   "Fezandipiti ex",
+   "Drakloak",
+   "Risky Ruins",
+   "Night Stretcher",
+   "Dreepy"
+  ],
+  "mulligans": 0,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 1,
+  "line_basics_by_t2": 2,
+  "first_attacker_turn": null,
+  "my_turns": 2,
+  "opp_turns": 3,
+  "prizes_taken": 0,
+  "prizes_given": 0,
+  "first_prize": "None",
+  "support_ex_benched": [
+   "Fezandipiti ex",
+   "Meowth ex"
+  ],
+  "support_ex_kod": [],
+  "early_line_kos": 1,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 0,
+  "end_reason": "I conceded",
+  "tags": [
+   "Line KO'd early",
+   "Hand disrupted",
+   "Early concede"
+  ],
+  "win_tags": [],
+  "max_deficit": 0,
+  "first_given_prizes": null,
+  "first_taken_prizes": null,
+  "prize_states": [
+   [
+    0,
+    0
+   ]
+  ],
+  "prize_takers": {},
+  "closer": null,
+  "opp_cards": [
+   "Boss's Orders",
+   "Eri",
+   "Lumiose City",
+   "Mega Absol ex",
+   "Mega Kangaskhan ex",
+   "Munkidori",
+   "Pokégear 3.0"
+  ],
+  "opp_pokemon": [
+   "Latias ex",
+   "Mega Absol ex",
+   "Mega Kangaskhan ex",
+   "Munkidori"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "medium",
+   "opp_archetype": "high",
+   "tags": {
+    "Line KO'd early": "high",
+    "Hand disrupted": "medium",
+    "Early concede": "high"
+   },
+   "win_tags": {}
+  },
+  "warnings": []
+ },
+ "07-gardevoir+jellicent-vs-grimmsnarl+froslass-L.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "L",
+  "went_first": false,
+  "won_flip": true,
+  "my_archetype": null,
+  "opp_archetype": "grimmsnarl,froslass",
+  "opening_active": "Munkidori",
+  "opening_hand": [
+   "Rare Candy",
+   "Arven",
+   "Basic Psychic Energy",
+   "Ultra Ball",
+   "Switch",
+   "Basic Psychic Energy",
+   "Ultra Ball"
+  ],
+  "mulligans": 3,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 0,
+  "line_basics_by_t2": 0,
+  "first_attacker_turn": null,
+  "my_turns": 1,
+  "opp_turns": 2,
+  "prizes_taken": 0,
+  "prizes_given": 1,
+  "first_prize": "Opponent",
+  "support_ex_benched": [],
+  "support_ex_kod": [],
+  "early_line_kos": 0,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 0,
+  "end_reason": "Other",
+  "tags": [
+   "Mulligan"
+  ],
+  "win_tags": [],
+  "max_deficit": 1,
+  "first_given_prizes": 1,
+  "first_taken_prizes": null,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "prize_takers": {},
+  "closer": null,
+  "opp_cards": [
+   "Air Balloon",
+   "Arven",
+   "Bloodmoon Ursaluna ex",
+   "Buddy-Buddy Poffin",
+   "Marnie's Impidimp",
+   "Rare Candy",
+   "Secret Box",
+   "Spikemuth Gym"
+  ],
+  "opp_pokemon": [
+   "Bloodmoon Ursaluna ex",
+   "Marnie's Impidimp",
+   "Marnie's Morgrem",
+   "Snorunt"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "low",
+   "opp_archetype": "medium",
+   "tags": {
+    "Mulligan": "high"
+   },
+   "win_tags": {}
+  },
+  "warnings": [
+   {
+    "code": "no_my_archetype"
+   }
+  ]
+ },
+ "08-flareon+noctowl-vs-zoroark+absol-mega-W.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "W",
+  "went_first": true,
+  "won_flip": true,
+  "my_archetype": "flareon,noctowl",
+  "opp_archetype": "zoroark",
+  "opening_active": "Hoothoot",
+  "opening_hand": [
+   "Night Stretcher",
+   "Crispin",
+   "Night Stretcher",
+   "Basic Water Energy",
+   "Basic Fire Energy",
+   "Basic Water Energy",
+   "Basic Grass Energy"
+  ],
+  "mulligans": 1,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 2,
+  "line_basics_by_t2": 2,
+  "first_attacker_turn": 4,
+  "my_turns": 8,
+  "opp_turns": 8,
+  "prizes_taken": 4,
+  "prizes_given": 1,
+  "first_prize": "Me",
+  "support_ex_benched": [
+   "Fezandipiti ex"
+  ],
+  "support_ex_kod": [],
+  "early_line_kos": 0,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 1,
+  "end_reason": "Opponent conceded",
+  "tags": [
+   "Mulligan",
+   "Slow start",
+   "Retreat locked",
+   "Ability locked",
+   "Hand disrupted"
+  ],
+  "win_tags": [
+   "Outpaced them"
+  ],
+  "max_deficit": 0,
+  "first_given_prizes": 1,
+  "first_taken_prizes": 1,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    4,
+    1
+   ]
+  ],
+  "prize_takers": {
+   "Fan Rotom": 1,
+   "Noctowl": 1,
+   "Leafeon ex": 2
+  },
+  "closer": null,
+  "opp_cards": [
+   "Buddy-Buddy Poffin",
+   "Counter Catcher",
+   "Fezandipiti ex",
+   "Hero's Cape",
+   "Iono",
+   "Janine's Secret Art",
+   "Lillie's Determination",
+   "N's Reshiram",
+   "N's Zorua",
+   "Nest Ball",
+   "Pal Pad",
+   "Pecharunt ex",
+   "Team Rocket's Watchtower",
+   "Yveltal",
+   "a card"
+  ],
+  "opp_pokemon": [
+   "Fezandipiti ex",
+   "Mega Absol ex",
+   "Munkidori",
+   "N's Reshiram",
+   "N's Zoroark ex",
+   "N's Zorua",
+   "Pecharunt ex",
+   "Yveltal"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 4,
+  "ability_locked_by": [
+   "Team Rocket's Watchtower"
+  ],
+  "confidence": {
+   "my_archetype": "medium",
+   "opp_archetype": "high",
+   "tags": {
+    "Mulligan": "high",
+    "Slow start": "medium",
+    "Retreat locked": "medium",
+    "Ability locked": "high",
+    "Hand disrupted": "medium"
+   },
+   "win_tags": {
+    "Outpaced them": "low"
+   }
+  },
+  "warnings": []
+ },
+ "09-bronzong-vs-alakazam-W.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "W",
+  "went_first": true,
+  "won_flip": true,
+  "my_archetype": "lopunny-mega,bronzong",
+  "opp_archetype": "alakazam",
+  "opening_active": "Latias ex",
+  "opening_hand": [
+   "Lillie's Determination",
+   "Ultra Ball",
+   "Poké Pad",
+   "Telepathic Psychic Energy",
+   "Latias ex",
+   "Poké Pad",
+   "Lillie's Determination"
+  ],
+  "mulligans": 0,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 2,
+  "line_basics_by_t2": 2,
+  "first_attacker_turn": 2,
+  "my_turns": 2,
+  "opp_turns": 1,
+  "prizes_taken": 2,
+  "prizes_given": 1,
+  "first_prize": "Opponent",
+  "support_ex_benched": [
+   "Latias ex"
+  ],
+  "support_ex_kod": [],
+  "early_line_kos": 0,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 0,
+  "end_reason": "No benched Pokémon",
+  "tags": [
+   "Hand disrupted"
+  ],
+  "win_tags": [
+   "Fast setup"
+  ],
+  "max_deficit": 1,
+  "first_given_prizes": 1,
+  "first_taken_prizes": 1,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ]
+  ],
+  "prize_takers": {
+   "Dusclops": 1,
+   "Mega Lopunny ex": 1
+  },
+  "closer": "Mega Lopunny ex",
+  "opp_cards": [
+   "Abra",
+   "Dhelmise",
+   "Eri",
+   "Ultra Ball"
+  ],
+  "opp_pokemon": [
+   "Abra",
+   "Dhelmise"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "high",
+   "opp_archetype": "medium",
+   "tags": {
+    "Hand disrupted": "medium"
+   },
+   "win_tags": {
+    "Fast setup": "medium"
+   }
+  },
+  "warnings": []
+ },
+ "10-mewtwo+spidops-vs-charizard+pidgeot-W.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "W",
+  "went_first": true,
+  "won_flip": true,
+  "my_archetype": "mewtwo,spidops",
+  "opp_archetype": "charmeleon",
+  "opening_active": "Team Rocket's Mewtwo ex",
+  "opening_hand": [
+   "Maximum Belt",
+   "Team Rocket's Tarountula",
+   "Team Rocket's Factory",
+   "Team Rocket's Mewtwo ex",
+   "Basic Grass Energy",
+   "Team Rocket's Ariana",
+   "Team Rocket's Energy"
+  ],
+  "mulligans": 0,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 2,
+  "line_basics_by_t2": 3,
+  "first_attacker_turn": 2,
+  "my_turns": 5,
+  "opp_turns": 5,
+  "prizes_taken": 5,
+  "prizes_given": 0,
+  "first_prize": "Me",
+  "support_ex_benched": [],
+  "support_ex_kod": [],
+  "early_line_kos": 0,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 0,
+  "end_reason": "Opponent timed out",
+  "tags": [],
+  "win_tags": [
+   "Fast setup"
+  ],
+  "max_deficit": 0,
+  "first_given_prizes": null,
+  "first_taken_prizes": 1,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "prize_takers": {
+   "Team Rocket's Mewtwo ex": 5
+  },
+  "closer": null,
+  "opp_cards": [
+   "Charmander",
+   "Cleffa",
+   "Mew ex",
+   "Pidgey",
+   "Technical Machine: Evolution"
+  ],
+  "opp_pokemon": [
+   "Charmander",
+   "Cleffa",
+   "Mew ex",
+   "Pidgey"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "high",
+   "opp_archetype": "low",
+   "tags": {},
+   "win_tags": {
+    "Fast setup": "medium"
+   }
+  },
+  "warnings": []
+ },
+ "11-starmie-mega+froslass-mega-vs-excadrill-mega-L.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "L",
+  "went_first": false,
+  "won_flip": true,
+  "my_archetype": "starmie-mega,froslass-mega",
+  "opp_archetype": "excadrill-mega",
+  "opening_active": "Staryu",
+  "opening_hand": [
+   "Snorunt",
+   "Buddy-Buddy Poffin",
+   "Snorunt",
+   "Night Stretcher",
+   "Basic Darkness Energy",
+   "Poké Pad",
+   "Staryu"
+  ],
+  "mulligans": 0,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 5,
+  "line_basics_by_t2": 5,
+  "first_attacker_turn": 3,
+  "my_turns": 4,
+  "opp_turns": 4,
+  "prizes_taken": 0,
+  "prizes_given": 4,
+  "first_prize": "Opponent",
+  "support_ex_benched": [],
+  "support_ex_kod": [],
+  "early_line_kos": 0,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 1,
+  "end_reason": "I conceded",
+  "tags": [
+   "Outpaced"
+  ],
+  "win_tags": [
+   "Item locked them"
+  ],
+  "max_deficit": 4,
+  "first_given_prizes": 1,
+  "first_taken_prizes": null,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    4
+   ]
+  ],
+  "prize_takers": {},
+  "closer": null,
+  "opp_cards": [
+   "Air Balloon",
+   "Beldum",
+   "Boss's Orders",
+   "Buddy-Buddy Poffin",
+   "Gravity Mountain",
+   "Team Rocket's Petrel",
+   "Team Rocket's Transceiver",
+   "Ultra Ball"
+  ],
+  "opp_pokemon": [
+   "Beldum",
+   "Drilbur",
+   "Genesect ex",
+   "Mega Excadrill ex",
+   "Metagross",
+   "Metang"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "high",
+   "opp_archetype": "medium",
+   "tags": {
+    "Outpaced": "low"
+   },
+   "win_tags": {
+    "Item locked them": "high"
+   }
+  },
+  "warnings": []
+ },
+ "12-gardevoir+frillish-vs-dragapult+dusknoir-L.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "L",
+  "went_first": false,
+  "won_flip": true,
+  "my_archetype": "clefairy",
+  "opp_archetype": "dragapult,dusknoir",
+  "opening_active": "Ralts",
+  "opening_hand": [
+   "Super Rod",
+   "Basic Darkness Energy",
+   "Jellicent ex",
+   "Ralts",
+   "Basic Psychic Energy",
+   "Basic Psychic Energy",
+   "Night Stretcher"
+  ],
+  "mulligans": 0,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 0,
+  "line_basics_by_t2": 1,
+  "first_attacker_turn": null,
+  "my_turns": 2,
+  "opp_turns": 3,
+  "prizes_taken": 1,
+  "prizes_given": 3,
+  "first_prize": "Me",
+  "support_ex_benched": [
+   "Lillie's Clefairy ex"
+  ],
+  "support_ex_kod": [
+   "Lillie's Clefairy ex"
+  ],
+  "early_line_kos": 0,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 0,
+  "end_reason": "Other",
+  "tags": [
+   "Support ex KO'd"
+  ],
+  "win_tags": [],
+  "max_deficit": 2,
+  "first_given_prizes": 3,
+  "first_taken_prizes": 1,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "prize_takers": {
+   "Ability or effect": 1
+  },
+  "closer": null,
+  "opp_cards": [
+   "Buddy-Buddy Poffin",
+   "Dawn",
+   "Duskull",
+   "Jamming Tower",
+   "Latias ex",
+   "Lillie's Determination",
+   "Luminous Energy",
+   "Poké Pad"
+  ],
+  "opp_pokemon": [
+   "Dragapult ex",
+   "Drakloak",
+   "Dreepy",
+   "Dusclops",
+   "Duskull",
+   "Latias ex"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "low",
+   "opp_archetype": "medium",
+   "tags": {
+    "Support ex KO'd": "high"
+   },
+   "win_tags": {}
+  },
+  "warnings": []
+ },
+ "13-hydreigon-vs-ceruledge-W.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "W",
+  "went_first": false,
+  "won_flip": false,
+  "my_archetype": "deino",
+  "opp_archetype": "ceruledge",
+  "opening_active": "Fan Rotom",
+  "opening_hand": [
+   "Energy Switch",
+   "Basic Grass Energy",
+   "Fan Rotom",
+   "Carmine",
+   "Tera Orb",
+   "Nest Ball",
+   "Bloodmoon Ursaluna ex"
+  ],
+  "mulligans": 0,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 1,
+  "line_basics_by_t2": 1,
+  "first_attacker_turn": null,
+  "my_turns": 3,
+  "opp_turns": 3,
+  "prizes_taken": 1,
+  "prizes_given": 1,
+  "first_prize": "Opponent",
+  "support_ex_benched": [],
+  "support_ex_kod": [],
+  "early_line_kos": 0,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 0,
+  "end_reason": "Opponent conceded",
+  "tags": [
+   "Slow start"
+  ],
+  "win_tags": [
+   "Outpaced them"
+  ],
+  "max_deficit": 1,
+  "first_given_prizes": 1,
+  "first_taken_prizes": 1,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "prize_takers": {
+   "Hydreigon ex": 1
+  },
+  "closer": null,
+  "opp_cards": [
+   "Carmine",
+   "Charcadet",
+   "Earthen Vessel",
+   "Fezandipiti ex",
+   "Fighting Gong",
+   "Jet Energy",
+   "Legacy Energy",
+   "Nest Ball",
+   "Pal Pad",
+   "Solrock",
+   "Squawkabilly ex",
+   "Ultra Ball"
+  ],
+  "opp_pokemon": [
+   "Charcadet",
+   "Fezandipiti ex",
+   "Lunatone",
+   "Solrock",
+   "Squawkabilly ex"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "low",
+   "opp_archetype": "medium",
+   "tags": {
+    "Slow start": "medium"
+   },
+   "win_tags": {
+    "Outpaced them": "low"
+   }
+  },
+  "warnings": []
+ },
+ "14-gardevoir+frillish-vs-mewtwo+spidops-W.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "W",
+  "went_first": false,
+  "won_flip": false,
+  "my_archetype": "gardevoir",
+  "opp_archetype": "sneasel",
+  "opening_active": "Munkidori",
+  "opening_hand": [
+   "Basic Psychic Energy",
+   "Basic Psychic Energy",
+   "Ralts",
+   "Munkidori",
+   "Iono",
+   "Earthen Vessel",
+   "Rare Candy"
+  ],
+  "mulligans": 0,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 0,
+  "line_basics_by_t2": 0,
+  "first_attacker_turn": 2,
+  "my_turns": 3,
+  "opp_turns": 4,
+  "prizes_taken": 2,
+  "prizes_given": 1,
+  "first_prize": "Me",
+  "support_ex_benched": [
+   "Fezandipiti ex"
+  ],
+  "support_ex_kod": [],
+  "early_line_kos": 0,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 0,
+  "end_reason": "Opponent conceded",
+  "tags": [],
+  "win_tags": [
+   "Fast setup"
+  ],
+  "max_deficit": 0,
+  "first_given_prizes": 1,
+  "first_taken_prizes": 1,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ]
+  ],
+  "prize_takers": {
+   "Drifloon": 1,
+   "Munkidori": 1
+  },
+  "closer": null,
+  "opp_cards": [
+   "Artazon",
+   "Night Stretcher",
+   "Team Rocket's Articuno",
+   "Team Rocket's Energy",
+   "Team Rocket's Factory",
+   "Team Rocket's Giovanni",
+   "Team Rocket's Sneasel",
+   "Team Rocket's Tarountula"
+  ],
+  "opp_pokemon": [
+   "Team Rocket's Articuno",
+   "Team Rocket's Sneasel",
+   "Team Rocket's Tarountula"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "low",
+   "opp_archetype": "low",
+   "tags": {},
+   "win_tags": {
+    "Fast setup": "medium"
+   }
+  },
+  "warnings": []
+ },
+ "15-lucario-mega-vs-venusaur-mega-W.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "W",
+  "went_first": false,
+  "won_flip": true,
+  "my_archetype": "lucario-mega",
+  "opp_archetype": "bayleef",
+  "opening_active": "Riolu",
+  "opening_hand": [
+   "Fighting Gong",
+   "Basic Fighting Energy",
+   "Ultra Ball",
+   "Mega Lucario ex",
+   "Team Rocket's Watchtower",
+   "Riolu",
+   "Switch"
+  ],
+  "mulligans": 0,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 2,
+  "line_basics_by_t2": 2,
+  "first_attacker_turn": 2,
+  "my_turns": 3,
+  "opp_turns": 3,
+  "prizes_taken": 6,
+  "prizes_given": 1,
+  "first_prize": "Me",
+  "support_ex_benched": [],
+  "support_ex_kod": [],
+  "early_line_kos": 0,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 0,
+  "end_reason": "Prizes",
+  "tags": [],
+  "win_tags": [
+   "Fast setup",
+   "KO'd their support ex",
+   "Disrupted their hand"
+  ],
+  "max_deficit": 0,
+  "first_given_prizes": 1,
+  "first_taken_prizes": 1,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    6,
+    1
+   ]
+  ],
+  "prize_takers": {
+   "Solrock": 1,
+   "Ability or effect": 2,
+   "Mega Lucario ex": 3
+  },
+  "closer": "Mega Lucario ex",
+  "opp_cards": [
+   "Buddy-Buddy Poffin",
+   "Chikorita",
+   "Fezandipiti ex",
+   "Forest of Vitality",
+   "Lillie's Determination",
+   "Poké Pad",
+   "Super Rod",
+   "Ultra Ball"
+  ],
+  "opp_pokemon": [
+   "Bayleef",
+   "Chikorita",
+   "Fezandipiti ex",
+   "Forretress ex",
+   "Meganium",
+   "Pineco"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "high",
+   "opp_archetype": "low",
+   "tags": {},
+   "win_tags": {
+    "Fast setup": "high",
+    "KO'd their support ex": "high",
+    "Disrupted their hand": "medium"
+   }
+  },
+  "warnings": []
+ },
+ "16-flareon+noctowl-vs-dipplin+thwackey-L.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "L",
+  "went_first": true,
+  "won_flip": true,
+  "my_archetype": "flareon,noctowl",
+  "opp_archetype": "dipplin,thwackey",
+  "opening_active": "Pidgey",
+  "opening_hand": [
+   "Pidgey",
+   "Pidgeot ex",
+   "Jet Energy",
+   "Basic Lightning Energy",
+   "Boss's Orders",
+   "Jet Energy",
+   "Latias ex"
+  ],
+  "mulligans": 0,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 0,
+  "line_basics_by_t2": 2,
+  "first_attacker_turn": 3,
+  "my_turns": 4,
+  "opp_turns": 4,
+  "prizes_taken": 1,
+  "prizes_given": 6,
+  "first_prize": "Opponent",
+  "support_ex_benched": [
+   "Fezandipiti ex",
+   "Latias ex"
+  ],
+  "support_ex_kod": [
+   "Latias ex"
+  ],
+  "early_line_kos": 1,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 0,
+  "end_reason": "Prizes",
+  "tags": [
+   "Line KO'd early",
+   "Support ex KO'd"
+  ],
+  "win_tags": [],
+  "max_deficit": 5,
+  "first_given_prizes": 1,
+  "first_taken_prizes": 1,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    6
+   ]
+  ],
+  "prize_takers": {
+   "Flareon ex": 1
+  },
+  "closer": null,
+  "opp_cards": [
+   "Applin",
+   "Arven",
+   "Boss's Orders",
+   "Brave Bangle",
+   "Buddy-Buddy Poffin",
+   "Festival Grounds",
+   "Grookey",
+   "Lillie's Determination",
+   "Night Stretcher",
+   "Rare Candy",
+   "Secret Box",
+   "Switch",
+   "Technical Machine: Evolution",
+   "Togepi"
+  ],
+  "opp_pokemon": [
+   "Applin",
+   "Dipplin",
+   "Goldeen",
+   "Grookey",
+   "Thwackey",
+   "Togepi"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "high",
+   "opp_archetype": "high",
+   "tags": {
+    "Line KO'd early": "medium",
+    "Support ex KO'd": "high"
+   },
+   "win_tags": {}
+  },
+  "warnings": []
+ },
+ "17-hydreigon+pidgeot-vs-gholdengo+lunatone-W.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "W",
+  "went_first": false,
+  "won_flip": true,
+  "my_archetype": "hydreigon",
+  "opp_archetype": "gholdengo",
+  "opening_active": "Deino",
+  "opening_hand": [
+   "Super Rod",
+   "Technical Machine: Devolution",
+   "Hydreigon ex",
+   "Zweilous",
+   "Hilda",
+   "Super Rod",
+   "Toxtricity"
+  ],
+  "mulligans": 1,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 1,
+  "line_basics_by_t2": 2,
+  "first_attacker_turn": 4,
+  "my_turns": 7,
+  "opp_turns": 7,
+  "prizes_taken": 5,
+  "prizes_given": 5,
+  "first_prize": "Opponent",
+  "support_ex_benched": [
+   "Fezandipiti ex"
+  ],
+  "support_ex_kod": [],
+  "early_line_kos": 0,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 0,
+  "end_reason": "Deck out",
+  "tags": [
+   "Mulligan",
+   "Slow start"
+  ],
+  "win_tags": [
+   "Disrupted their hand",
+   "Opp decked out"
+  ],
+  "max_deficit": 4,
+  "first_given_prizes": 1,
+  "first_taken_prizes": 1,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    5,
+    5
+   ]
+  ],
+  "prize_takers": {
+   "Zweilous": 1,
+   "Hydreigon ex": 4
+  },
+  "closer": null,
+  "opp_cards": [
+   "Artazon",
+   "Arven",
+   "Buddy-Buddy Poffin",
+   "Earthen Vessel",
+   "Energy Retrieval",
+   "Fezandipiti ex",
+   "Fighting Gong",
+   "Gimmighoul",
+   "Prime Catcher",
+   "Professor Turo's Scenario",
+   "Solrock",
+   "Super Rod",
+   "Superior Energy Retrieval",
+   "Technical Machine: Evolution",
+   "Ultra Ball"
+  ],
+  "opp_pokemon": [
+   "Fezandipiti ex",
+   "Gholdengo ex",
+   "Gimmighoul",
+   "Lunatone",
+   "Solrock",
+   "Toxel"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "low",
+   "opp_archetype": "low",
+   "tags": {
+    "Mulligan": "high",
+    "Slow start": "medium"
+   },
+   "win_tags": {
+    "Disrupted their hand": "medium",
+    "Opp decked out": "high"
+   }
+  },
+  "warnings": []
+ },
+ "18-starmie-mega+froslass-mega-vs-dhelmise+banette-W.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "W",
+  "went_first": false,
+  "won_flip": false,
+  "my_archetype": "starmie-mega,froslass-mega",
+  "opp_archetype": "sinistcha",
+  "opening_active": "Snorunt",
+  "opening_hand": [
+   "Salvatore",
+   "Mega Starmie ex",
+   "Lillie's Determination",
+   "Air Balloon",
+   "Snorunt",
+   "Legacy Energy",
+   "Poké Pad"
+  ],
+  "mulligans": 0,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 2,
+  "line_basics_by_t2": 2,
+  "first_attacker_turn": null,
+  "my_turns": 1,
+  "opp_turns": 1,
+  "prizes_taken": 2,
+  "prizes_given": 0,
+  "first_prize": "Me",
+  "support_ex_benched": [],
+  "support_ex_kod": [],
+  "early_line_kos": 0,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 0,
+  "end_reason": "No benched Pokémon",
+  "tags": [],
+  "win_tags": [
+   "Took first KO on ex"
+  ],
+  "max_deficit": 0,
+  "first_given_prizes": null,
+  "first_taken_prizes": 2,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "prize_takers": {
+   "Mega Starmie ex": 2
+  },
+  "closer": "Mega Starmie ex",
+  "opp_cards": [
+   "Poltchageist",
+   "Shuppet"
+  ],
+  "opp_pokemon": [
+   "Poltchageist",
+   "Shuppet"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "medium",
+   "opp_archetype": "low",
+   "tags": {},
+   "win_tags": {
+    "Took first KO on ex": "medium"
+   }
+  },
+  "warnings": []
+ },
+ "19-hydreigon-vs-gholdengo-L.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "L",
+  "went_first": false,
+  "won_flip": false,
+  "my_archetype": "ogerpon",
+  "opp_archetype": "gholdengo",
+  "opening_active": "Deino",
+  "opening_hand": [
+   "Ultra Ball",
+   "Basic Darkness Energy",
+   "Deino",
+   "Deino",
+   "Deino",
+   "Basic Grass Energy",
+   "Rare Candy"
+  ],
+  "mulligans": 0,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 1,
+  "line_basics_by_t2": 1,
+  "first_attacker_turn": null,
+  "my_turns": 2,
+  "opp_turns": 2,
+  "prizes_taken": 0,
+  "prizes_given": 1,
+  "first_prize": "Opponent",
+  "support_ex_benched": [],
+  "support_ex_kod": [],
+  "early_line_kos": 0,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 0,
+  "end_reason": "I conceded",
+  "tags": [
+   "Early concede"
+  ],
+  "win_tags": [],
+  "max_deficit": 1,
+  "first_given_prizes": 1,
+  "first_taken_prizes": null,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "prize_takers": {},
+  "closer": null,
+  "opp_cards": [
+   "Buddy-Buddy Poffin",
+   "Energy Search Pro",
+   "Genesect ex",
+   "Gimmighoul",
+   "Nest Ball"
+  ],
+  "opp_pokemon": [
+   "Genesect ex",
+   "Gholdengo ex",
+   "Gimmighoul",
+   "Toedscool"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "low",
+   "opp_archetype": "low",
+   "tags": {
+    "Early concede": "high"
+   },
+   "win_tags": {}
+  },
+  "warnings": []
+ },
+ "20-mewtwo+spidops-vs-charizard+pidgeot-L.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "L",
+  "went_first": true,
+  "won_flip": false,
+  "my_archetype": "clefairy",
+  "opp_archetype": "charmeleon",
+  "opening_active": "Lillie's Clefairy ex",
+  "opening_hand": [
+   "Team Rocket's Spidops",
+   "Basic Grass Energy",
+   "Basic Psychic Energy",
+   "Ultra Ball",
+   "Basic Grass Energy",
+   "Lillie's Clefairy ex",
+   "Super Rod"
+  ],
+  "mulligans": 0,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 1,
+  "line_basics_by_t2": 1,
+  "first_attacker_turn": null,
+  "my_turns": 3,
+  "opp_turns": 2,
+  "prizes_taken": 0,
+  "prizes_given": 1,
+  "first_prize": "Opponent",
+  "support_ex_benched": [
+   "Lillie's Clefairy ex"
+  ],
+  "support_ex_kod": [],
+  "early_line_kos": 0,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 0,
+  "end_reason": "I conceded",
+  "tags": [
+   "Slow start"
+  ],
+  "win_tags": [],
+  "max_deficit": 1,
+  "first_given_prizes": 1,
+  "first_taken_prizes": null,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "prize_takers": {},
+  "closer": null,
+  "opp_cards": [
+   "Buddy-Buddy Poffin",
+   "Nest Ball",
+   "Pidgey",
+   "Professor's Research",
+   "Technical Machine: Evolution"
+  ],
+  "opp_pokemon": [
+   "Charizard ex",
+   "Charmander",
+   "Charmeleon",
+   "Pidgeot ex",
+   "Pidgey"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "low",
+   "opp_archetype": "low",
+   "tags": {
+    "Slow start": "medium"
+   },
+   "win_tags": {}
+  },
+  "warnings": []
+ },
+ "21-hydreigon+pidgeot-vs-charizard+pidgeot-L.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "L",
+  "went_first": false,
+  "won_flip": false,
+  "my_archetype": "toxtricity",
+  "opp_archetype": "charmeleon",
+  "opening_active": "Pidgey",
+  "opening_hand": [
+   "Pidgey",
+   "Neo Upper Energy",
+   "Nest Ball",
+   "Area Zero Underdepths",
+   "Jet Energy",
+   "Rare Candy",
+   "Nest Ball"
+  ],
+  "mulligans": 0,
+  "opp_mulligans": 1,
+  "line_basics_by_t1": 1,
+  "line_basics_by_t2": 1,
+  "first_attacker_turn": 2,
+  "my_turns": 2,
+  "opp_turns": 3,
+  "prizes_taken": 0,
+  "prizes_given": 1,
+  "first_prize": "Opponent",
+  "support_ex_benched": [],
+  "support_ex_kod": [],
+  "early_line_kos": 0,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 0,
+  "end_reason": "I conceded",
+  "tags": [
+   "Early concede"
+  ],
+  "win_tags": [
+   "Fast setup",
+   "Opp mulligan"
+  ],
+  "max_deficit": 1,
+  "first_given_prizes": 1,
+  "first_taken_prizes": null,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "prize_takers": {},
+  "closer": null,
+  "opp_cards": [
+   "Boss's Orders",
+   "Charmander",
+   "Dawn",
+   "Fezandipiti ex",
+   "Hoothoot",
+   "Jet Energy",
+   "Nest Ball",
+   "Pidgey",
+   "Prime Catcher",
+   "Rare Candy",
+   "Terapagos ex"
+  ],
+  "opp_pokemon": [
+   "Charmander",
+   "Fan Rotom",
+   "Fezandipiti ex",
+   "Hoothoot",
+   "Noctowl",
+   "Pidgey",
+   "Terapagos ex"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "low",
+   "opp_archetype": "low",
+   "tags": {
+    "Early concede": "high"
+   },
+   "win_tags": {
+    "Fast setup": "medium",
+    "Opp mulligan": "high"
+   }
+  },
+  "warnings": []
+ },
+ "22-bronzong-vs-dhelmise-L.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "L",
+  "went_first": true,
+  "won_flip": false,
+  "my_archetype": "lopunny-mega,bronzong",
+  "opp_archetype": "dhelmise,banette",
+  "opening_active": "Latias ex",
+  "opening_hand": [
+   "Dusknoir",
+   "Enriching Energy",
+   "Jamming Tower",
+   "Telepathic Psychic Energy",
+   "Telepathic Psychic Energy",
+   "Dusknoir",
+   "Switch"
+  ],
+  "mulligans": 1,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 1,
+  "line_basics_by_t2": 1,
+  "first_attacker_turn": 2,
+  "my_turns": 4,
+  "opp_turns": 3,
+  "prizes_taken": 0,
+  "prizes_given": 3,
+  "first_prize": "Opponent",
+  "support_ex_benched": [
+   "Latias ex"
+  ],
+  "support_ex_kod": [],
+  "early_line_kos": 0,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 2,
+  "end_reason": "I conceded",
+  "tags": [
+   "Mulligan",
+   "Missed attacks"
+  ],
+  "win_tags": [
+   "Fast setup"
+  ],
+  "max_deficit": 3,
+  "first_given_prizes": 1,
+  "first_taken_prizes": null,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "prize_takers": {},
+  "closer": null,
+  "opp_cards": [
+   "Air Balloon",
+   "Boss's Orders",
+   "Gwynn",
+   "Poké Pad",
+   "Poltchageist",
+   "Prism Tower",
+   "Secret Box",
+   "Shuppet",
+   "Telepathic Psychic Energy"
+  ],
+  "opp_pokemon": [
+   "Dhelmise",
+   "Poltchageist",
+   "Shuppet"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "medium",
+   "opp_archetype": "medium",
+   "tags": {
+    "Mulligan": "high",
+    "Missed attacks": "medium"
+   },
+   "win_tags": {
+    "Fast setup": "medium"
+   }
+  },
+  "warnings": []
+ },
+ "23-lucario-mega-vs-dragapult+blaziken-L.txt": {
+  "me": "BenchHero",
+  "opponent": "BenchRival",
+  "result": "L",
+  "went_first": false,
+  "won_flip": false,
+  "my_archetype": "lucario-mega",
+  "opp_archetype": "dragapult,blaziken",
+  "opening_active": "Lunatone",
+  "opening_hand": [
+   "Lillie's Determination",
+   "Judge",
+   "Lunatone",
+   "Basic Fighting Energy",
+   "Riolu",
+   "Riolu",
+   "Air Balloon"
+  ],
+  "mulligans": 0,
+  "opp_mulligans": 0,
+  "line_basics_by_t1": 2,
+  "line_basics_by_t2": 2,
+  "first_attacker_turn": 2,
+  "my_turns": 4,
+  "opp_turns": 4,
+  "prizes_taken": 1,
+  "prizes_given": 4,
+  "first_prize": "Me",
+  "support_ex_benched": [
+   "Shaymin"
+  ],
+  "support_ex_kod": [],
+  "early_line_kos": 0,
+  "dive_placements": 0,
+  "dive_converted": 0,
+  "idle_turns_after_online": 1,
+  "end_reason": "I conceded",
+  "tags": [
+   "Outpaced"
+  ],
+  "win_tags": [
+   "Fast setup"
+  ],
+  "max_deficit": 3,
+  "first_given_prizes": 1,
+  "first_taken_prizes": 1,
+  "prize_states": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "prize_takers": {
+   "Mega Lucario ex": 1
+  },
+  "closer": null,
+  "opp_cards": [
+   "Buddy-Buddy Poffin",
+   "Crispin",
+   "Dreepy",
+   "Fezandipiti ex",
+   "Lillie's Determination",
+   "Munkidori",
+   "Night Stretcher",
+   "Rare Candy",
+   "Risky Ruins"
+  ],
+  "opp_pokemon": [
+   "Dragapult ex",
+   "Drakloak",
+   "Dreepy",
+   "Fezandipiti ex",
+   "Munkidori",
+   "Torchic"
+  ],
+  "hammers_played": 0,
+  "hammer_heads": 0,
+  "ability_locked_turns": 0,
+  "ability_locked_by": [],
+  "confidence": {
+   "my_archetype": "high",
+   "opp_archetype": "medium",
+   "tags": {
+    "Outpaced": "low"
+   },
+   "win_tags": {
+    "Fast setup": "high"
+   }
+  },
+  "warnings": []
+ }
+}

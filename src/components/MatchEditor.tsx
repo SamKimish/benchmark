@@ -63,3 +63,10 @@ export function RowActions({ row }: { row: EditRow }) {
     </span>
   )
 }
+
+/** "Wrong deck?" under a guessed opponent's deck: opens the edit pop-up, where changing it tells the parser. */
+export function OppDeckWrong({ row }: { row: EditRow }) {
+  const ctx = useContext(Ctx)
+  if (!ctx) return null
+  return <button type="button" className="link-btn" onClick={() => ctx.edit(row)}>Wrong deck?</button>
+}

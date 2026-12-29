@@ -2,9 +2,10 @@
 import { ABILITIES, parse, ParsedGame, TWO_PRIZERS_SUPPORT } from './parse'
 import { cardSlug, esc, normalize, splitCards } from './text'
 import { isBasicMon, planFor, type Plan } from './plan'
-import { baseArchetype, detectArchetype, withHammer } from './archetype'
+import { baseArchetype, guessArchetype, withHammer, type Confidence } from './archetype'
 import RETREAT_LOCK_LIST from './retreat-locks.json'
 import { abilityLocks, type AbilityLock } from './ability-lock'
+import { logWarnings, type ParseWarning } from './warnings'
 
 const SUPPORT_EX = new Set([...TWO_PRIZERS_SUPPORT, 'Latias ex', 'Bloodmoon Ursaluna ex', 'Iron Thorns ex', 'Shaymin'])
 SUPPORT_EX.delete('Squawkabilly ex')
@@ -43,6 +44,23 @@ export function retreatLocks(g: ParsedGame, by: 'me' | 'opp') {
     }
   })
   return n
+}
+
+/**
+ * How far to trust each tag. Tags read straight off the log (a mulligan, a deck out, two Itchy Pollens) are
+ * high. Tags that depend on knowing the deck's game plan are high when the plan was written for the deck or
+ * learned from its games, medium when it is guessed from the archetype's name, and low when no main attacker could be worked out.
+ * Tags that say an event happened but not that it cost the game ('Hand disrupted' for any Iono) are medium,
+ * and the catch-all 'Outpaced' is low: it only means nothing else was found.
+ */
+const PLAN_TAGS = new Set(['Slow start', "Line KO'd early", 'Missed attacks', 'Fast setup'])
+const MEDIUM_TAGS = new Set(['Hand disrupted', 'Disrupted their hand', 'Retreat locked', 'Gave up first KO on ex', 'Took first KO on ex', 'Budew open'])
+const LOW_TAGS = new Set(['Outpaced', 'Outpaced them'])
+export function tagConfidence(tag: string, plan: Pick<Plan, 'source' | 'attackers'>): Confidence {
+  if (LOW_TAGS.has(tag)) return 'low'
+  if (PLAN_TAGS.has(tag)) return !plan.attackers.size ? 'low' : plan.source === 'name' ? 'medium' : 'high'
+  if (MEDIUM_TAGS.has(tag)) return 'medium'
+  return 'high'
 }
 
 /** (my turn number, Pokémon) for each Pokémon `who` put into play; turn 0 = setup. */
@@ -242,6 +260,15 @@ export interface GameStats {
   /** my turns where the opponent's lock switched off Abilities my Pokémon in play have, and the cards that did it */
   ability_locked_turns: number
   ability_locked_by: string[]
+  /** how sure the parser is of each guess: see guessArchetype and tagConfidence */
+  confidence: {
+    my_archetype: Confidence
+    opp_archetype: Confidence
+    tags: Record<string, Confidence>
+    win_tags: Record<string, Confidence>
+  }
+  /** signs the log may have been misread: no result, no deck, lines the parser doesn't know */
+  warnings: ParseWarning[]
 }
 
 /**
@@ -276,8 +303,9 @@ export function gameStats(raw: string, opts: { me?: string; archetype?: string |
   // a side that showed a Crushing Hammer (played, drawn, in the opening hand...) is the hammer version of its deck ('Dragapult + Hammers')
   const hammered = (who: string | null, key: string | null) =>
     key && who && showedCard(text, who, [g.me, g.opp].filter((n): n is string => !!n), 'Crushing Hammer') ? withHammer(key) : key
-  const myArch = opts.archetype ?? hammered(g.me, detectArchetype(myMons))
-  const oppArch = hammered(g.opp, detectArchetype(oppMons))
+  const myGuess = guessArchetype(myMons), oppGuess = guessArchetype(oppMons)
+  const myArch = opts.archetype ?? hammered(g.me, myGuess.slug)
+  const oppArch = hammered(g.opp, oppGuess.slug)
   const plan = planFor(baseArchetype(myArch), opts.attackers, myMons)
   const inPlan = (set: Set<string>, mon: string) => set.has(cardSlug(mon))
 
@@ -306,7 +334,10 @@ export function gameStats(raw: string, opts: { me?: string; archetype?: string |
     hammers++
     if (tl[i + 1] === `- ${g.me} flipped a coin and it landed on heads.`) heads++
   })
-  return {
+  const lossTags = tags(g, text, x, slow, supportKod, earlyLineKo, idle, g.winnerIsMe === false, locked)
+  const goodTags = winTags(g, text, x, online, heads, win, lockedThem)
+  const sure = (list: string[]) => Object.fromEntries(list.map((t) => [t, tagConfidence(t, plan)]))
+  const s: Omit<GameStats, 'warnings'> = {
     me: g.me,
     opponent: g.opp,
     result: g.winnerIsMe === null ? null : win ? 'W' : 'L',
@@ -333,8 +364,8 @@ export function gameStats(raw: string, opts: { me?: string; archetype?: string |
     dive_converted: conv,
     idle_turns_after_online: idle,
     end_reason: END_REASONS[g.endReason],
-    tags: tags(g, text, x, slow, supportKod, earlyLineKo, idle, g.winnerIsMe === false, locked),
-    win_tags: winTags(g, text, x, online, heads, win, lockedThem),
+    tags: lossTags,
+    win_tags: goodTags,
     max_deficit: x.maxDeficit,
     first_given_prizes: x.firstGiven,
     first_taken_prizes: x.firstTaken,
@@ -347,5 +378,12 @@ export function gameStats(raw: string, opts: { me?: string; archetype?: string |
     hammer_heads: heads,
     ability_locked_turns: locked.turns,
     ability_locked_by: locked.by,
+    confidence: {
+      my_archetype: opts.archetype ? 'high' : myGuess.confidence,
+      opp_archetype: oppGuess.confidence,
+      tags: sure(lossTags),
+      win_tags: sure(goodTags),
+    },
   }
+  return { ...s, warnings: logWarnings(text, s) }
 }

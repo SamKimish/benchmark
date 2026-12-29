@@ -1,0 +1,152 @@
+Setup
+BenchRival chose heads for the opening coin flip.
+BenchRival won the coin toss.
+BenchRival decided to go first.
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Energy Switch, Basic Grass Energy, Fan Rotom, Carmine, Tera Orb, Nest Ball, Bloodmoon Ursaluna ex
+BenchRival played Charcadet to the Active Spot.
+BenchHero played Fan Rotom to the Active Spot.
+
+Turn # 1 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Solrock to the Bench.
+BenchRival played Nest Ball.
+- BenchRival drew Lunatone and played it to the Bench.
+- BenchRival shuffled their deck.
+BenchRival played Ultra Ball.
+- BenchRival discarded 2 cards.
+   • Basic Fighting Energy, Ceruledge ex
+- BenchRival drew Squawkabilly ex.
+- BenchRival shuffled their deck.
+BenchRival played Squawkabilly ex to the Bench.
+BenchRival played Carmine.
+- BenchRival discarded Boss's Orders.
+- BenchRival drew 5 cards.
+BenchRival's Squawkabilly ex used Squawk and Seize.
+- BenchRival discarded 5 cards.
+   • Super Rod, Ceruledge ex, Night Stretcher, Briar, Solrock
+- BenchRival drew 6 cards.
+BenchRival's Lunatone used Lunar Cycle.
+- BenchRival discarded Basic Fighting Energy.
+- BenchRival drew 3 cards.
+BenchRival played Charcadet to the Bench.
+BenchRival attached Jet Energy to Solrock on the Bench.
+Jet Energy was activated.
+- BenchRival's Solrock was switched with BenchRival's Charcadet to become the Active Pokémon.
+BenchRival's Solrock is now in the Active Spot.
+BenchRival ended their turn.
+
+Turn # 2 - BenchHero's Turn
+BenchHero drew Carmine.
+BenchHero played Tera Orb.
+- BenchHero drew Teal Mask Ogerpon ex.
+- BenchHero shuffled their deck.
+BenchHero played Teal Mask Ogerpon ex to the Bench.
+BenchHero's Fan Rotom used Fan Call.
+- BenchHero drew Hoothoot.
+- BenchHero shuffled their deck.
+BenchHero played Hoothoot to the Bench.
+BenchHero played Nest Ball.
+- BenchHero drew Deino and played it to the Bench.
+- BenchHero shuffled their deck.
+BenchHero's Teal Mask Ogerpon ex used Teal Dance.
+- BenchHero attached Basic Grass Energy to Teal Mask Ogerpon ex on the Bench.
+- BenchHero drew Area Zero Underdepths.
+BenchHero played Area Zero Underdepths to the Stadium spot.
+BenchHero played Carmine.
+- BenchHero discarded 3 cards.
+   • Energy Switch, Carmine, Bloodmoon Ursaluna ex
+- BenchHero drew 5 cards.
+   • Rare Candy, Basic Darkness Energy, Noctowl, Carmine, Basic Darkness Energy
+BenchHero attached Basic Darkness Energy to Deino on the Bench.
+BenchHero ended their turn.
+
+Turn # 3 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Fighting Gong.
+- BenchRival drew Basic Fighting Energy.
+- BenchRival shuffled their deck.
+BenchRival's Lunatone used Lunar Cycle.
+- BenchRival discarded Basic Fighting Energy.
+- BenchRival drew 3 cards.
+BenchRival played Charcadet to the Bench.
+BenchRival attached Basic Fighting Energy to Solrock in the Active Spot.
+BenchRival played Carmine.
+- BenchRival discarded 6 cards.
+   • Carmine, Basic Fire Energy, Mist Energy, Lunatone, Basic Fighting Energy, Basic Fighting Energy
+- BenchRival drew 5 cards.
+BenchRival played Fighting Gong.
+- BenchRival drew Basic Fighting Energy.
+- BenchRival shuffled their deck.
+BenchRival played Earthen Vessel.
+- BenchRival discarded Basic Fighting Energy.
+- BenchRival drew 2 cards.
+   • Basic Fire Energy, Basic Fire Energy
+- BenchRival shuffled their deck.
+BenchRival's Solrock used Cosmic Beam on BenchHero’s Fan Rotom for 70 damage.
+BenchHero's Fan Rotom was Knocked Out!
+BenchRival took a Prize card.
+A card was added to BenchRival's hand.
+BenchHero's Deino is now in the Active Spot.
+
+Turn # 4 - BenchHero's Turn
+BenchHero drew Hydreigon ex.
+BenchHero evolved Hoothoot to Noctowl on the Bench.
+BenchHero's Noctowl used Jewel Seeker.
+- BenchHero drew Hilda.
+- BenchHero shuffled their deck.
+BenchHero played Hilda.
+- BenchHero drew 2 cards.
+   • Noctowl, Neo Upper Energy
+- BenchHero shuffled their deck.
+BenchHero played Rare Candy.
+- BenchHero evolved Deino to Hydreigon ex in the Active Spot.
+BenchHero attached Neo Upper Energy to Hydreigon ex in the Active Spot.
+BenchHero's Hydreigon ex used Crashing Headbutt on BenchRival’s Solrock for 200 damage.
+- BenchHero moved BenchHero's 3 cards to the discard pile.
+   • Nest Ball, Boss's Orders, Basic Fire Energy
+BenchRival's Solrock was Knocked Out!
+- 2 cards were discarded from BenchRival's Solrock.
+   • Jet Energy, Basic Fighting Energy
+BenchHero took a Prize card.
+Deino was added to BenchHero's hand.
+BenchRival's Charcadet is now in the Active Spot.
+
+Turn # 5 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Fezandipiti ex to the Bench.
+BenchRival played Pal Pad.
+- BenchRival shuffled 2 cards into their deck.
+   • Carmine, Boss's Orders
+BenchRival's Fezandipiti ex used Flip the Script.
+- BenchRival drew 3 cards.
+BenchRival attached Legacy Energy to Charcadet in the Active Spot.
+BenchRival played Ultra Ball.
+- BenchRival discarded 2 cards.
+   • Nest Ball, Basic Fire Energy
+- BenchRival shuffled their deck.
+BenchRival played Carmine.
+- BenchRival discarded 3 cards.
+   • Basic Fighting Energy, Basic Fire Energy, Basic Fire Energy
+- BenchRival drew 5 cards.
+BenchRival played Ultra Ball.
+- BenchRival discarded 2 cards.
+   • Basic Fire Energy, Boss's Orders
+- BenchRival shuffled their deck.
+BenchRival's Charcadet used Will-O-Wisp on BenchHero’s Hydreigon ex for 20 damage.
+
+Turn # 6 - BenchHero's Turn
+BenchHero drew Hilda.
+BenchHero played Deino to the Bench.
+BenchHero played Hilda.
+- BenchHero drew 2 cards.
+   • Zweilous, Basic Grass Energy
+- BenchHero shuffled their deck.
+BenchHero's Teal Mask Ogerpon ex used Teal Dance.
+- BenchHero attached Basic Grass Energy to Teal Mask Ogerpon ex on the Bench.
+- BenchHero drew Basic Grass Energy.
+Opponent conceded. BenchHero wins.
+

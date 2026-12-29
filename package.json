@@ -9,7 +9,8 @@
     "start": "next start",
     "lint": "tsc --noEmit",
     "test": "vitest run",
-    "import:tc": "tsx scripts/import-training-court.ts"
+    "import:tc": "tsx scripts/import-training-court.ts",
+    "bank:update": "tsx scripts/update-log-bank.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.7.0",

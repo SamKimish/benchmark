@@ -9,6 +9,7 @@ import type { Deck } from '@/lib/types'
 import { storeTagRefs } from '@/lib/tag-store'
 import { attackersByDeck } from '@/lib/deck-plans'
 import { allow, LIMITS } from '@/lib/rate-limit'
+import { reportFailure, reportWarnings } from '@/lib/parse-report'
 
 export interface UploadItem {
   log: string
@@ -75,6 +76,7 @@ export async function saveGames(items: UploadItem[]): Promise<{ saved: number; d
     try {
       // parsed again here: the browser's preview is only a preview
       const r = gameRow(it.log, it.deckId ? arch.get(it.deckId) : undefined, it.deckId ? attackers.get(it.deckId) : undefined)
+      reportWarnings('upload', r.stats)
       rows.push({
         ...r,
         deck_id: it.deckId && arch.has(it.deckId) ? it.deckId : null,
@@ -88,6 +90,7 @@ export async function saveGames(items: UploadItem[]): Promise<{ saved: number; d
         source_id: it.sourceId ?? null,
       })
     } catch (e) {
+      reportFailure('upload', e)
       errors.push(`Game ${i + 1}: ${e instanceof LogError ? e.message : 'could not be read'}`)
     }
   }

@@ -1,0 +1,90 @@
+Setup
+BenchRival chose tails for the opening coin flip.
+BenchHero won the coin toss.
+BenchHero decided to go second.
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Super Rod, Basic Darkness Energy, Jellicent ex, Ralts, Basic Psychic Energy, Basic Psychic Energy, Night Stretcher
+BenchRival played Latias ex to the Active Spot.
+BenchHero played Ralts to the Active Spot.
+
+[playerName]'s Turn
+BenchRival drew a card.
+BenchRival played Buddy-Buddy Poffin.
+- BenchRival drew 2 cards and played them to the Bench.
+   • Dreepy, Duskull
+- BenchRival shuffled their deck.
+BenchRival played Jamming Tower to the Stadium spot.
+BenchRival ended their turn.
+
+[playerName]'s Turn
+BenchHero drew Technical Machine: Evolution.
+BenchHero attached Basic Psychic Energy to Ralts in the Active Spot.
+BenchHero's Ralts used Collect.
+- BenchHero drew Lillie's Clefairy ex.
+
+[playerName]'s Turn
+BenchRival drew a card.
+BenchRival evolved Dreepy to Drakloak on the Bench.
+BenchRival played Lillie's Determination.
+- BenchRival shuffled 4 cards into their deck.
+- BenchRival drew 8 cards.
+BenchRival played Buddy-Buddy Poffin.
+- BenchRival drew 2 cards and played them to the Bench.
+   • Dreepy, Dreepy
+- BenchRival shuffled their deck.
+BenchRival attached Luminous Energy to Drakloak on the Bench.
+BenchRival played Duskull to the Bench.
+BenchRival's Drakloak used Recon Directive.
+- BenchRival drew a card.
+BenchRival played Poké Pad.
+- BenchRival drew Dusclops.
+- BenchRival shuffled their deck.
+BenchRival evolved Duskull to Dusclops on the Bench.
+BenchRival ended their turn.
+
+[playerName]'s Turn
+BenchHero drew Earthen Vessel.
+BenchHero played Earthen Vessel.
+- BenchHero discarded Basic Psychic Energy.
+- BenchHero drew 2 cards.
+   • Basic Psychic Energy, Basic Psychic Energy
+- BenchHero shuffled their deck.
+BenchHero played Lillie's Clefairy ex to the Bench.
+BenchHero attached Basic Psychic Energy to Lillie's Clefairy ex on the Bench.
+BenchHero retreated Ralts to the Bench.
+- Basic Psychic Energy was discarded from BenchHero's Ralts.
+BenchHero's Lillie's Clefairy ex is now in the Active Spot.
+BenchHero attached Technical Machine: Evolution to Lillie's Clefairy ex in the Active Spot.
+BenchHero ended their turn.
+
+[playerName]'s Turn
+BenchRival drew a card.
+BenchRival attached Basic Psychic Energy to Drakloak on the Bench.
+BenchRival's Dusclops used Cursed Blast.
+- BenchRival put 5 damage counters on BenchRival's Ralts.
+BenchRival's Dusclops was Knocked Out!
+Duskull was discarded from BenchRival's Dusclops.
+BenchHero took a Prize card.
+Arven was added to BenchHero's hand.
+BenchRival retreated Latias ex to the Bench.
+BenchRival's Drakloak is now in the Active Spot.
+BenchRival played Dawn.
+- BenchRival drew 3 cards.
+   • Hawlucha, Drakloak, Dragapult ex
+- BenchRival shuffled their deck.
+BenchRival evolved Drakloak to Dragapult ex in the Active Spot.
+BenchRival's Dragapult ex used Phantom Dive on BenchHero’s Lillie's Clefairy ex for 200 damage.
+- BenchRival put 6 damage counters on BenchRival's Ralts.
+BenchHero's Lillie's Clefairy ex was Knocked Out!
+- 2 cards were discarded from BenchHero's Lillie's Clefairy ex.
+   • Basic Psychic Energy, Technical Machine: Evolution
+BenchHero's Ralts was Knocked Out!
+BenchRival took 3 Prize cards.
+A card was added to BenchRival's hand.
+A card was added to BenchRival's hand.
+A card was added to BenchRival's hand.
+Knocked Out with no Benched Pokémon. BenchRival wins.
+

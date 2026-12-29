@@ -27,30 +27,59 @@ function descendants(slug: string, out = new Set<string>()): Set<string> {
   return out
 }
 
+export type Confidence = 'high' | 'medium' | 'low'
+
+/** A deck guess and how sure the parser is of it. */
+export interface ArchetypeGuess {
+  slug: string | null
+  /**
+   * high: every Pokémon the archetype is named after was seen in play and nothing else came close;
+   * medium: a known archetype, but part of it was only implied (a Dreepy that never became Dragapult) or a
+   * rival archetype fitted nearly as well; low: no known archetype fitted, so the deck is named after the
+   * last Pokémon line seen, or too little of the deck was seen to tell.
+   */
+  confidence: Confidence
+}
+
 export function detectArchetype(pokemon: string[]): string | null {
+  return guessArchetype(pokemon).slug
+}
+
+export function guessArchetype(pokemon: string[]): ArchetypeGuess {
   // both 'metagross' and 'stevens-metagross' for Steven's Metagross ex, so Steven's Metagross can be told
   // apart from Metagross while the owner doesn't matter to any other deck
   const seen = new Set(pokemon.flatMap((p) => [cardSlug(p), ownedSlug(p)]))
   const implied = new Set<string>()
   for (const s of seen) for (const d of descendants(s)) if (!seen.has(d)) implied.add(d)
-  let best: { slug: string; score: number } | null = null
+  const scored: { slug: string; score: number; evidence: number; direct: boolean }[] = []
   for (const [slug, prior] of ARCHETYPES) {
-    let score = 0
+    let evidence = 0, direct = true
     for (const p of slug.split(',')) {
       const w = seen.has(p) ? 1 : implied.has(p) ? 0.6 : 0
-      if (!w) { score = 0; break }
-      score += w * (SUPPORT.has(p) ? 0.01 : 1)
+      if (!w) { evidence = 0; break }
+      if (w < 1 && !SUPPORT.has(p)) direct = false
+      evidence += w * (SUPPORT.has(p) ? 0.01 : 1)
     }
-    if (!score) continue
-    score = score * 1000 + prior
-    if (!best || score > best.score) best = { slug, score }
+    if (!evidence) continue
+    scored.push({ slug, score: evidence * 1000 + prior, evidence, direct })
   }
-  if (best) return best.slug
+  scored.sort((a, b) => b.score - a.score)
+  const best = scored[0]
+  const distinct = new Set(pokemon.map(cardSlug).filter((p) => !SUPPORT.has(p))).size
+  if (best) {
+    // a rival that isn't just a smaller part of the winner ('dragapult' under 'dragapult,dusknoir')
+    const parts = new Set(best.slug.split(','))
+    const rival = scored.slice(1).find((r) => !r.slug.split(',').every((p) => parts.has(p)))
+    const close = !!rival && rival.evidence >= best.evidence - 0.5
+    const confidence: Confidence = best.evidence < 0.6 || distinct === 0 ? 'low'
+      : best.direct && !close ? 'high' : 'medium'
+    return { slug: best.slug, confidence }
+  }
   // nothing known: name it after the last non-support Pokémon line we saw
   const last = [...pokemon].reverse().map(cardSlug).find((p) => !SUPPORT.has(p))
-  if (!last) return null
+  if (!last) return { slug: null, confidence: 'low' }
   const tops = [...descendants(last)].filter((d) => !next.has(d))
-  return tops.length === 1 ? tops[0] : last
+  return { slug: tops.length === 1 ? tops[0] : last, confidence: 'low' }
 }
 
 /** Crushing Hammer counts as part of a deck, the way Training Court splits Hammer Pult from Straight Pult. */

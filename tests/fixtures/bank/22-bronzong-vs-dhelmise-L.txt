@@ -1,0 +1,176 @@
+Setup
+BenchHero chose tails for the opening coin flip.
+BenchRival won the coin toss.
+BenchRival decided to go second.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Dusknoir, Enriching Energy, Jamming Tower, Telepathic Psychic Energy, Telepathic Psychic Energy, Dusknoir, Switch
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero took a mulligan.
+- Cards revealed from Mulligan 1
+   • Dusknoir, Enriching Energy, Jamming Tower, Telepathic Psychic Energy, Telepathic Psychic Energy, Dusknoir, Switch
+BenchRival drew 1 more card because BenchHero took at least 1 mulligan.
+- BenchRival drew a card.
+BenchHero played Latias ex to the Active Spot.
+BenchRival played Shuppet to the Active Spot.
+
+BenchHero's Turn
+BenchHero drew Buneary.
+BenchHero played Duskull to the Bench.
+BenchHero played Buneary to the Bench.
+BenchHero played Poké Pad.
+- BenchHero drew Bronzor.
+- BenchHero shuffled their deck.
+BenchHero played Bronzor to the Bench.
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Dusknoir, Switch
+- BenchHero drew Mega Kangaskhan ex.
+- BenchHero shuffled their deck.
+BenchHero played Mega Kangaskhan ex to the Bench.
+BenchHero retreated Latias ex to the Bench.
+BenchHero's Mega Kangaskhan ex is now in the Active Spot.
+BenchHero's Mega Kangaskhan ex used Run Errand.
+- BenchHero drew 2 cards.
+   • Poké Pad, Basic Psychic Energy
+BenchHero attached Basic Psychic Energy to Bronzor on the Bench.
+BenchHero ended their turn.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival attached Telepathic Psychic Energy to Shuppet in the Active Spot.
+Telepathic Psychic Energy was activated.
+- BenchRival drew 2 cards and played them to the Bench.
+   • Dhelmise, Dhelmise
+- BenchRival shuffled their deck.
+BenchRival played Gwynn.
+- BenchRival discarded 2 cards.
+   • Sinistcha, Poltchageist
+- BenchRival drew 6 cards.
+BenchRival played Poké Pad.
+- BenchRival drew Poltchageist.
+- BenchRival shuffled their deck.
+BenchRival played Poltchageist to the Bench.
+BenchRival's Shuppet used Hang Down on BenchHero’s Mega Kangaskhan ex for 10 damage.
+
+BenchHero's Turn
+BenchHero drew Jamming Tower.
+BenchHero evolved Bronzor to Bronzong on the Bench.
+BenchHero's Mega Kangaskhan ex used Run Errand.
+- BenchHero drew 2 cards.
+   • Mega Kangaskhan ex, Boss's Orders
+BenchHero played Poké Pad.
+- BenchHero drew Dusclops.
+- BenchHero shuffled their deck.
+BenchHero evolved Duskull to Dusclops on the Bench.
+BenchHero's Dusclops used Cursed Blast.
+BenchRival's Shuppet used Hide 'n' Sneak.
+- Effects of Cursed Blast did not affect Shuppet.
+BenchRival's Poltchageist used Hide 'n' Sneak.
+- Effects of Cursed Blast did not affect Poltchageist.
+BenchHero's Dusclops was Knocked Out!
+Duskull was discarded from BenchHero's Dusclops.
+BenchRival took a Prize card.
+A card was added to BenchRival's hand.
+BenchHero retreated Mega Kangaskhan ex to the Bench.
+BenchHero's Bronzong is now in the Active Spot.
+BenchHero's Bronzong used Evolution Jammer on BenchRival’s Shuppet for 30 damage.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Prism Tower to the Stadium spot.
+BenchRival played Prism Tower.
+- BenchRival discarded 2 cards.
+   • Poltchageist, Banette
+- BenchRival drew a card.
+BenchRival played Poké Pad.
+- BenchRival drew Banette.
+- BenchRival shuffled their deck.
+BenchRival attached Air Balloon to Shuppet in the Active Spot.
+BenchRival retreated Shuppet to the Bench.
+BenchRival's Dhelmise is now in the Active Spot.
+BenchRival attached Telepathic Psychic Energy to Dhelmise in the Active Spot.
+Telepathic Psychic Energy was activated.
+- BenchRival shuffled their deck.
+BenchRival's Dhelmise used Vengeful Anchor on BenchHero’s Bronzong for 170 damage.
+- Damage breakdown:
+   • Base damage: 30 damage
+   • 4 Pokémon with Abilities: 140 damage
+   • Total damage: 170 damage
+
+BenchHero's Bronzong was Knocked Out!
+- 2 cards were discarded from BenchHero's Bronzong.
+   • Basic Psychic Energy, Bronzor
+BenchRival took a Prize card.
+A card was added to BenchRival's hand.
+BenchHero's Mega Kangaskhan ex is now in the Active Spot.
+
+BenchHero's Turn
+BenchHero drew Budew.
+BenchHero's Mega Kangaskhan ex used Run Errand.
+- BenchHero drew 2 cards.
+   • Duskull, Latias ex
+BenchHero played Duskull to the Bench.
+BenchHero played Mega Kangaskhan ex to the Bench.
+BenchHero retreated Mega Kangaskhan ex to the Bench.
+BenchHero's Mega Kangaskhan ex is now in the Active Spot.
+BenchHero played Boss's Orders.
+- BenchRival's Poltchageist was switched with BenchRival's Dhelmise to become the Active Pokémon.
+BenchRival's Poltchageist is now in the Active Spot.
+BenchHero played Prism Tower.
+- BenchHero discarded 2 cards.
+   • Latias ex, Budew
+- BenchHero drew Enriching Energy.
+BenchHero attached Enriching Energy to Buneary on the Bench.
+Enriching Energy was activated.
+- BenchHero drew 4 cards.
+   • Dusclops, Poké Pad, Telepathic Psychic Energy, Telepathic Psychic Energy
+BenchHero played Poké Pad.
+- BenchHero drew Duskull.
+- BenchHero shuffled their deck.
+BenchHero played Duskull to the Bench.
+BenchHero played Jamming Tower to the Stadium spot.
+- BenchRival discarded Prism Tower.
+BenchHero ended their turn.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival retreated Poltchageist to the Bench.
+BenchRival's Dhelmise is now in the Active Spot.
+BenchRival played Secret Box.
+- BenchRival discarded 3 cards.
+   • Ultra Ball, Banette, Lillie's Determination
+- BenchRival drew 3 cards.
+   • Night Stretcher, Lillie's Determination, Prism Tower
+- BenchRival shuffled their deck.
+BenchRival played Prism Tower to the Stadium spot.
+- BenchHero discarded Jamming Tower.
+BenchRival played Prism Tower.
+- BenchRival discarded 2 cards.
+   • Spiritomb, Bloodmoon Ursaluna ex
+- BenchRival drew a card.
+BenchRival played Boss's Orders.
+- BenchHero's Buneary was switched with BenchHero's Mega Kangaskhan ex to become the Active Pokémon.
+BenchHero's Buneary is now in the Active Spot.
+BenchRival's Dhelmise used Vengeful Anchor on BenchHero’s Buneary for 170 damage.
+- Damage breakdown:
+   • Base damage: 30 damage
+   • 5 Pokémon with Abilities: 140 damage
+   • Total damage: 170 damage
+
+BenchHero's Buneary was Knocked Out!
+Enriching Energy was discarded from BenchHero's Buneary.
+BenchRival took a Prize card.
+A card was added to BenchRival's hand.
+BenchHero's Mega Kangaskhan ex is now in the Active Spot.
+
+BenchHero's Turn
+BenchHero drew Telepathic Psychic Energy.
+BenchHero's Mega Kangaskhan ex used Run Errand.
+- BenchHero drew 2 cards.
+   • Rare Candy, Switch
+BenchHero evolved Duskull to Dusclops on the Bench.
+BenchHero attached Telepathic Psychic Energy to Mega Kangaskhan ex in the Active Spot.
+You conceded. BenchRival wins.
+

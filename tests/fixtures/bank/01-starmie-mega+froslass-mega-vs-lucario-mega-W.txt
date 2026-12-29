@@ -1,0 +1,276 @@
+Setup
+BenchRival chose heads for the opening coin flip.
+BenchRival won the coin toss.
+BenchRival decided to go first.
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Risky Ruins, Ignition Energy, Lillie's Determination, Basic Darkness Energy, Salvatore, Buddy-Buddy Poffin, Ultra Ball
+BenchRival took 2 mulligans.
+- Cards revealed from Mulligan 1
+   • Basic Fighting Energy, Special Red Card, Crushing Hammer, Poké Pad, Boss's Orders, Mega Lucario ex, Rocky Fighting Energy
+- Cards revealed from Mulligan 2
+   • Basic Fighting Energy, Jamming Tower, Poké Pad, Poké Pad, Premium Power Pro, Basic Fighting Energy, Premium Power Pro
+BenchHero took a mulligan.
+- Cards revealed from Mulligan 1
+   • Risky Ruins, Ignition Energy, Lillie's Determination, Basic Darkness Energy, Salvatore, Buddy-Buddy Poffin, Ultra Ball
+BenchHero drew 1 more card because BenchRival took at least 1 mulligan.
+- BenchHero drew Mega Starmie ex.
+BenchRival played Solrock to the Active Spot.
+BenchRival played Lunatone to the Bench.
+BenchHero played Staryu to the Active Spot.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Poké Pad.
+- BenchRival drew Riolu.
+- BenchRival shuffled their deck.
+BenchRival played Riolu to the Bench.
+BenchRival's Lunatone used Lunar Cycle.
+- BenchRival discarded Basic Fighting Energy.
+- BenchRival drew 3 cards.
+BenchRival played Poké Pad.
+- BenchRival drew Dunsparce.
+- BenchRival shuffled their deck.
+BenchRival played Dunsparce to the Bench.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Basic Water Energy.
+BenchHero played Buddy-Buddy Poffin.
+- BenchHero drew 2 cards and played them to the Bench.
+   • Budew, Snorunt
+- BenchHero shuffled their deck.
+BenchHero attached Basic Water Energy to Staryu in the Active Spot.
+BenchHero played Risky Ruins to the Stadium spot.
+BenchHero played Lillie's Determination.
+- BenchHero shuffled 4 cards into their deck.
+   • Mega Starmie ex, Ultra Ball, Boss's Orders, Mega Starmie ex
+- BenchHero drew 8 cards.
+   • Pokégear 3.0, Crispin, Boss's Orders, Staryu, Basic Water Energy, Ignition Energy, Mega Starmie ex, Mega Signal
+BenchHero played Staryu to the Bench.
+Risky Ruins was activated.
+- BenchHero put 2 damage counters on BenchHero's Staryu.
+BenchHero retreated Staryu to the Bench.
+- Basic Water Energy was discarded from BenchHero's Staryu.
+BenchHero's Budew is now in the Active Spot.
+BenchHero played Mega Signal.
+- BenchHero drew Mega Froslass ex.
+- BenchHero shuffled their deck.
+BenchHero's Budew used Itchy Pollen on BenchRival’s Solrock for 20 damage. BenchRival's Solrock took 10 more damage because of Grass Weakness.
+- Damage breakdown:
+   • Base damage: 10 damage
+   • Weakness to Grass: 10 damage
+   • Total damage: 20 damage
+
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Jamming Tower to the Stadium spot.
+- BenchHero discarded Risky Ruins.
+BenchRival's Lunatone used Lunar Cycle.
+- BenchRival discarded Basic Fighting Energy.
+- BenchRival drew 3 cards.
+BenchRival evolved Dunsparce to Dudunsparce on the Bench.
+BenchRival played Dudunsparce.
+- BenchRival drew 3 cards.
+- BenchRival shuffled 2 cards into their deck.
+   • Dudunsparce, Dunsparce
+BenchRival attached Basic Fighting Energy to Solrock in the Active Spot.
+BenchRival played Boss's Orders.
+- BenchHero's Snorunt was switched with BenchHero's Budew to become the Active Pokémon.
+BenchHero's Snorunt is now in the Active Spot.
+BenchRival played Solrock to the Bench.
+BenchRival's Solrock used Cosmic Beam on BenchHero’s Snorunt for 70 damage.
+BenchHero's Snorunt was Knocked Out!
+BenchRival took a Prize card.
+A card was added to BenchRival's hand.
+BenchHero's Staryu is now in the Active Spot.
+
+BenchHero's Turn
+BenchHero drew Night Stretcher.
+BenchHero evolved Staryu to Mega Starmie ex in the Active Spot.
+BenchHero played Pokégear 3.0.
+- BenchHero shuffled their deck.
+BenchHero played Night Stretcher.
+- BenchHero moved BenchHero's Snorunt to their hand.
+BenchHero played Snorunt to the Bench.
+BenchHero played Boss's Orders.
+- BenchRival's Riolu was switched with BenchRival's Solrock to become the Active Pokémon.
+BenchRival's Riolu is now in the Active Spot.
+BenchHero attached Basic Water Energy to Mega Starmie ex in the Active Spot.
+BenchHero's Mega Starmie ex used Jetting Blow on BenchRival’s Riolu for 120 damage.
+- BenchRival's Solrock took 50 damage.
+BenchRival's Riolu was Knocked Out!
+BenchHero took a Prize card.
+Poké Pad was added to BenchHero's hand.
+BenchRival's Solrock is now in the Active Spot.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Crushing Hammer.
+- BenchRival flipped a coin and it landed on heads.
+- Basic Water Energy was discarded from BenchHero's Mega Starmie ex.
+BenchRival played Fighting Gong.
+- BenchRival drew Riolu.
+- BenchRival shuffled their deck.
+BenchRival played Riolu to the Bench.
+BenchRival attached Rocky Fighting Energy to Riolu on the Bench.
+BenchRival played Premium Power Pro.
+BenchRival played Unfair Stamp.
+- BenchRival shuffled 4 cards into their deck.
+- BenchHero shuffled 4 cards into their deck.
+   • Crispin, Ignition Energy, Mega Froslass ex, Poké Pad
+- BenchRival drew 5 cards.
+- BenchHero drew 2 cards.
+   • Salvatore, Shaymin
+BenchRival played Lillie's Determination.
+- BenchRival shuffled 4 cards into their deck.
+- BenchRival drew 6 cards.
+BenchRival played Dunsparce to the Bench.
+BenchRival played Night Stretcher.
+- BenchRival moved BenchRival's Riolu to their hand.
+BenchRival played Riolu to the Bench.
+BenchRival's Solrock used Cosmic Beam on BenchHero’s Mega Starmie ex for 100 damage.
+- Damage breakdown:
+   • Base damage: 70 damage
+   • (Item) Premium Power Pro: 30 damage
+   • Total damage: 100 damage
+
+
+BenchHero's Turn
+BenchHero drew Staryu.
+BenchHero played Salvatore.
+- BenchHero evolved Snorunt to Mega Froslass ex on the Bench.
+- BenchHero shuffled their deck.
+BenchHero played Staryu to the Bench.
+BenchHero ended their turn.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Lillie's Determination.
+- BenchRival shuffled 4 cards into their deck.
+- BenchRival drew 6 cards.
+BenchRival played Fighting Gong.
+- BenchRival drew Basic Fighting Energy.
+- BenchRival shuffled their deck.
+BenchRival's Lunatone used Lunar Cycle.
+- BenchRival discarded Basic Fighting Energy.
+- BenchRival drew 3 cards.
+BenchRival evolved Dunsparce to Dudunsparce ex on the Bench.
+BenchRival played Gravity Mountain to the Stadium spot.
+- BenchRival discarded Jamming Tower.
+BenchRival evolved Riolu to Mega Lucario ex on the Bench.
+BenchRival retreated Solrock to the Bench.
+- Basic Fighting Energy was discarded from BenchRival's Solrock.
+BenchRival's Mega Lucario ex is now in the Active Spot.
+BenchRival's Mega Lucario ex used Aura Jab on BenchHero’s Mega Starmie ex for 130 damage.
+- BenchRival attached Basic Fighting Energy to Riolu on the Bench.
+- BenchRival attached Basic Fighting Energy to Dudunsparce ex on the Bench.
+- BenchRival attached Basic Fighting Energy to Dudunsparce ex on the Bench.
+
+BenchHero's Turn
+BenchHero drew Salvatore.
+BenchHero played Salvatore.
+- BenchHero evolved Staryu to Mega Starmie ex on the Bench.
+- BenchHero shuffled their deck.
+BenchHero ended their turn.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival evolved Riolu to Mega Lucario ex on the Bench.
+BenchRival's Mega Lucario ex used Aura Jab on BenchHero’s Mega Starmie ex for 130 damage.
+- BenchRival attached Basic Fighting Energy to Mega Lucario ex on the Bench.
+BenchHero's Mega Starmie ex was Knocked Out!
+Staryu was discarded from BenchHero's Mega Starmie ex.
+BenchRival took 3 Prize cards.
+A card was added to BenchRival's hand.
+A card was added to BenchRival's hand.
+A card was added to BenchRival's hand.
+BenchHero's Budew is now in the Active Spot.
+
+BenchHero's Turn
+BenchHero drew Basic Water Energy.
+BenchHero attached Basic Water Energy to Mega Froslass ex on the Bench.
+BenchHero retreated Budew to the Bench.
+BenchHero's Mega Froslass ex is now in the Active Spot.
+BenchHero's Mega Froslass ex used Resentful Refrain on BenchRival’s Mega Lucario ex for 400 damage.
+- Damage breakdown:
+   • 8 cards in hand: 400 damage
+
+BenchRival's Mega Lucario ex was Knocked Out!
+- 2 cards were discarded from BenchRival's Mega Lucario ex.
+   • Rocky Fighting Energy, Riolu
+BenchHero took 3 Prize cards.
+Ultra Ball was added to BenchHero's hand.
+Lillie's Determination was added to BenchHero's hand.
+Munkidori was added to BenchHero's hand.
+BenchRival's Mega Lucario ex is now in the Active Spot.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Crushing Hammer.
+- BenchRival flipped a coin and it landed on heads.
+- Basic Water Energy was discarded from BenchHero's Mega Froslass ex.
+BenchRival played Buddy-Buddy Poffin.
+- BenchRival shuffled their deck.
+BenchRival played Riolu to the Bench.
+BenchRival played Poké Pad.
+- BenchRival shuffled their deck.
+BenchRival retreated Mega Lucario ex to the Bench.
+- 2 cards were discarded from BenchRival's Mega Lucario ex.
+   • Basic Fighting Energy, Basic Fighting Energy
+BenchRival's Dudunsparce ex is now in the Active Spot.
+BenchRival attached Rocky Fighting Energy to Mega Lucario ex on the Bench.
+BenchRival's Dudunsparce ex used Tenacious Tail on BenchHero’s Mega Froslass ex for 120 damage.
+- Damage breakdown:
+   • 2 Pokémon: 120 damage
+
+
+BenchHero's Turn
+BenchHero drew Froslass.
+BenchHero played Munkidori to the Bench.
+BenchHero played Lillie's Determination.
+- BenchHero shuffled 3 cards into their deck.
+   • Shaymin, Ultra Ball, Froslass
+- BenchHero drew 6 cards.
+   • Hilda, Ultra Ball, Poké Pad, Munkidori, Ignition Energy, Hilda
+BenchHero attached Ignition Energy to Mega Froslass ex in the Active Spot.
+BenchHero retreated Mega Froslass ex to the Bench.
+- Ignition Energy was discarded from BenchHero's Mega Froslass ex.
+BenchHero's Budew is now in the Active Spot.
+BenchHero's Budew used Itchy Pollen on BenchRival’s Dudunsparce ex for 10 damage.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival's Lunatone used Lunar Cycle.
+- BenchRival discarded Basic Fighting Energy.
+- BenchRival drew 3 cards.
+BenchRival played Hilda.
+- BenchRival drew Mega Lucario ex.
+- BenchRival shuffled their deck.
+BenchRival evolved Riolu to Mega Lucario ex on the Bench.
+BenchRival attached Rocky Fighting Energy to Mega Lucario ex on the Bench.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Air Balloon.
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Munkidori, Hilda
+- BenchHero drew Meowth ex.
+- BenchHero shuffled their deck.
+BenchHero played Meowth ex to the Bench.
+BenchHero's Meowth ex used Last-Ditch Catch.
+- BenchHero drew Crispin.
+- BenchHero shuffled their deck.
+BenchHero played Crispin.
+- BenchHero drew Basic Darkness Energy.
+- BenchHero attached Basic Water Energy to Mega Froslass ex on the Bench.
+- BenchHero shuffled their deck.
+BenchHero attached Basic Darkness Energy to Munkidori on the Bench.
+BenchHero retreated Budew to the Bench.
+BenchHero's Mega Froslass ex is now in the Active Spot.
+Opponent conceded. BenchHero wins.
+

@@ -1,0 +1,111 @@
+Setup
+BenchRival chose tails for the opening coin flip.
+BenchRival won the coin toss.
+BenchRival decided to go second.
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Team Rocket's Spidops, Basic Grass Energy, Basic Psychic Energy, Ultra Ball, Basic Grass Energy, Lillie's Clefairy ex, Super Rod
+BenchRival played Pidgey to the Active Spot.
+BenchHero played Lillie's Clefairy ex to the Active Spot.
+
+Turn # 1 - BenchHero's Turn
+BenchHero drew Team Rocket's Archer.
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Basic Grass Energy, Basic Grass Energy
+- BenchHero drew Team Rocket's Tarountula.
+- BenchHero shuffled their deck.
+BenchHero played Team Rocket's Tarountula to the Bench.
+BenchHero attached Basic Psychic Energy to Lillie's Clefairy ex in the Active Spot.
+BenchHero ended their turn.
+
+Turn # 2 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Buddy-Buddy Poffin.
+- BenchRival drew 2 cards and played them to the Bench.
+   • Charmander, Pidgey
+- BenchRival shuffled their deck.
+BenchRival attached Basic Fire Energy to Pidgey in the Active Spot.
+BenchRival played Nest Ball.
+- BenchRival drew Charmander and played it to the Bench.
+- BenchRival shuffled their deck.
+BenchRival attached Technical Machine: Evolution to Pidgey in the Active Spot.
+BenchRival's Pidgey used Evolution.
+- BenchRival evolved Pidgey to Pidgeotto on the Bench.
+- BenchRival evolved Charmander to Charmeleon on the Bench.
+- BenchRival shuffled their deck.
+Technical Machine: Evolution was activated.
+- Technical Machine: Evolution was discarded from BenchRival's Pidgey.
+
+Turn # 3 - BenchHero's Turn
+BenchHero drew Team Rocket's Transceiver.
+BenchHero evolved Team Rocket's Tarountula to Team Rocket's Spidops on the Bench.
+BenchHero played Team Rocket's Transceiver.
+- BenchHero drew Team Rocket's Ariana.
+- BenchHero shuffled their deck.
+BenchHero played Team Rocket's Ariana.
+- BenchHero drew 3 cards.
+   • Team Rocket's Energy, Team Rocket's Giovanni, Team Rocket's Giovanni
+BenchHero's Team Rocket's Spidops used Charging Up.
+- BenchHero attached Basic Grass Energy to Team Rocket's Spidops on the Bench.
+BenchHero attached Team Rocket's Energy to Team Rocket's Spidops on the Bench.
+BenchHero retreated Lillie's Clefairy ex to the Bench.
+- Basic Psychic Energy was discarded from BenchHero's Lillie's Clefairy ex.
+BenchHero's Team Rocket's Spidops is now in the Active Spot.
+BenchHero's Team Rocket's Spidops used Rocket Rush on BenchRival’s Pidgey for 30 damage.
+- Damage breakdown:
+   • 1 Pokémon: 30 damage
+
+
+Turn # 4 - BenchRival's Turn
+BenchRival drew a card.
+BenchRival attached Basic Fire Energy to Charmeleon on the Bench.
+BenchRival played Professor's Research.
+- BenchRival discarded 2 cards.
+   • Counter Catcher, Brock's Scouting
+- BenchRival drew 7 cards.
+BenchRival evolved Pidgeotto to Pidgeot ex on the Bench.
+BenchRival evolved Charmeleon to Charizard ex on the Bench.
+BenchRival's Charizard ex used Infernal Reign.
+- BenchRival attached Basic Fire Energy to Charmander on the Bench.
+- BenchRival attached Basic Fire Energy to Charmander on the Bench.
+- BenchRival attached Basic Fire Energy to Charizard ex on the Bench.
+- BenchRival shuffled their deck.
+BenchRival retreated Pidgey to the Bench.
+- Basic Fire Energy was discarded from BenchRival's Pidgey.
+BenchRival's Charizard ex is now in the Active Spot.
+BenchRival's Pidgeot ex used Quick Search.
+- BenchRival drew a card.
+- BenchRival shuffled their deck.
+BenchRival evolved Charmander to Charmeleon on the Bench.
+BenchRival's Charizard ex used Burning Darkness on BenchHero’s Team Rocket's Spidops for 180 damage.
+- Damage breakdown:
+   • Base damage: 180 damage
+   • 0 Prize cards: 0 damage
+   • Total damage: 180 damage
+
+BenchHero's Team Rocket's Spidops was Knocked Out!
+- 3 cards were discarded from BenchHero's Team Rocket's Spidops.
+   • Basic Grass Energy, Team Rocket's Energy, Team Rocket's Tarountula
+BenchRival took a Prize card.
+A card was added to BenchRival's hand.
+BenchHero's Lillie's Clefairy ex is now in the Active Spot.
+
+Turn # 5 - BenchHero's Turn
+BenchHero drew Earthen Vessel.
+BenchHero played Earthen Vessel.
+- BenchHero discarded Team Rocket's Giovanni.
+- BenchHero drew 2 cards.
+   • Basic Grass Energy, Basic Grass Energy
+- BenchHero shuffled their deck.
+BenchHero played Team Rocket's Archer.
+- BenchHero shuffled 4 cards into their deck.
+   • Super Rod, Team Rocket's Giovanni, Basic Grass Energy, Basic Grass Energy
+- BenchHero shuffled 6 cards into their deck.
+- BenchHero drew 5 cards.
+   • Basic Grass Energy, Basic Grass Energy, Team Rocket's Articuno, Team Rocket's Transceiver, Team Rocket's Transceiver
+- BenchHero drew 3 cards.
+You conceded. BenchRival wins.
+
