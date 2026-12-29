@@ -31,7 +31,22 @@ h2 { font-size: 1.15rem; margin: 28px 0 10px; }
 .site-nav { display: flex; gap: clamp(12px, 3vw, 44px); align-items: flex-end; }
 .nav-item { position: relative; display: block; text-decoration: none; }
 .nav-item button { all: unset; cursor: pointer; display: block; }
-.nav-art { display: block; height: 96px; width: auto; transition: transform .2s ease; transform-origin: 50% 100%; }
+.site-nav { --tablet: 72px; }
+/* every scene scaled so its tablet is --tablet high, and lowered so the tablet's bottom edge meets the line */
+.nav-art { display: block; width: auto; transition: transform .2s ease; transform-origin: 50% 100%;
+  height: calc(var(--tablet) * 200 / (var(--bottom) - var(--top)));
+  margin-bottom: calc(-1 * var(--tablet) * (200 - var(--bottom)) / (var(--bottom) - var(--top))); }
+/* Wide screens: all six scenes on the line. Narrower: four bigger scenes, with Settings and Log out as icons. */
+.nav-utility { display: none; position: absolute; right: var(--gutter); top: 14px; gap: 8px; }
+.util-btn { all: unset; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 10px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--panel); color: var(--ink, #2b2f3a); transition: background .15s, color .15s; }
+.util-btn:hover, .util-btn:focus-visible, .util-btn.active { background: var(--tag); }
+@media (max-width: 1599px) {
+  .site-nav .nav-settings, .site-nav .nav-logout { display: none; }
+  .nav-utility { display: flex; }
+  .site-nav { --tablet: 84px; margin-right: 100px; }
+}
+@media (max-width: 1199px) { .site-nav { --tablet: 64px; } }
 .nav-item:hover .nav-art, .nav-item:focus-visible .nav-art { transform: translateY(-4px) rotate(-2deg); }
 .nav-label { position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%); white-space: nowrap;
   font-family: var(--font-display), system-ui, sans-serif; font-weight: 600; font-size: 1.35rem; text-transform: uppercase;
@@ -41,17 +56,17 @@ h2 { font-size: 1.15rem; margin: 28px 0 10px; }
 .nav-decks .nav-label { color: #1f7fb5; }
 .nav-settings .nav-label { color: #e8964a; }
 .nav-logout .nav-label { color: #11806a; }
-/* Snorlax's arm hangs over the line */
-.nav-logout .nav-art { margin-bottom: -10px; }
 @media (max-width: 760px) {
   .brand-name { display: none; }
   .brand-ball { height: 30px; }
   .brand { padding-bottom: 10px; }
   .site-bar { gap: 6px; padding: 8px 8px 0; }
   .site-nav { gap: 4px; flex: 1; justify-content: space-between; min-width: 0; }
-  .nav-art { height: auto; width: 100%; max-height: 48px; object-fit: contain; }
+  .site-nav { --tablet: 30px; margin-right: 0; }
+  .nav-art { margin-inline: auto; }
+  .nav-utility { position: static; gap: 4px; align-self: center; padding-bottom: 6px; }
+  .util-btn { width: 30px; height: 30px; border-radius: 8px; }
   .nav-item { flex: 1 1 0; min-width: 0; }
-  .nav-logout .nav-art { margin-bottom: -5px; }
   .nav-label { font-size: .62rem; top: calc(100% + 8px); }
   .site-header { margin-bottom: 44px; }
 }
@@ -421,7 +436,8 @@ button.danger { background: var(--loss); color: #fff; }
 }
 
 /* ---- tournaments ---- */
-.nav-tournaments .nav-label { color: #b7791f; }
+.nav-tournaments .nav-label { color: #f35f46; }
+.nav-review .nav-label { color: #00b79e; }
 :root { --tie-row: #fdf3c4; --tie: #a8740a; }
 @media (prefers-color-scheme: dark) { :root { --tie-row: #3a3317; --tie: #f0c95a; } }
 .t-pill { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 99px;
@@ -915,6 +931,29 @@ button.link.help-link { color: var(--accent); text-decoration: underline; text-u
 .prose ul { padding-left: 20px; }
 .danger { background: var(--loss); color: #fff; }
 .invite-table code { font-size: .85rem; }
+
+/* ---- weekly summary ---- */
+.week-range { margin: 2px 0 0; }
+.week-patterns { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 10px; }
+.week-pattern { display: flex; align-items: center; gap: 14px; border-left: 4px solid var(--loss); }
+.week-pattern-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 2px; }
+.week-change { font-weight: 600; font-variant-numeric: tabular-nums; }
+.week-change.up { color: var(--loss); }
+.week-change.down { color: var(--win); }
+
+/* ---- share links ---- */
+.game-page { position: relative; }
+.game-share { position: absolute; right: 0; top: 0; z-index: 2; }
+.share-modal .row { margin-top: 12px; }
+.share-url { display: flex; gap: 8px; }
+.share-url input { flex: 1; min-width: 0; font-family: ui-monospace, monospace; font-size: .85rem; }
+.share-check { display: flex; align-items: center; gap: 8px; margin: 12px 0 4px; font-weight: 500; }
+.share-check input { width: auto; }
+.shared-note { margin: 0 0 12px; }
+.shared-cta .button { display: inline-block; margin-top: 4px; }
+.review-deck { color: var(--muted); font-weight: 500; }
+.review-filters { margin-bottom: 18px; }
+
 /* How sure the log reader is of a tag or a deck, and the one-tap "that's wrong" */
 .pill.auto.conf-medium, .pill.auto.conf-low { border-style: dashed; }
 .pill.auto.conf-low { opacity: .8; }
