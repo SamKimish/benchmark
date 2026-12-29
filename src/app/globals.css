@@ -8,7 +8,7 @@
     --accent: #ef5a4f; --win: #5fd08f; --win-bg: #173525; --loss: #ff8a80; --loss-bg: #3a1a18; --tag: #262a35; --focus: #7aa7ff; --line-red: #e0473e; --win-row: #1a3a29; --loss-row: #3d1f1f; }
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, 'Segoe UI', sans-serif; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font-body), system-ui, -apple-system, 'Segoe UI', sans-serif; }
 a { color: inherit; }
 /* page width grows with the screen, so big and ultra-wide monitors aren't mostly margin */
 :root { --ease: cubic-bezier(0.16, 1, 0.3, 1); }
@@ -942,7 +942,7 @@ button.link.help-link { color: var(--accent); text-decoration: underline; text-u
 .headline-record.bad { color: var(--loss); }
 .headline-loss { display: inline-flex; align-items: center; gap: 8px; font-size: 1.05rem; }
 .headline-loss .pill { margin: 0; height: 26px; font-size: .84rem; }
-.headline-loss .muted { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: .85rem; }
+.headline-loss .muted { font-family: var(--font-body), system-ui, sans-serif; font-size: .85rem; }
 /* TCG Live's own buttons, drawn inline in the copy-a-log steps */
 .live-btn { display: inline-flex; align-items: center; gap: 6px; vertical-align: middle; height: 26px; padding: 0 10px; margin: 0 2px;
   background: #1d1f24; color: #fff; border-radius: 3px; font-weight: 700; font-size: .78rem; letter-spacing: .04em; text-transform: uppercase;
@@ -994,6 +994,156 @@ button.link.help-link { color: var(--accent); text-decoration: underline; text-u
 .parse-warnings { max-width: 640px; margin: -8px auto 16px; padding: 8px 12px; border: 1px dashed var(--line); border-radius: 10px; color: var(--muted); text-align: center; }
 .parse-warnings p { margin: 2px 0; }
 
+/* ---- the playmat: the summary at the top of Matches, laid out like the mat a game is played on ---- */
+:root { --mat: #dfe9e2; --mat-ink: #2f5546; --mat-line: rgba(30, 70, 55, .34); --card: #fff; --card-back: #b3261e; --card-back-2: #c43a30; --card-back-edge: #8f1e18;
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1); }
+@media (prefers-color-scheme: dark) {
+  :root { --mat: #18251f; --mat-ink: #9cc7b3; --mat-line: rgba(156, 199, 179, .3); --card: #222a27; --card-back: #7d1d18; --card-back-2: #8f2620; --card-back-edge: #5c1410; }
+}
+.mat { background: var(--mat); border-radius: 20px; padding: 22px; margin: 0 0 36px; display: grid; gap: 18px;
+  grid-template-columns: minmax(210px, 240px) minmax(0, 1fr) minmax(220px, 260px); grid-template-areas: 'active bench prizes' 'discard discard discard'; }
+.zone { border: 2px dashed var(--mat-line); border-radius: 14px; padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.zone-active { grid-area: active; } .zone-bench { grid-area: bench; } .zone-prizes { grid-area: prizes; } .zone-discard { grid-area: discard; flex-direction: row; align-items: center; flex-wrap: wrap; gap: 10px 18px; }
+.zone-label { margin: 0; font-family: var(--font-body), system-ui, sans-serif; font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--mat-ink); }
+.zone-label span { font-weight: 600; opacity: .8; }
+.zone-discard .zone-label { white-space: nowrap; }
+.zone-note { margin: 0; font-size: .85rem; color: var(--mat-ink); }
+
+/* a card on the mat: lifts when you point at it, presses down when you tap it */
+.mat-card { display: flex; flex-direction: column; gap: 4px; background: var(--card); color: var(--ink); text-decoration: none; border-radius: 12px; padding: 12px;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, .06), 0 6px 14px rgba(30, 70, 55, .1); transition: transform .25s var(--spring), box-shadow .25s var(--ease); }
+@media (hover: hover) { .mat-card:hover { transform: translateY(-5px) rotate(-1.2deg); box-shadow: 0 2px 0 rgba(0, 0, 0, .05), 0 14px 26px rgba(30, 70, 55, .2); } }
+.mat-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; transform: translateY(-5px) rotate(-1.2deg); }
+.mat-card:active { transform: translateY(-1px) scale(.98); transition-duration: .08s; box-shadow: 0 1px 0 rgba(0, 0, 0, .06), 0 3px 8px rgba(30, 70, 55, .14); }
+.mat-card .sprites { display: flex; }
+
+.active-card { flex: 1; padding: 16px; }
+.active-sprites { min-height: 40px; }
+.active-name { font-family: var(--font-display), system-ui, sans-serif; font-weight: 600; font-size: 1.3rem; line-height: 1.1; }
+.active-name .ver { color: var(--muted); font-weight: 500; font-size: .95rem; margin-left: 5px; }
+.active-most { font-size: .85rem; color: var(--muted); }
+.active-rate { font-family: var(--font-display), system-ui, sans-serif; font-weight: 700; font-size: 3.6rem; line-height: 1; letter-spacing: -.03em; margin-top: auto; padding-top: 10px; }
+.active-sub { font-size: .9rem; color: var(--muted); }
+.active-order { display: flex; gap: 14px; font-size: .9rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 8px; margin-top: 6px; }
+.active-order strong { color: var(--ink); font-variant-numeric: tabular-nums; }
+.mat-card.good .active-rate, .mat-card.good .bench-rate { color: var(--win); }
+.mat-card.bad .active-rate, .mat-card.bad .bench-rate { color: var(--loss); }
+
+.bench { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; flex: 1; }
+.bench > li { display: flex; min-width: 0; }
+.bench > li:nth-child(n+6) { display: none; }
+@media (min-width: 1700px) { .bench { grid-template-columns: repeat(8, minmax(0, 1fr)); } .bench > li:nth-child(n+6) { display: flex; } }
+.bench-card { flex: 1; min-width: 0; padding: 10px; }
+.bench-name { font-weight: 600; font-size: .85rem; line-height: 1.25; overflow-wrap: anywhere; }
+.bench-rate { font-family: var(--font-display), system-ui, sans-serif; font-weight: 600; font-size: 1.7rem; line-height: 1; margin-top: auto; padding-top: 6px; color: var(--muted); }
+.bench-n { font-size: .78rem; color: var(--muted); }
+.bench-empty { flex: 1; border: 2px dashed var(--mat-line); border-radius: 12px; display: grid; place-items: center; text-align: center; padding: 8px;
+  font-size: .75rem; color: var(--mat-ink); opacity: .75; }
+
+/* prize cards: a win is a prize taken (face up), a loss stays face down */
+.prizes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; perspective: 600px; }
+.prizes > li { display: flex; min-width: 0; }
+.prize .sprites { display: flex; justify-content: center; min-width: 0; }
+.prize { flex: 1; min-width: 0; overflow: hidden; aspect-ratio: 5 / 7; border-radius: 8px; display: grid; place-items: center; text-decoration: none; position: relative;
+  transition: transform .25s var(--spring); animation: prize-deal .5s var(--ease) both; }
+.prizes > li:nth-child(2) .prize { animation-delay: 60ms; } .prizes > li:nth-child(3) .prize { animation-delay: 120ms; }
+.prizes > li:nth-child(4) .prize { animation-delay: 180ms; } .prizes > li:nth-child(5) .prize { animation-delay: 240ms; } .prizes > li:nth-child(6) .prize { animation-delay: 300ms; }
+@keyframes prize-deal { from { transform: rotateY(90deg) translateY(-6px); } }
+.prize.taken { background: var(--win-row); border: 2px solid var(--win); color: var(--win); }
+.prize-w { position: absolute; right: 5px; bottom: 2px; font-family: var(--font-display), system-ui, sans-serif; font-weight: 700; font-size: .85rem; }
+.prize.down { background: repeating-linear-gradient(45deg, var(--card-back) 0 6px, var(--card-back-2) 6px 12px); border: 2px solid var(--card-back-edge); }
+.prize-ball { width: 22px; height: 22px; border-radius: 50%; background: #fff; border: 3px solid #1b1f2a; }
+.prize.empty { border: 2px dashed var(--mat-line); background: transparent; animation: none; }
+@media (hover: hover) { a.prize:hover { transform: translateY(-4px) rotate(-3deg); } }
+a.prize:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+a.prize:active { transform: scale(.95); transition-duration: .08s; }
+
+/* the discard pile: loss reasons as a fanned spread of cards */
+.discard { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 0; }
+.discard > li { margin-right: -4px; }
+.discard > li:nth-child(odd) .discard-card { --tilt: -2.5deg; } .discard > li:nth-child(even) .discard-card { --tilt: 2deg; }
+.discard-card { display: inline-block; background: var(--card); color: var(--loss); font-weight: 600; font-size: .9rem; text-decoration: none; border-radius: 8px; padding: 7px 14px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .1); transform: rotate(var(--tilt, 0deg)); transition: transform .25s var(--spring), box-shadow .25s var(--ease); position: relative; }
+.discard-card span { color: var(--muted); font-weight: 500; font-variant-numeric: tabular-nums; }
+@media (hover: hover) { .discard-card:hover { transform: translateY(-4px) rotate(0deg); box-shadow: 0 8px 16px rgba(0, 0, 0, .14); z-index: 1; } }
+.discard-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; transform: translateY(-4px) rotate(0deg); z-index: 1; }
+.discard-card:active { transform: scale(.97); transition-duration: .08s; }
+.anchor { scroll-margin-top: 20px; }
+html { scroll-behavior: smooth; }
+
+@media (max-width: 1099px) {
+  .mat { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: 'active prizes' 'bench bench' 'discard discard'; }
+}
+@media (max-width: 640px) {
+  .mat { padding: 12px; gap: 12px; border-radius: 16px; margin-bottom: 28px; grid-template-columns: minmax(0, 1fr); grid-template-areas: 'active' 'prizes' 'bench' 'discard'; }
+  .zone { padding: 10px 10px 12px; }
+  .active-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 12px; align-items: start; padding: 12px 14px; }
+  .active-sprites { min-height: 0; }
+  .active-rate { grid-column: 2; grid-row: 1 / span 3; align-self: center; font-size: 2.8rem; padding-top: 0; margin-top: 0; }
+  .active-sub, .active-order { grid-column: 1 / -1; }
+  /* the bench scrolls sideways on a phone, one card at a time */
+  .bench { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 8px; margin: -4px -2px 0; gap: 8px; }
+  .bench > li { flex: 0 0 132px; scroll-snap-align: start; }
+  .bench-empty { display: none !important; }
+  .bench > li:nth-child(n+6) { display: flex; }
+  .bench-card { min-height: 150px; }
+  .prizes { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
+  .prize .sprite + .sprite { display: none; }
+  .zone-discard { flex-direction: column; align-items: flex-start; }
+  .zone-discard .zone-label { width: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .prize { animation: none; }
+  html { scroll-behavior: auto; }
+  .mat-card, .prize, .discard-card { transition: none; }
+}
+
+/* ---- Sign in and Join: the form laid out on the playmat ---- */
+.auth-mat { max-width: 520px; margin: 24px auto 0; background: var(--mat); border-radius: 20px; padding: 24px 22px; display: flex; flex-direction: column; gap: 14px; }
+.auth-mat > .zone-label { margin: 0 0 -10px; }
+.auth-title { margin: 0; font-size: clamp(1.9rem, 6vw, 2.4rem); letter-spacing: -.02em; line-height: 1.05; }
+.auth-lede { margin: -4px 0 0; color: var(--mat-ink); font-size: 1rem; }
+.auth-form { display: flex; flex-direction: column; gap: 14px; }
+.auth-form .zone { gap: 8px; }
+.auth-form input[type=email], .auth-form input[type=password] { width: 100%; box-sizing: border-box; height: 48px; font: inherit; font-size: 16px; padding: 0 12px;
+  border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--ink); transition: border-color .15s, box-shadow .15s; }
+.auth-form input:focus-visible { outline: none; border-color: var(--focus); box-shadow: 0 0 0 3px color-mix(in srgb, var(--focus) 25%, transparent); }
+.auth-check { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: .95rem; }
+.auth-check input { width: 20px; height: 20px; accent-color: var(--accent); margin: 0; }
+.auth-submit { height: 52px; border-radius: 12px; font-family: var(--font-display), system-ui, sans-serif; font-weight: 600; font-size: 1.1rem;
+  box-shadow: 0 3px 0 #8f1e18; transition: transform .15s var(--ease), box-shadow .15s var(--ease), filter .15s; display: flex; align-items: center; justify-content: center; }
+@media (hover: hover) { .auth-submit:hover:not(:disabled) { filter: brightness(1.06); transform: translateY(-1px); box-shadow: 0 4px 0 #8f1e18; } }
+.auth-submit:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.auth-submit:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 0 0 #8f1e18; transition-duration: .06s; }
+.auth-submit:disabled { cursor: progress; opacity: .85; }
+.auth-foot { margin: 2px 0 0; text-align: center; font-size: .92rem; color: var(--mat-ink); }
+.auth-error { margin: 0; background: var(--card); color: var(--loss); border: 2px solid var(--loss); border-radius: 10px; padding: 8px 12px; font-weight: 500;
+  animation: auth-shake .35s var(--ease); }
+@keyframes auth-shake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+.auth-sent { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; border: 2px dashed var(--mat-line); border-radius: 14px; padding: 16px; }
+.auth-sent p { margin: 0; font-size: 1.02rem; }
+.auth-sent-card { width: 54px; aspect-ratio: 5 / 7; border-radius: 8px; display: grid; place-items: center; border: 2px solid var(--card-back-edge);
+  background: repeating-linear-gradient(45deg, var(--card-back) 0 6px, var(--card-back-2) 6px 12px); animation: prize-deal .6s var(--spring) both; }
+
+/* the invite code as eight cards: the input lies over them, see-through, so it still types and pastes */
+.invite-cards { position: relative; }
+.invite-cards input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; font-size: 16px; cursor: text; border: 0; padding: 0; }
+.invite-row { display: flex; align-items: center; gap: 6px; }
+.invite-dash { flex: none; width: 8px; height: 2px; background: var(--mat-ink); }
+.invite-card { position: relative; flex: 1 1 0; min-width: 0; max-width: 46px; aspect-ratio: 5 / 7; perspective: 400px; }
+.invite-back, .invite-face { position: absolute; inset: 0; border-radius: 6px; backface-visibility: hidden; transition: transform .35s var(--spring); }
+.invite-back { background: repeating-linear-gradient(45deg, var(--card-back) 0 5px, var(--card-back-2) 5px 10px); border: 2px solid var(--card-back-edge); }
+.invite-face { transform: rotateY(180deg); background: var(--card); border: 2px solid var(--ink); display: grid; place-items: center;
+  font-family: var(--font-display), system-ui, sans-serif; font-weight: 600; font-size: clamp(1rem, 4.5vw, 1.35rem); color: var(--ink); }
+.invite-card.up .invite-back { transform: rotateY(-180deg); }
+.invite-card.up .invite-face { transform: rotateY(0deg); }
+.invite-cards:focus-within .invite-card.next:not(.up) .invite-back { box-shadow: 0 0 0 3px var(--focus); }
+.invite-cards:focus-within .invite-card.next.up .invite-face { box-shadow: 0 0 0 3px var(--focus); }
+.invite-cards.long input { position: static; opacity: 1; height: 48px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--card);
+  font-family: var(--font-display), system-ui, sans-serif; font-size: 1.1rem; letter-spacing: .1em; text-transform: uppercase; }
+.invite-cards.long .invite-row { display: none; }
+@media (max-width: 640px) { .auth-mat { margin-top: 4px; padding: 18px 14px; border-radius: 16px; } }
+@media (prefers-reduced-motion: reduce) { .invite-back, .invite-face { transition: none; } .auth-error, .auth-sent-card { animation: none; } }
 /* Everything clickable answers the mouse, a press and the keyboard alike; state changes ease in instead of jumping. */
 button, .button { transition: background-color .15s var(--ease), color .15s var(--ease), filter .15s var(--ease), transform .15s var(--ease), box-shadow .15s var(--ease); }
 button:not(:disabled):hover, .button:hover { filter: brightness(1.08); }
