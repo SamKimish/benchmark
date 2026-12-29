@@ -871,7 +871,7 @@
   ],
   "confidence": {
    "my_archetype": "medium",
-   "opp_archetype": "high",
+   "opp_archetype": "medium",
    "tags": {
     "Mulligan": "high",
     "Slow start": "medium",

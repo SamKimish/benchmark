@@ -305,7 +305,18 @@ export function gameStats(raw: string, opts: { me?: string; archetype?: string |
   // a side that showed a Crushing Hammer (played, drawn, in the opening hand...) is the hammer version of its deck ('Dragapult + Hammers')
   const hammered = (who: string | null, key: string | null) =>
     key && who && showedCard(text, who, [g.me, g.opp].filter((n): n is string => !!n), 'Crushing Hammer') ? withHammer(key) : key
-  const myGuess = guessArchetype(myMons), oppGuess = guessArchetype(oppMons)
+  // attacks each Pokémon made, so a deck is named after what it attacked with, not a Bench engine
+  const attacks = (who: string | null) => {
+    const out: Record<string, number> = {}
+    if (!who) return out
+    const re = new RegExp(`^${esc(who)}'s (.+?) used (.+?) on `)
+    for (const ln of text.split('\n')) {
+      const m = ln.match(re)
+      if (m && !NON_DAMAGE.has(m[2]) && !ABILITIES.has(m[2])) out[m[1]] = (out[m[1]] ?? 0) + 1
+    }
+    return out
+  }
+  const myGuess = guessArchetype(myMons, attacks(g.me)), oppGuess = guessArchetype(oppMons, attacks(g.opp))
   const myArch = opts.archetype ?? hammered(g.me, myGuess.slug)
   const oppArch = hammered(g.opp, oppGuess.slug)
   const plan = planFor(baseArchetype(myArch), opts.attackers, myMons)

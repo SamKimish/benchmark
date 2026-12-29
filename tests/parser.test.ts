@@ -203,3 +203,22 @@ describe('warnings and confidence', () => {
     expect(guessArchetype(['Fezandipiti ex'])).toEqual({ slug: null, confidence: 'low' })
   })
 })
+
+describe('naming a deck after its attacker', () => {
+  it("names Mega Gardevoir, not N's Zoroark drawing cards on the Bench", async () => {
+    const s = gameStats(fixture('gardevoir-zoroark.txt'))
+    expect(s.opp_archetype).toBe('gardevoir-mega')
+    expect(s.confidence.opp_archetype).toBe('medium')
+    const { prettyArch } = await import('@/lib/format')
+    expect(prettyArch(s.opp_archetype)).toBe('Mega Gardevoir')
+  })
+
+  it('keeps the deck when its own Pokémon did the attacking, or a pre-evolution of them did', async () => {
+    const { guessArchetype } = await import('@/lib/parser/archetype')
+    const zoroark = ["N's Zorua", "N's Zoroark ex"]
+    expect(guessArchetype(zoroark, { "N's Zoroark ex": 4 }).slug).toBe('zoroark')
+    expect(guessArchetype(zoroark, { "N's Zorua": 3 }).slug).toBe('zoroark')
+    // one tech attack doesn't rename it
+    expect(guessArchetype([...zoroark, 'Yveltal'], { Yveltal: 1, "N's Zoroark ex": 3 }).slug).toBe('zoroark')
+  })
+})

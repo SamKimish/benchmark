@@ -1,0 +1,387 @@
+Setup
+Kimish17 chose tails for the opening coin flip.
+Rival77 won the coin toss.
+Rival77 decided to go first.
+Kimish17 drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Buddy-Buddy Poffin, Shaymin, Drakloak, Poké Pad, Lillie's Determination, Munkidori, Lillie's Determination
+Rival77 drew 7 cards for the opening hand.
+- 7 drawn cards.
+Kimish17 played Munkidori to the Active Spot.
+Rival77 played Ralts to the Active Spot.
+
+Rival77's Turn
+Rival77 drew a card.
+Rival77 played N's Zorua to the Bench.
+Rival77 played Buddy-Buddy Poffin.
+- Rival77 drew 2 cards and played them to the Bench.
+   • Ralts, Ralts
+- Rival77 shuffled their deck.
+Rival77 played Buddy-Buddy Poffin.
+- Rival77 drew 2 cards and played them to the Bench.
+   • N's Zorua, N's Zorua
+- Rival77 shuffled their deck.
+Rival77 played Poké Pad.
+- Rival77 drew Kirlia.
+- Rival77 shuffled their deck.
+Rival77 ended their turn.
+
+Kimish17's Turn
+Kimish17 drew Drakloak.
+Kimish17 played Buddy-Buddy Poffin.
+- Kimish17 drew 2 cards and played them to the Bench.
+   • Dreepy, Dreepy
+- Kimish17 shuffled their deck.
+Kimish17 played Poké Pad.
+- Kimish17 drew Budew.
+- Kimish17 shuffled their deck.
+Kimish17 played Budew to the Bench.
+Kimish17 played Lillie's Determination.
+- Kimish17 shuffled 4 cards into their deck.
+   • Shaymin, Drakloak, Lillie's Determination, Drakloak
+- Kimish17 drew 8 cards.
+   • Night Stretcher, Boss's Orders, Meowth ex, Buddy-Buddy Poffin, Rosa's Encouragement, Lillie's Determination, Drakloak, Buddy-Buddy Poffin
+Kimish17 played Buddy-Buddy Poffin.
+- Kimish17 drew 2 cards and played them to the Bench.
+   • Dunsparce, Dreepy
+- Kimish17 shuffled their deck.
+Kimish17 ended their turn.
+
+Rival77's Turn
+Rival77 drew a card.
+Rival77 evolved Ralts to Kirlia in the Active Spot.
+Rival77 played Lillie's Determination.
+- Rival77 shuffled 3 cards into their deck.
+- Rival77 drew 8 cards.
+Rival77 evolved Ralts to Kirlia on the Bench.
+Rival77 attached Basic Psychic Energy to Kirlia in the Active Spot.
+Rival77's Kirlia used Call Sign.
+- Rival77 drew 3 cards.
+   • N's Zoroark ex, N's Zoroark ex, N's Zoroark ex
+- Rival77 shuffled their deck.
+
+Kimish17's Turn
+Kimish17 drew Poké Pad.
+Kimish17 evolved Dreepy to Drakloak on the Bench.
+Kimish17 played Poké Pad.
+- Kimish17 drew Drakloak.
+- Kimish17 shuffled their deck.
+Kimish17 evolved Dreepy to Drakloak on the Bench.
+Kimish17 played Lillie's Determination.
+- Kimish17 shuffled 5 cards into their deck.
+   • Night Stretcher, Boss's Orders, Meowth ex, Buddy-Buddy Poffin, Rosa's Encouragement
+- Kimish17 drew 8 cards.
+   • Poké Pad, Basic Fire Energy, Basic Darkness Energy, Drakloak, Basic Fire Energy, Drakloak, Night Stretcher, Boss's Orders
+Kimish17 evolved Dreepy to Drakloak on the Bench.
+Kimish17's Drakloak used Recon Directive.
+- Kimish17 drew Risky Ruins.
+Kimish17's Drakloak used Recon Directive.
+- Kimish17 drew Crispin.
+Kimish17's Drakloak used Recon Directive.
+- Kimish17 drew Dragapult ex.
+Kimish17 played Poké Pad.
+- Kimish17 drew Dudunsparce.
+- Kimish17 shuffled their deck.
+Kimish17 evolved Dunsparce to Dudunsparce on the Bench.
+Kimish17 played Dudunsparce.
+- Kimish17 drew 3 cards.
+   • Ultra Ball, Crispin, Dunsparce
+- Kimish17 shuffled 2 cards into their deck.
+   • Dudunsparce, Dunsparce
+Kimish17 played Risky Ruins to the Stadium spot.
+Kimish17 played Dunsparce to the Bench.
+Risky Ruins was activated.
+- Kimish17 put 2 damage counters on Kimish17's Dunsparce.
+Kimish17 attached Basic Darkness Energy to Munkidori in the Active Spot.
+Kimish17's Munkidori used Adrena-Brain.
+- Kimish17 moved 2 damage counters from Kimish17's Dunsparce to Kimish17's Kirlia.
+Kimish17 retreated Munkidori to the Bench.
+- Basic Darkness Energy was discarded from Kimish17's Munkidori.
+Kimish17's Budew is now in the Active Spot.
+Kimish17's Budew used Itchy Pollen on Rival77’s Kirlia for 10 damage.
+
+Rival77's Turn
+Rival77 drew a card.
+Rival77 played N's Castle to the Stadium spot.
+- Kimish17 discarded Risky Ruins.
+Rival77 attached Hero's Cape to Kirlia in the Active Spot.
+Rival77 evolved Kirlia to Mega Gardevoir ex in the Active Spot.
+Rival77 evolved N's Zorua to N's Zoroark ex on the Bench.
+Rival77 evolved N's Zorua to N's Zoroark ex on the Bench.
+Rival77 evolved N's Zorua to N's Zoroark ex on the Bench.
+Rival77 played Lillie's Determination.
+- Rival77 shuffled 3 cards into their deck.
+- Rival77 drew 8 cards.
+Rival77 evolved Ralts to Kirlia on the Bench.
+Rival77's N's Zoroark ex used Trade.
+- Rival77 discarded Poké Pad.
+- Rival77 drew 2 cards.
+Rival77's N's Zoroark ex used Trade.
+- Rival77 discarded Dawn.
+- Rival77 drew 2 cards.
+Rival77's N's Zoroark ex used Trade.
+- Rival77 discarded Rare Candy.
+- Rival77 drew 2 cards.
+Rival77's Mega Gardevoir ex used Overflowing Wishes.
+- Rival77 attached Basic Psychic Energy to N's Zoroark ex on the Bench.
+- Rival77 attached Basic Psychic Energy to Kirlia on the Bench.
+- Rival77 attached Basic Psychic Energy to Kirlia on the Bench.
+- Rival77 attached Basic Psychic Energy to N's Zoroark ex on the Bench.
+- Rival77 attached Basic Psychic Energy to N's Zoroark ex on the Bench.
+- Rival77 shuffled their deck.
+
+Kimish17's Turn
+Kimish17 drew Dragapult ex.
+Kimish17's Drakloak used Recon Directive.
+- Kimish17 drew Judge.
+Kimish17's Drakloak used Recon Directive.
+- Kimish17 drew Boss's Orders.
+Kimish17's Drakloak used Recon Directive.
+- Kimish17 drew Dudunsparce.
+Kimish17 evolved Dunsparce to Dudunsparce on the Bench.
+Kimish17 played Dudunsparce.
+- Kimish17 drew 3 cards.
+   • Lillie's Determination, Basic Fire Energy, Poké Pad
+- Kimish17 shuffled 2 cards into their deck.
+   • Dudunsparce, Dunsparce
+Kimish17 played Crispin.
+- Kimish17 drew Basic Fire Energy.
+- Kimish17 attached Basic Psychic Energy to Drakloak on the Bench.
+- Kimish17 shuffled their deck.
+Kimish17 attached Basic Fire Energy to Drakloak on the Bench.
+Kimish17 evolved Drakloak to Dragapult ex on the Bench.
+Kimish17 played Poké Pad.
+- Kimish17 drew Dunsparce.
+- Kimish17 shuffled their deck.
+Kimish17 played Dunsparce to the Bench.
+Kimish17 retreated Budew to the Bench.
+Kimish17's Dragapult ex is now in the Active Spot.
+Kimish17's Dragapult ex used Phantom Dive on Rival77’s Mega Gardevoir ex for 200 damage.
+- Kimish17 put 2 damage counters on Kimish17's Kirlia.
+- Kimish17 put 4 damage counters on Kimish17's Kirlia.
+
+Rival77's Turn
+Rival77 drew a card.
+Rival77 played Wally's Compassion.
+- Rival77's Mega Gardevoir ex healed 210 damage.
+- Rival77 moved Rival77's Basic Psychic Energy to their hand.
+Rival77 attached Telepathic Psychic Energy to Mega Gardevoir ex in the Active Spot.
+Rival77's N's Zoroark ex used Trade.
+- Rival77 discarded Basic Psychic Energy.
+- Rival77 drew 2 cards.
+Rival77's N's Zoroark ex used Trade.
+- Rival77 discarded Rare Candy.
+- Rival77 drew 2 cards.
+Rival77's N's Zoroark ex used Trade.
+- Rival77 discarded Buddy-Buddy Poffin.
+- Rival77 drew 2 cards.
+Rival77 played N's PP Up.
+- Rival77 attached Basic Psychic Energy to N's Zoroark ex on the Bench.
+Rival77's Mega Gardevoir ex used Mega Symphonia on Kimish17’s Dragapult ex for 350 damage.
+- Damage breakdown:
+   • 7 attached Energy: 350 damage
+
+Kimish17's Dragapult ex was Knocked Out!
+- 4 cards were discarded from Kimish17's Dragapult ex.
+   • Basic Psychic Energy, Basic Fire Energy, Drakloak, Dreepy
+Rival77 took 2 Prize cards.
+A card was added to Rival77's hand.
+A card was added to Rival77's hand.
+Kimish17's Budew is now in the Active Spot.
+
+Kimish17's Turn
+Kimish17 drew Unfair Stamp.
+Kimish17's Drakloak used Recon Directive.
+- Kimish17 drew Basic Darkness Energy.
+Kimish17's Drakloak used Recon Directive.
+- Kimish17 drew Night Stretcher.
+Kimish17 evolved Drakloak to Dragapult ex on the Bench.
+Kimish17 played Ultra Ball.
+- Kimish17 discarded 2 cards.
+   • Drakloak, Judge
+- Kimish17 drew Dudunsparce.
+- Kimish17 shuffled their deck.
+Kimish17 evolved Dunsparce to Dudunsparce on the Bench.
+Kimish17 played Dudunsparce.
+- Kimish17 drew 3 cards.
+   • Risky Ruins, Meowth ex, Jamming Tower
+- Kimish17 shuffled 2 cards into their deck.
+   • Dudunsparce, Dunsparce
+Kimish17 played Meowth ex to the Bench.
+Kimish17's Meowth ex used Last-Ditch Catch.
+- Kimish17 drew Rosa's Encouragement.
+- Kimish17 shuffled their deck.
+Kimish17 played Rosa's Encouragement.
+- Kimish17 attached Basic Psychic Energy to Dragapult ex on the Bench.
+- Kimish17 attached Basic Fire Energy to Dragapult ex on the Bench.
+Kimish17 attached Basic Darkness Energy to Munkidori on the Bench.
+Kimish17 played Risky Ruins to the Stadium spot.
+- Rival77 discarded N's Castle.
+Kimish17 played Night Stretcher.
+- Kimish17 moved Kimish17's Dreepy to their hand.
+Kimish17 played Dreepy to the Bench.
+Risky Ruins was activated.
+- Kimish17 put 2 damage counters on Kimish17's Dreepy.
+Kimish17 played Unfair Stamp.
+- Kimish17 shuffled 9 cards into their deck.
+   • Basic Fire Energy, Basic Fire Energy, Night Stretcher, Boss's Orders, Crispin, Boss's Orders, Lillie's Determination, Basic Fire Energy, Jamming Tower
+- Rival77 shuffled 14 cards into their deck.
+- Kimish17 drew 5 cards.
+   • Basic Psychic Energy, Dunsparce, Buddy-Buddy Poffin, Dudunsparce, Dudunsparce ex
+- Rival77 drew 2 cards.
+Kimish17's Munkidori used Adrena-Brain.
+- Kimish17 moved 2 damage counters from Kimish17's Dreepy to Kimish17's Kirlia.
+Kimish17 retreated Budew to the Bench.
+Kimish17's Dragapult ex is now in the Active Spot.
+Kimish17's Dragapult ex used Phantom Dive on Rival77’s Mega Gardevoir ex for 200 damage.
+- Kimish17 put 4 damage counters on Kimish17's Kirlia.
+- Kimish17 put 2 damage counters on Kimish17's N's Zoroark ex.
+Rival77's Kirlia was Knocked Out!
+- 2 cards were discarded from Rival77's Kirlia.
+   • Basic Psychic Energy, Ralts
+Kimish17 took a Prize card.
+Boss's Orders was added to Kimish17's hand.
+
+Rival77's Turn
+Rival77 drew a card.
+Rival77's N's Zoroark ex used Trade.
+- Rival77 discarded Dawn.
+- Rival77 drew 2 cards.
+Rival77's N's Zoroark ex used Trade.
+- Rival77 discarded Dawn.
+- Rival77 drew 2 cards.
+Rival77's N's Zoroark ex used Trade.
+- Rival77 discarded Special Red Card.
+- Rival77 drew 2 cards.
+Rival77 attached Telepathic Psychic Energy to Mega Gardevoir ex in the Active Spot.
+Telepathic Psychic Energy was activated.
+- Rival77 shuffled their deck.
+Rival77 played Judge.
+- Rival77 shuffled 4 cards into their deck.
+- Kimish17 shuffled 6 cards into their deck.
+   • Basic Psychic Energy, Dunsparce, Buddy-Buddy Poffin, Dudunsparce, Dudunsparce ex, Boss's Orders
+- Rival77 drew 4 cards.
+- Kimish17 drew 4 cards.
+   • Crispin, Buddy-Buddy Poffin, Night Stretcher, Lillie's Determination
+Rival77 played N's PP Up.
+- Rival77 attached Basic Psychic Energy to N's Zoroark ex on the Bench.
+Rival77's Mega Gardevoir ex used Mega Symphonia on Kimish17’s Dragapult ex for 400 damage.
+- Damage breakdown:
+   • 8 attached Energy: 400 damage
+
+Kimish17's Dragapult ex was Knocked Out!
+- 4 cards were discarded from Kimish17's Dragapult ex.
+   • Basic Psychic Energy, Basic Fire Energy, Drakloak, Dreepy
+Rival77 took 2 Prize cards.
+A card was added to Rival77's hand.
+A card was added to Rival77's hand.
+Kimish17's Budew is now in the Active Spot.
+
+Kimish17's Turn
+Kimish17 drew Boss's Orders.
+Kimish17's Drakloak used Recon Directive.
+- Kimish17 drew Buddy-Buddy Poffin.
+Kimish17 played Night Stretcher.
+- Kimish17 moved Kimish17's Drakloak to their hand.
+Kimish17 evolved Dreepy to Drakloak on the Bench.
+Kimish17's Drakloak used Recon Directive.
+- Kimish17 drew Night Stretcher.
+Kimish17 played Night Stretcher.
+- Kimish17 moved Kimish17's Basic Psychic Energy to their hand.
+Kimish17 played Crispin.
+- Kimish17 drew Basic Fire Energy.
+- Kimish17 attached Basic Psychic Energy to Munkidori on the Bench.
+- Kimish17 shuffled their deck.
+Kimish17 attached Basic Fire Energy to Drakloak on the Bench.
+Kimish17 retreated Budew to the Bench.
+Kimish17's Munkidori is now in the Active Spot.
+Kimish17 played Buddy-Buddy Poffin.
+- Kimish17 drew Dunsparce and played it to the Bench.
+- Kimish17 shuffled their deck.
+Risky Ruins was activated.
+- Kimish17 put 2 damage counters on Kimish17's Dunsparce.
+Kimish17's Munkidori used Adrena-Brain.
+- Kimish17 moved 2 damage counters from Kimish17's Dunsparce to Kimish17's Mega Gardevoir ex.
+Kimish17's Munkidori used Mind Bend on Rival77’s Mega Gardevoir ex for 60 damage.
+- Rival77's Mega Gardevoir ex is now Confused.
+
+Rival77's Turn
+Rival77 drew a card.
+Rival77's N's Zoroark ex used Trade.
+- Rival77 discarded N's Zorua.
+- Rival77 drew 2 cards.
+Rival77's N's Zoroark ex used Trade.
+- Rival77 discarded N's Zoroark ex.
+- Rival77 drew 2 cards.
+Rival77's N's Zoroark ex used Trade.
+- Rival77 discarded Buddy-Buddy Poffin.
+- Rival77 drew 2 cards.
+Rival77 played N's Castle to the Stadium spot.
+- Kimish17 discarded Risky Ruins.
+Rival77 played AZ's Tranquility.
+- Rival77's N's Zoroark ex was switched with Rival77's Mega Gardevoir ex to become the Active Pokémon.
+- Rival77's Mega Gardevoir ex healed 80 damage.
+Rival77's N's Zoroark ex is now in the Active Spot.
+Rival77 retreated N's Zoroark ex to the Bench.
+Rival77's Mega Gardevoir ex is now in the Active Spot.
+Rival77 attached Basic Psychic Energy to N's Zoroark ex on the Bench.
+Rival77's Mega Gardevoir ex used Mega Symphonia on Kimish17’s Munkidori for 450 damage.
+- Damage breakdown:
+   • 9 attached Energy: 450 damage
+
+Kimish17's Munkidori was Knocked Out!
+- 2 cards were discarded from Kimish17's Munkidori.
+   • Basic Darkness Energy, Basic Psychic Energy
+Rival77 took a Prize card.
+A card was added to Rival77's hand.
+Kimish17's Budew is now in the Active Spot.
+
+Kimish17's Turn
+Kimish17 drew Basic Fire Energy.
+Kimish17's Drakloak used Recon Directive.
+- Kimish17 drew Jamming Tower.
+Kimish17's Drakloak used Recon Directive.
+- Kimish17 drew Dunsparce.
+Kimish17 attached Basic Psychic Energy to Drakloak on the Bench.
+Kimish17 played Jamming Tower to the Stadium spot.
+- Rival77 discarded N's Castle.
+Kimish17 played Buddy-Buddy Poffin.
+- Kimish17 shuffled their deck.
+Kimish17 played Lillie's Determination.
+- Kimish17 shuffled 3 cards into their deck.
+   • Boss's Orders, Basic Fire Energy, Dunsparce
+- Kimish17 drew 6 cards.
+   • Basic Fire Energy, Boss's Orders, Shaymin, Dudunsparce, Basic Fire Energy, Dunsparce
+Kimish17 evolved Dunsparce to Dudunsparce on the Bench.
+Kimish17 played Dudunsparce.
+- Kimish17 drew 3 cards.
+   • Lillie's Determination, Boss's Orders, Dragapult ex
+- Kimish17 shuffled 2 cards into their deck.
+   • Dudunsparce, Dunsparce
+Kimish17 evolved Drakloak to Dragapult ex on the Bench.
+Kimish17 retreated Budew to the Bench.
+Kimish17's Dragapult ex is now in the Active Spot.
+Kimish17's Dragapult ex used Phantom Dive on Rival77’s Mega Gardevoir ex for 200 damage.
+- Kimish17 put 6 damage counters on Kimish17's Kirlia.
+Rival77's Mega Gardevoir ex was Knocked Out!
+- 5 cards were discarded from Rival77's Mega Gardevoir ex.
+   • Telepathic Psychic Energy, Telepathic Psychic Energy, Kirlia, Ralts, Hero's Cape
+Rival77's Kirlia was Knocked Out!
+- 2 cards were discarded from Rival77's Kirlia.
+   • Basic Psychic Energy, Ralts
+Kimish17 took 4 Prize cards.
+Dreepy was added to Kimish17's hand.
+Ultra Ball was added to Kimish17's hand.
+Budew was added to Kimish17's hand.
+Moltres was added to Kimish17's hand.
+Rival77's N's Zoroark ex is now in the Active Spot.
+
+Rival77's Turn
+Rival77 drew a card.
+Rival77's N's Zoroark ex used Trade.
+- Rival77 discarded Lillie's Determination.
+- Rival77 drew 2 cards.
+Rival77 played Poké Pad.
+- Rival77 drew Ralts.
+- Rival77 shuffled their deck.
+Opponent conceded. Kimish17 wins.
