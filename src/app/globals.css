@@ -915,3 +915,16 @@ button.link.help-link { color: var(--accent); text-decoration: underline; text-u
 .prose ul { padding-left: 20px; }
 .danger { background: var(--loss); color: #fff; }
 .invite-table code { font-size: .85rem; }
+/* How sure the log reader is of a tag or a deck, and the one-tap "that's wrong" */
+.pill.auto.conf-medium, .pill.auto.conf-low { border-style: dashed; }
+.pill.auto.conf-low { opacity: .8; }
+.pill .conf-q { font-weight: 700; margin-left: -3px; }
+.verdict { display: inline-flex; align-items: center; position: relative; }
+.verdict-wrong { display: inline-grid; place-items: center; width: 22px; height: 22px; margin-left: -4px; padding: 0;
+  border: 0; border-radius: 99px; background: transparent; color: var(--muted); font-size: 1rem; line-height: 1; cursor: pointer; }
+.verdict-wrong:hover, .verdict-wrong:focus-visible { color: var(--loss); background: var(--tag); }
+.verdict-thanks { align-self: center; }
+.deck-guess { display: block; font-size: .75rem; color: var(--muted); margin-top: 2px; }
+.link-btn { padding: 0; border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.parse-warnings { max-width: 640px; margin: -8px auto 16px; padding: 8px 12px; border: 1px dashed var(--line); border-radius: 10px; color: var(--muted); text-align: center; }
+.parse-warnings p { margin: 2px 0; }

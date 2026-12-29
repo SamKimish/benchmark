@@ -3,7 +3,7 @@ import { gameStats } from './parser'
 import { normalize } from './parser/text'
 
 /** Bump when the parser's output changes, so saved games can be analysed again (2: win reasons, Hammer decks; 3: Retreat locked; 4: Ability locked). */
-export const PARSER_VERSION = 7   // 6: result read from the last "wins." line (Boomerang Energy after the win); 7: game plans for any deck
+export const PARSER_VERSION = 8   // 8: confidence and warnings in stats; 7: game plans for any deck; 6: result read from the last "wins." line (Boomerang Energy after the win)
 
 export const logHash = (log: string) => createHash('sha256').update(normalize(log).trim()).digest('hex')
 

@@ -1,0 +1,175 @@
+Setup
+BenchHero chose tails for the opening coin flip.
+BenchRival won the coin toss.
+BenchRival decided to go first.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Basic Psychic Energy, Basic Psychic Energy, Ralts, Munkidori, Iono, Earthen Vessel, Rare Candy
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero played Munkidori to the Active Spot.
+BenchHero played Ralts to the Bench.
+BenchRival played Team Rocket's Articuno to the Active Spot.
+
+[playerName]'s Turn
+BenchRival drew a card.
+BenchRival played Team Rocket's Sneasel to the Bench.
+BenchRival ended their turn.
+
+[playerName]'s Turn
+BenchHero drew Lillie's Determination.
+BenchHero played Earthen Vessel.
+- BenchHero discarded Basic Psychic Energy.
+- BenchHero drew 2 cards.
+   • Basic Psychic Energy, Basic Psychic Energy
+- BenchHero shuffled their deck.
+BenchHero attached Basic Psychic Energy to Munkidori in the Active Spot.
+BenchHero played Lillie's Determination.
+- BenchHero shuffled 4 cards into their deck.
+   • Basic Psychic Energy, Iono, Rare Candy, Basic Psychic Energy
+- BenchHero drew 8 cards.
+   • Rare Candy, Night Stretcher, Iono, Frillish, Munkidori, Earthen Vessel, Secret Box, Gardevoir ex
+BenchHero played Earthen Vessel.
+- BenchHero discarded Munkidori.
+- BenchHero drew 2 cards.
+   • Basic Psychic Energy, Basic Psychic Energy
+- BenchHero shuffled their deck.
+BenchHero played Secret Box.
+- BenchHero discarded 3 cards.
+   • Frillish, Basic Psychic Energy, Basic Psychic Energy
+- BenchHero drew 4 cards.
+   • Buddy-Buddy Poffin, Technical Machine: Evolution, Arven, Artazon
+- BenchHero shuffled their deck.
+BenchHero played Buddy-Buddy Poffin.
+- BenchHero drew 2 cards and played them to the Bench.
+   • Ralts, Drifloon
+- BenchHero shuffled their deck.
+BenchHero attached Technical Machine: Evolution to Munkidori in the Active Spot.
+BenchHero's Munkidori used Evolution.
+- BenchHero evolved Ralts to Kirlia on the Bench.
+- BenchHero evolved Ralts to Kirlia on the Bench.
+- BenchHero shuffled their deck.
+Technical Machine: Evolution was activated.
+- Technical Machine: Evolution was discarded from BenchHero's Munkidori.
+
+[playerName]'s Turn
+BenchRival drew a card.
+BenchRival played Team Rocket's Factory to the Stadium spot.
+BenchRival played Team Rocket's Giovanni.
+- BenchRival's Team Rocket's Sneasel was switched with BenchRival's Team Rocket's Articuno to become the Active Pokémon.
+- BenchHero's Kirlia was switched with BenchHero's Munkidori to become the Active Pokémon.
+BenchRival's Team Rocket's Sneasel is now in the Active Spot.
+BenchHero's Kirlia is now in the Active Spot.
+BenchRival played Team Rocket's Factory.
+- BenchRival drew 2 cards.
+BenchRival played Team Rocket's Tarountula to the Bench.
+BenchRival attached Basic Grass Energy to Team Rocket's Tarountula on the Bench.
+BenchRival ended their turn.
+
+[playerName]'s Turn
+BenchHero drew Lillie's Determination.
+BenchHero evolved Kirlia to Gardevoir ex in the Active Spot.
+BenchHero played Artazon to the Stadium spot.
+- BenchRival discarded Team Rocket's Factory.
+BenchHero played Lillie's Determination.
+- BenchHero shuffled 4 cards into their deck.
+   • Rare Candy, Night Stretcher, Iono, Arven
+- BenchHero drew 8 cards.
+   • Ultra Ball, Professor Turo's Scenario, Basic Darkness Energy, Basic Psychic Energy, Rare Candy, Luxurious Cape, Fezandipiti ex, Basic Psychic Energy
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Basic Psychic Energy, Basic Psychic Energy
+- BenchHero drew Munkidori.
+- BenchHero shuffled their deck.
+BenchHero attached Basic Darkness Energy to Munkidori on the Bench.
+BenchHero's Gardevoir ex used Psychic Embrace.
+- BenchHero attached Basic Psychic Energy to Gardevoir ex in the Active Spot.
+- BenchHero put 2 damage counters on BenchHero's Gardevoir ex.
+- BenchHero attached Basic Psychic Energy to Gardevoir ex in the Active Spot.
+- BenchHero put 2 damage counters on BenchHero's Gardevoir ex.
+- BenchHero attached Basic Psychic Energy to Drifloon on the Bench.
+- BenchHero put 2 damage counters on BenchHero's Drifloon.
+- BenchHero attached Basic Psychic Energy to Drifloon on the Bench.
+- BenchHero put 2 damage counters on BenchHero's Drifloon.
+BenchHero played Munkidori to the Bench.
+BenchHero retreated Gardevoir ex to the Bench.
+- 2 cards were discarded from BenchHero's Gardevoir ex.
+   • Basic Psychic Energy, Basic Psychic Energy
+BenchHero's Drifloon is now in the Active Spot.
+BenchHero's Munkidori used Adrena-Brain.
+- BenchHero moved 3 damage counters from BenchHero's Gardevoir ex to BenchHero's Team Rocket's Tarountula.
+BenchHero's Drifloon used Balloon Blast on BenchRival’s Team Rocket's Sneasel for 120 damage.
+- Damage breakdown:
+   • 4 damage counters: 120 damage
+
+BenchRival's Team Rocket's Sneasel was Knocked Out!
+BenchHero took a Prize card.
+Basic Darkness Energy was added to BenchHero's hand.
+BenchRival's Team Rocket's Tarountula is now in the Active Spot.
+
+[playerName]'s Turn
+BenchRival drew a card.
+BenchRival played Artazon.
+- BenchHero drew Team Rocket's Tarountula and played it to the Bench.
+- BenchRival shuffled their deck.
+BenchRival played Night Stretcher.
+- BenchRival moved BenchRival's Team Rocket's Sneasel to their hand.
+BenchRival played Team Rocket's Sneasel to the Bench.
+BenchRival retreated Team Rocket's Tarountula to the Bench.
+- Basic Grass Energy was discarded from BenchRival's Team Rocket's Tarountula.
+BenchRival's Team Rocket's Sneasel is now in the Active Spot.
+BenchRival attached Team Rocket's Energy to Team Rocket's Sneasel in the Active Spot.
+BenchRival's Team Rocket's Sneasel used Scratch on BenchHero’s Drifloon for 40 damage. BenchHero's Drifloon took 20 more damage because of Darkness Weakness.
+- Damage breakdown:
+   • Base damage: 20 damage
+   • Weakness to Darkness: 20 damage
+   • Total damage: 40 damage
+
+BenchHero's Drifloon was Knocked Out!
+- 2 cards were discarded from BenchHero's Drifloon.
+   • Basic Psychic Energy, Basic Psychic Energy
+BenchRival took a Prize card.
+A card was added to BenchRival's hand.
+BenchHero's Munkidori is now in the Active Spot.
+
+[playerName]'s Turn
+BenchHero drew Mystery Garden.
+BenchHero attached Basic Darkness Energy to Munkidori on the Bench.
+BenchHero played Fezandipiti ex to the Bench.
+BenchHero's Fezandipiti ex used Flip the Script.
+- BenchHero drew 3 cards.
+   • Nest Ball, Arven, Basic Darkness Energy
+BenchHero played Arven.
+- BenchHero drew 2 cards.
+   • Night Stretcher, Bravery Charm
+- BenchHero shuffled their deck.
+BenchHero played Night Stretcher.
+- BenchHero moved BenchHero's Frillish to their hand.
+BenchHero played Frillish to the Bench.
+BenchHero retreated Munkidori to the Bench.
+- Basic Psychic Energy was discarded from BenchHero's Munkidori.
+BenchHero's Frillish is now in the Active Spot.
+BenchHero's Gardevoir ex used Psychic Embrace.
+- BenchHero attached Basic Psychic Energy to Frillish in the Active Spot.
+- BenchHero put 2 damage counters on BenchHero's Frillish.
+- BenchHero attached Basic Psychic Energy to Frillish in the Active Spot.
+- BenchHero put 2 damage counters on BenchHero's Frillish.
+- BenchHero attached Basic Psychic Energy to Frillish in the Active Spot.
+- BenchHero put 2 damage counters on BenchHero's Frillish.
+BenchHero's Munkidori used Adrena-Brain.
+- BenchHero moved 3 damage counters from BenchHero's Frillish to BenchHero's Team Rocket's Sneasel.
+BenchHero's Munkidori used Adrena-Brain.
+- BenchHero moved 3 damage counters from BenchHero's Frillish to BenchHero's Team Rocket's Tarountula.
+BenchRival's Team Rocket's Tarountula was Knocked Out!
+BenchHero took a Prize card.
+Scream Tail was added to BenchHero's hand.
+BenchHero's Frillish used Oceanic Gloom on BenchRival’s Team Rocket's Sneasel for 20 damage.
+
+[playerName]'s Turn
+BenchRival drew a card.
+BenchRival played Artazon.
+- BenchHero drew Team Rocket's Wobbuffet and played it to the Bench.
+- BenchRival shuffled their deck.
+BenchRival attached Basic Psychic Energy to Team Rocket's Wobbuffet on the Bench.
+Opponent conceded. BenchHero wins.
+

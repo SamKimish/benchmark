@@ -13,6 +13,10 @@ import { MatchEditor, RowActions } from '@/components/MatchEditor'
 import type { KnownTags } from '@/components/GameDialog'
 import TagPill from '@/components/TagPill'
 import CopyLogHelp from '@/components/CopyLogHelp'
+import HeroTags from '@/components/HeroTags'
+import { SURE } from '@/lib/feedback'
+import { OppDeckWrong } from '@/components/MatchEditor'
+import { WARNING_TEXT } from '@/lib/parser'
 import { tagInfos, type TagBook } from '@/lib/tags'
 
 /** A headline number for one game. `tone` colours it when it's clearly good or bad for you. */
@@ -48,6 +52,10 @@ export default function GameView({ game, decks, knownTags, book, sample = false 
   const cards = cardInfo(names, deck?.decklist)
   const result = game.result === 'W' ? 'Win' : game.result === 'L' ? 'Loss' : 'Unfinished'
   const online = s.first_attacker_turn
+  // the opponent's deck as the parser guessed it (not one the user picked), unless it was sure
+  const oppConf = s.confidence?.opp_archetype
+  const oppGuess = game.opp_archetype && game.opp_archetype === s.opp_archetype && oppConf && oppConf !== 'high' ? oppConf : null
+  const oppLearned = !!s.opp_learned && !!game.opp_archetype
   const editRow = {
     id: game.id, deck_id: game.deck_id, opp_archetype: game.opp_archetype, result: game.result, tags: game.tags, win_tags: game.win_tags,
     went_first: game.went_first, opponent: game.opponent, prizes_taken: s.prizes_taken, prizes_given: s.prizes_given,
@@ -79,15 +87,23 @@ export default function GameView({ game, decks, knownTags, book, sample = false 
         </div>
         <div className="hero-side opp">
           <Sprites arch={game.opp_archetype} />
-          <span className="hero-deck">{prettyArch(game.opp_archetype)}<span className="ver">{game.opponent ?? 'Unknown player'}</span></span>
+          <span className="hero-deck">
+            {prettyArch(game.opp_archetype)}<span className="ver">{game.opponent ?? 'Unknown player'}</span>
+            {oppGuess && <span className={`deck-guess conf-${oppGuess}`}>{SURE[oppGuess]} · <OppDeckWrong row={editRow} /></span>}
+            {oppLearned && <span className="deck-guess" title="You changed this guess to this deck before, so it was named the same way">Learned from your fixes · <OppDeckWrong row={editRow} /></span>}
+          </span>
         </div>
         {!sample && <RowActions row={editRow} />}
       </div>
 
-      {(game.win_tags.length > 0 || game.tags.length > 0) && (
-        <div className="hero-tags">
-          {tagInfos('win', game.win_tags, book).map((t) => <TagPill key={`w-${t.ref}`} tag={t} kind="win" />)}
-          {tagInfos('loss', game.tags, book).map((t) => <TagPill key={`l-${t.ref}`} tag={t} kind="loss" />)}
+      <HeroTags gameId={game.id} tags={[
+        ...tagInfos('win', game.win_tags, book).map((tag) => ({ tag, kind: 'win' as const, confidence: s.confidence?.win_tags[tag.ref] })),
+        ...tagInfos('loss', game.tags, book).map((tag) => ({ tag, kind: 'loss' as const, confidence: s.confidence?.tags[tag.ref] })),
+      ]} />
+
+      {!!s.warnings?.length && (
+        <div className="parse-warnings small" role="note">
+          {s.warnings.map((w) => <p key={w.code}>{WARNING_TEXT[w.code]}</p>)}
         </div>
       )}
 

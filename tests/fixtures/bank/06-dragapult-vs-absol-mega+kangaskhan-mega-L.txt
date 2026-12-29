@@ -1,0 +1,90 @@
+Setup
+BenchRival chose heads for the opening coin flip.
+BenchRival won the coin toss.
+BenchRival decided to go first.
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Rosa's Encouragement, Munkidori, Fezandipiti ex, Drakloak, Risky Ruins, Night Stretcher, Dreepy
+BenchRival played Mega Kangaskhan ex to the Active Spot.
+BenchHero played Dreepy to the Active Spot.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival's Mega Kangaskhan ex used Run Errand.
+- BenchRival drew 2 cards.
+BenchRival played Mega Absol ex to the Bench.
+BenchRival attached Basic Darkness Energy to Mega Absol ex on the Bench.
+BenchRival played Pokégear 3.0.
+- BenchRival drew Eri.
+- BenchRival shuffled their deck.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Basic Darkness Energy.
+BenchHero played Fezandipiti ex to the Bench.
+BenchHero played Munkidori to the Bench.
+BenchHero attached Basic Darkness Energy to Dreepy in the Active Spot.
+BenchHero retreated Dreepy to the Bench.
+- Basic Darkness Energy was discarded from BenchHero's Dreepy.
+BenchHero's Munkidori is now in the Active Spot.
+BenchHero ended their turn.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival's Mega Kangaskhan ex used Run Errand.
+- BenchRival drew 2 cards.
+BenchRival attached Basic Darkness Energy to Mega Absol ex on the Bench.
+BenchRival played Lumiose City to the Stadium spot.
+BenchRival played Eri.
+- BenchHero discarded Night Stretcher.
+BenchRival played Lumiose City.
+- BenchRival drew Latias ex and played it to the Bench.
+- BenchRival shuffled their deck.
+
+BenchHero's Turn
+BenchHero drew Munkidori.
+BenchHero evolved Dreepy to Drakloak on the Bench.
+BenchHero's Drakloak used Recon Directive.
+- BenchHero drew Ultra Ball.
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Munkidori, Risky Ruins
+- BenchHero drew Meowth ex.
+- BenchHero shuffled their deck.
+BenchHero played Meowth ex to the Bench.
+BenchHero's Meowth ex used Last-Ditch Catch.
+- BenchHero drew Lillie's Determination.
+- BenchHero shuffled their deck.
+BenchHero played Lillie's Determination.
+- BenchHero shuffled Rosa's Encouragement into their deck.
+- BenchHero drew 8 cards.
+   • Basic Fire Energy, Buddy-Buddy Poffin, Drakloak, Poké Pad, Boss's Orders, Unfair Stamp, Buddy-Buddy Poffin, Psyduck
+BenchHero played Buddy-Buddy Poffin.
+- BenchHero drew 2 cards and played them to the Bench.
+   • Dreepy, Budew
+- BenchHero shuffled their deck.
+BenchHero attached Basic Fire Energy to Munkidori in the Active Spot.
+BenchHero retreated Munkidori to the Bench.
+- Basic Fire Energy was discarded from BenchHero's Munkidori.
+BenchHero's Budew is now in the Active Spot.
+BenchHero's Budew used Itchy Pollen on BenchRival’s Mega Kangaskhan ex for 10 damage.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival's Mega Kangaskhan ex used Run Errand.
+- BenchRival drew 2 cards.
+BenchRival played Munkidori to the Bench.
+BenchRival attached Basic Darkness Energy to Mega Absol ex on the Bench.
+BenchRival retreated Mega Kangaskhan ex to the Bench.
+BenchRival's Mega Absol ex is now in the Active Spot.
+BenchRival played Boss's Orders.
+- BenchHero's Drakloak was switched with BenchHero's Budew to become the Active Pokémon.
+BenchHero's Drakloak is now in the Active Spot.
+BenchRival's Mega Absol ex used Claw of Darkness on BenchHero’s Drakloak for 200 damage.
+- BenchHero discarded Unfair Stamp.
+BenchHero's Drakloak was Knocked Out!
+Dreepy was discarded from BenchHero's Drakloak.
+You conceded. BenchRival wins.
+

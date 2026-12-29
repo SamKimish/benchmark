@@ -1,0 +1,61 @@
+Setup
+BenchHero chose tails for the opening coin flip.
+BenchHero won the coin toss.
+BenchHero decided to go second.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Basic Fire Energy, Risky Ruins, Boss's Orders, Ultra Ball, Dragapult ex, Dragapult ex, Fezandipiti ex
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero played Fezandipiti ex to the Active Spot.
+BenchRival played N's Zekrom to the Active Spot.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played N's Zorua to the Bench.
+BenchRival played N's Zorua to the Bench.
+BenchRival attached Basic Darkness Energy to N's Zorua on the Bench.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Dragapult ex.
+BenchHero attached Basic Fire Energy to Fezandipiti ex in the Active Spot.
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Dragapult ex, Boss's Orders
+- BenchHero drew Meowth ex.
+- BenchHero shuffled their deck.
+BenchHero played Meowth ex to the Bench.
+BenchHero's Meowth ex used Last-Ditch Catch.
+- BenchHero drew Lillie's Determination.
+- BenchHero shuffled their deck.
+BenchHero played Lillie's Determination.
+- BenchHero shuffled 3 cards into their deck.
+   • Risky Ruins, Dragapult ex, Dragapult ex
+- BenchHero drew 8 cards.
+   • Crushing Hammer, Buddy-Buddy Poffin, Poké Pad, Munkidori, Poké Pad, Crushing Hammer, Night Stretcher, Judge
+BenchHero played Buddy-Buddy Poffin.
+- BenchHero drew 2 cards and played them to the Bench.
+   • Dreepy, Budew
+- BenchHero shuffled their deck.
+BenchHero played Poké Pad.
+- BenchHero drew Dreepy.
+- BenchHero shuffled their deck.
+BenchHero played Dreepy to the Bench.
+BenchHero played Crushing Hammer.
+- BenchHero flipped a coin and it landed on heads.
+- Basic Darkness Energy was discarded from BenchRival's N's Zorua.
+BenchHero retreated Fezandipiti ex to the Bench.
+- Basic Fire Energy was discarded from BenchHero's Fezandipiti ex.
+BenchHero's Budew is now in the Active Spot.
+BenchHero's Budew used Itchy Pollen on BenchRival’s N's Zekrom for 10 damage.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival attached Basic Fire Energy to N's Zekrom in the Active Spot.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Crushing Hammer.
+Opponent conceded. BenchHero wins.
+

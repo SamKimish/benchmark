@@ -173,3 +173,52 @@ describe('a log with lines after the result', () => {
     expect(gameStats(escaped)).toMatchObject({ result: 'L', prizes_given: 6, opening_hand: expect.arrayContaining(["Rosa's Encouragement"]) })
   })
 })
+
+describe('warnings and confidence', () => {
+  it('flags a cut-off log and lines it has never seen, without player names', () => {
+    const log = fixture('pult-win.txt').trimEnd().split(/\r?\n/).slice(0, -1).join('\n') + '\nKimish17 summoned a mystery thing from Rival99.'
+    const s = gameStats(log)
+    expect(s.warnings.map((w) => w.code)).toEqual(['no_result', 'unknown_lines'])
+    expect(s.warnings[1].lines).toEqual(['P summoned a mystery thing from P.'])
+  })
+
+  it('has no warnings for a clean log', () => {
+    expect(gameStats(fixture('pult-win.txt')).warnings).toEqual([])
+  })
+
+  it('says how sure it is of each tag and deck', () => {
+    const s = gameStats(fixture('pult-loss.txt'))
+    // conceded before Dreepy became Dragapult, so Dragapult is only implied
+    expect(s.confidence.my_archetype).toBe('medium')
+    expect(s.confidence.tags).toEqual({ "Line KO'd early": 'high', 'Hand disrupted': 'medium', 'Early concede': 'high' })
+    // the deck it was saved against is taken as given
+    expect(gameStats(fixture('lopunny.txt'), { archetype: 'lopunny-mega' }).confidence.my_archetype).toBe('high')
+  })
+
+  it('is only sure of a deck when its Pokémon were seen', async () => {
+    const { guessArchetype } = await import('@/lib/parser/archetype')
+    expect(guessArchetype(['Dreepy', 'Drakloak', 'Dragapult ex', 'Duskull', 'Dusclops', 'Dusknoir'])).toEqual({ slug: 'dragapult,dusknoir', confidence: 'high' })
+    // Dragapult only implied by a Dreepy
+    expect(guessArchetype(['Dreepy']).confidence).toBe('medium')
+    expect(guessArchetype(['Fezandipiti ex'])).toEqual({ slug: null, confidence: 'low' })
+  })
+})
+
+describe('naming a deck after its attacker', () => {
+  it("names Mega Gardevoir, not N's Zoroark drawing cards on the Bench", async () => {
+    const s = gameStats(fixture('gardevoir-zoroark.txt'))
+    expect(s.opp_archetype).toBe('gardevoir-mega')
+    expect(s.confidence.opp_archetype).toBe('medium')
+    const { prettyArch } = await import('@/lib/format')
+    expect(prettyArch(s.opp_archetype)).toBe('Mega Gardevoir')
+  })
+
+  it('keeps the deck when its own Pokémon did the attacking, or a pre-evolution of them did', async () => {
+    const { guessArchetype } = await import('@/lib/parser/archetype')
+    const zoroark = ["N's Zorua", "N's Zoroark ex"]
+    expect(guessArchetype(zoroark, { "N's Zoroark ex": 4 }).slug).toBe('zoroark')
+    expect(guessArchetype(zoroark, { "N's Zorua": 3 }).slug).toBe('zoroark')
+    // one tech attack doesn't rename it
+    expect(guessArchetype([...zoroark, 'Yveltal'], { Yveltal: 1, "N's Zoroark ex": 3 }).slug).toBe('zoroark')
+  })
+})

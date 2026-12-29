@@ -1,0 +1,264 @@
+Setup
+BenchHero chose tails for the opening coin flip.
+BenchHero won the coin toss.
+BenchHero decided to go second.
+BenchHero drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Drakloak, Drakloak, Drakloak, Budew, Dreepy, Jamming Tower, Crispin
+BenchRival drew 7 cards for the opening hand.
+- 7 drawn cards.
+BenchHero played Budew to the Active Spot.
+BenchHero played Dreepy to the Bench.
+BenchRival played Fan Rotom to the Active Spot.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival's Fan Rotom used Fan Call.
+- BenchRival drew 3 cards.
+   • Pikipek, Trumbeak, Trumbeak
+- BenchRival shuffled their deck.
+BenchRival played Pikipek to the Bench.
+BenchRival played Buddy-Buddy Poffin.
+- BenchRival drew 2 cards and played them to the Bench.
+   • Pikipek, Fan Rotom
+- BenchRival shuffled their deck.
+BenchRival attached Basic Fighting Energy to Pikipek on the Bench.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Buddy-Buddy Poffin.
+BenchHero played Buddy-Buddy Poffin.
+- BenchHero drew 2 cards and played them to the Bench.
+   • Dreepy, Dreepy
+- BenchHero shuffled their deck.
+BenchHero played Crispin.
+- BenchHero drew Basic Fire Energy.
+- BenchHero attached Basic Psychic Energy to Dreepy on the Bench.
+- BenchHero shuffled their deck.
+BenchHero attached Basic Fire Energy to Dreepy on the Bench.
+BenchHero's Budew used Itchy Pollen on BenchRival’s Fan Rotom for 10 damage.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival evolved Pikipek to Trumbeak on the Bench.
+BenchRival evolved Pikipek to Trumbeak on the Bench.
+BenchRival played Dawn.
+- BenchRival drew 2 cards.
+   • Lunatone, Toucannon
+- BenchRival shuffled their deck.
+BenchRival played Lunatone to the Bench.
+BenchRival attached Basic Fighting Energy to Trumbeak on the Bench.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Crushing Hammer.
+BenchHero evolved Dreepy to Drakloak on the Bench.
+BenchHero evolved Dreepy to Drakloak on the Bench.
+BenchHero evolved Dreepy to Drakloak on the Bench.
+BenchHero's Drakloak used Recon Directive.
+- BenchHero drew Basic Psychic Energy.
+BenchHero's Drakloak used Recon Directive.
+- BenchHero drew Poké Pad.
+BenchHero's Drakloak used Recon Directive.
+- BenchHero drew Crushing Hammer.
+BenchHero attached Basic Psychic Energy to Drakloak on the Bench.
+BenchHero played Crushing Hammer.
+- BenchHero flipped a coin and it landed on heads.
+- Basic Fighting Energy was discarded from BenchHero's Trumbeak.
+BenchHero played Crushing Hammer.
+- BenchHero flipped a coin and it landed on heads.
+- Basic Fighting Energy was discarded from BenchHero's Trumbeak.
+BenchHero played Jamming Tower to the Stadium spot.
+BenchHero played Poké Pad.
+- BenchHero drew Duskull.
+- BenchHero shuffled their deck.
+BenchHero played Duskull to the Bench.
+BenchHero's Budew used Itchy Pollen on BenchRival’s Fan Rotom for 10 damage.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival evolved Trumbeak to Toucannon on the Bench.
+BenchRival evolved Trumbeak to Toucannon on the Bench.
+BenchRival's Toucannon used Aerial Draw.
+- BenchRival drew a card.
+BenchRival's Toucannon used Aerial Draw.
+- BenchRival drew a card.
+BenchRival played Pikipek to the Bench.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Buddy-Buddy Poffin.
+BenchHero's Drakloak used Recon Directive.
+- BenchHero drew Ultra Ball.
+BenchHero's Drakloak used Recon Directive.
+- BenchHero drew Lillie's Determination.
+BenchHero played Buddy-Buddy Poffin.
+- BenchHero shuffled their deck.
+BenchHero played Lillie's Determination.
+- BenchHero shuffled Ultra Ball into their deck.
+- BenchHero drew 8 cards.
+   • Night Stretcher, Buddy-Buddy Poffin, Rosa's Encouragement, Special Red Card, Munkidori, Fezandipiti ex, Boss's Orders, Dragapult ex
+BenchHero evolved Drakloak to Dragapult ex on the Bench.
+BenchHero's Drakloak used Recon Directive.
+- BenchHero drew Poké Pad.
+BenchHero played Poké Pad.
+- BenchHero drew Dusclops.
+- BenchHero shuffled their deck.
+BenchHero evolved Duskull to Dusclops on the Bench.
+BenchHero's Budew used Itchy Pollen on BenchRival’s Fan Rotom for 10 damage.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Battle Cage to the Stadium spot.
+- BenchRival discarded Jamming Tower.
+BenchRival's Toucannon used Aerial Draw.
+- BenchRival drew a card.
+BenchRival's Toucannon used Aerial Draw.
+- BenchRival drew a card.
+BenchRival attached Basic Fighting Energy to Toucannon on the Bench.
+BenchRival evolved Pikipek to Trumbeak on the Bench.
+BenchRival ended their turn.
+
+BenchHero's Turn
+BenchHero drew Basic Darkness Energy.
+BenchHero's Drakloak used Recon Directive.
+- BenchHero drew Basic Psychic Energy.
+BenchHero's Drakloak used Recon Directive.
+- BenchHero drew Team Rocket's Watchtower.
+BenchHero played Team Rocket's Watchtower to the Stadium spot.
+- BenchHero discarded Battle Cage.
+BenchHero played Boss's Orders.
+- BenchRival's Toucannon was switched with BenchRival's Fan Rotom to become the Active Pokémon.
+BenchRival's Toucannon is now in the Active Spot.
+BenchHero attached Basic Psychic Energy to Drakloak on the Bench.
+BenchHero retreated Budew to the Bench.
+BenchHero's Dragapult ex is now in the Active Spot.
+BenchHero's Dragapult ex used Phantom Dive on BenchRival’s Toucannon for 200 damage.
+- BenchHero put a damage counter on BenchHero's Fan Rotom.
+- BenchHero put a damage counter on BenchHero's Toucannon.
+- BenchHero put 4 damage counters on BenchHero's Fan Rotom.
+BenchRival's Toucannon was Knocked Out!
+- 3 cards were discarded from BenchRival's Toucannon.
+   • Basic Fighting Energy, Trumbeak, Pikipek
+BenchRival's Fan Rotom was Knocked Out!
+BenchHero took 2 Prize cards.
+Duskull was added to BenchHero's hand.
+Dreepy was added to BenchHero's hand.
+BenchRival's Toucannon is now in the Active Spot.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Poké Pad.
+- BenchRival drew Toucannon.
+- BenchRival shuffled their deck.
+BenchRival evolved Trumbeak to Toucannon on the Bench.
+BenchRival attached Basic Fighting Energy to Toucannon in the Active Spot.
+BenchRival played Poké Pad.
+- BenchRival drew Solrock.
+- BenchRival shuffled their deck.
+BenchRival played Solrock to the Bench.
+BenchRival played Lillie's Determination.
+- BenchRival shuffled 2 cards into their deck.
+- BenchRival drew 8 cards.
+BenchRival played Psyduck to the Bench.
+BenchRival played Sacred Ash.
+- BenchRival shuffled 3 cards into their deck.
+   • Pikipek, Trumbeak, Toucannon
+BenchRival played Poké Pad.
+- BenchRival drew Pikipek.
+- BenchRival shuffled their deck.
+BenchRival's Lunatone used Lunar Cycle.
+- BenchRival discarded Basic Fighting Energy.
+- BenchRival drew 3 cards.
+BenchRival's Toucannon used Feather Rondo on BenchHero’s Dragapult ex for 240 damage.
+- Damage breakdown:
+   • Base damage: 60 damage
+   • 9 Benched Pokémon: 180 damage
+   • Total damage: 240 damage
+
+
+BenchHero's Turn
+BenchHero drew Ultra Ball.
+BenchHero's Drakloak used Recon Directive.
+- BenchHero drew Crushing Hammer.
+BenchHero's Drakloak used Recon Directive.
+- BenchHero drew Lillie's Determination.
+BenchHero played Ultra Ball.
+- BenchHero discarded 2 cards.
+   • Buddy-Buddy Poffin, Dreepy
+- BenchHero drew Dusknoir.
+- BenchHero shuffled their deck.
+BenchHero evolved Dusclops to Dusknoir on the Bench.
+BenchHero played Munkidori to the Bench.
+BenchHero attached Basic Darkness Energy to Munkidori on the Bench.
+BenchHero's Munkidori used Adrena-Brain.
+- BenchHero moved 3 damage counters from BenchHero's Dragapult ex to BenchHero's Psyduck.
+BenchHero's Dragapult ex used Phantom Dive on BenchRival’s Toucannon for 200 damage.
+- BenchHero put 2 damage counters on BenchHero's Toucannon.
+- BenchHero put 4 damage counters on BenchHero's Psyduck.
+BenchRival's Toucannon was Knocked Out!
+- 3 cards were discarded from BenchRival's Toucannon.
+   • Basic Fighting Energy, Trumbeak, Pikipek
+BenchRival's Psyduck was Knocked Out!
+BenchHero took 2 Prize cards.
+Ultra Ball was added to BenchHero's hand.
+Lillie's Determination was added to BenchHero's hand.
+BenchRival's Toucannon is now in the Active Spot.
+
+BenchRival's Turn
+BenchRival drew a card.
+BenchRival played Pikipek to the Bench.
+BenchRival attached Basic Fighting Energy to Toucannon in the Active Spot.
+BenchRival played Lillie's Determination.
+- BenchRival shuffled 6 cards into their deck.
+- BenchRival drew 8 cards.
+BenchRival played Fighting Gong.
+- BenchRival drew Basic Fighting Energy.
+- BenchRival shuffled their deck.
+BenchRival's Toucannon used Feather Rondo on BenchHero’s Dragapult ex for 240 damage.
+- Damage breakdown:
+   • Base damage: 60 damage
+   • 9 Benched Pokémon: 180 damage
+   • Total damage: 240 damage
+
+BenchHero's Dragapult ex was Knocked Out!
+- 4 cards were discarded from BenchHero's Dragapult ex.
+   • Basic Fire Energy, Basic Psychic Energy, Drakloak, Dreepy
+BenchRival took 2 Prize cards.
+A card was added to BenchRival's hand.
+A card was added to BenchRival's hand.
+BenchHero's Drakloak is now in the Active Spot.
+
+BenchHero's Turn
+BenchHero drew Lillie's Determination.
+BenchHero's Dusknoir used Cursed Blast.
+- BenchHero put 13 damage counters on BenchHero's Toucannon.
+BenchRival's Toucannon was Knocked Out!
+- 3 cards were discarded from BenchRival's Toucannon.
+   • Basic Fighting Energy, Trumbeak, Pikipek
+BenchHero's Dusknoir was Knocked Out!
+- 2 cards were discarded from BenchHero's Dusknoir.
+   • Dusclops, Duskull
+BenchRival took a Prize card.
+A card was added to BenchRival's hand.
+BenchHero took a Prize card.
+Dusclops was added to BenchHero's hand.
+BenchRival's Solrock is now in the Active Spot.
+BenchHero's Drakloak used Recon Directive.
+- BenchHero drew Unfair Stamp.
+BenchHero played Night Stretcher.
+- BenchHero moved BenchHero's Basic Fire Energy to their hand.
+BenchHero attached Basic Fire Energy to Drakloak in the Active Spot.
+BenchHero's Drakloak used Recon Directive.
+- BenchHero drew Night Stretcher.
+BenchHero played Night Stretcher.
+- BenchHero moved BenchHero's Dragapult ex to their hand.
+BenchHero evolved Drakloak to Dragapult ex in the Active Spot.
+BenchHero's Dragapult ex used Phantom Dive on BenchRival’s Solrock for 200 damage.
+- BenchHero put 6 damage counters on BenchHero's Fan Rotom.
+BenchRival's Solrock was Knocked Out!
+BenchRival's Fan Rotom was Knocked Out!
+BenchHero took a Prize card.
+Basic Fire Energy was added to BenchHero's hand.
+All Prize cards taken. BenchHero wins.
+
